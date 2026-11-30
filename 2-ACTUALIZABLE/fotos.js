@@ -472,5 +472,53 @@ window.FOTOS_SEA=[
 "es": "Jiří Konta recibe el diploma de socio de honor de la SEA de manos de Miguel Ortega Huertas durante la XI Reunión Científica (Madrid, 1991).",
 "en": "Jiří Konta receives his SEA honorary membership diploma from Miguel Ortega Huertas during the 11th Scientific Meeting (Madrid, 1991).",
 "src": "Archivo de la SEA"
+},
+{
+"f": "2022-tunez-cav",
+"g": "congresos",
+"y": 2022,
+"es": "Participantes en la conferencia internacional CAV2022 sobre aplicaciones y valorización de las arcillas, organizada por el Grupo Tunecino de Arcillas y la Asociación Italiana de Arcillas (Hammamet, Túnez, diciembre de 2022).",
+"en": "Participants in the CAV2022 international conference on clay applications and valorisation, organised by the Tunisian Clay Group and the Italian Association for Clays (Hammamet, Tunisia, December 2022).",
+"src": "Emilia García Romero"
+},
+{
+"f": "2010-tmc-taller-sepiolita",
+"g": "congresos",
+"y": 2010,
+"es": "Participantes en el taller sobre sepiolita de la reunión trilateral 2010TMC (SEA, Clay Science Society of Japan y Clay Minerals Society), junio de 2010.",
+"en": "Participants in the sepiolite workshop of the 2010TMC trilateral meeting (SEA, Clay Science Society of Japan and Clay Minerals Society), June 2010.",
+"src": "Emilia García Romero"
+},
+{
+"f": "2010-tmc-cabanas-sepiolita",
+"g": "congresos",
+"y": 2010,
+"es": "Visita al yacimiento de sepiolita de Cabañas de la Sagra (Toledo) durante el taller sobre sepiolita de la 2010TMC, junio de 2010.",
+"en": "Visit to the Cabañas de la Sagra sepiolite deposit (Toledo) during the 2010TMC sepiolite workshop, June 2010.",
+"src": "Emilia García Romero"
+},
+{
+"f": "2010-tmc-riotinto-grupo",
+"g": "congresos",
+"y": 2010,
+"es": "Excursión de la 2010TMC a la cuenca del río Tinto (Huelva), junio de 2010.",
+"en": "2010TMC field trip to the Río Tinto basin (Huelva), June 2010.",
+"src": "Emilia García Romero"
+},
+{
+"f": "2012-almeria-bentonitas-grupo",
+"g": "reuniones",
+"y": 2012,
+"es": "Participantes en el taller sobre bentonitas de Almería, 2012.",
+"en": "Participants in the bentonite workshop in Almería, 2012.",
+"src": "Emilia García Romero"
+},
+{
+"f": "2012-almeria-bentonitas-yacimiento",
+"g": "reuniones",
+"y": 2012,
+"es": "Visita a un yacimiento de bentonita durante el taller sobre bentonitas de Almería, 2012.",
+"en": "Visit to a bentonite deposit during the bentonite workshop in Almería, 2012.",
+"src": "Emilia García Romero"
 }
 ];
