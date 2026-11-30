@@ -504,6 +504,7 @@ dl.interes{margin:1.2rem 0 .6rem}dl.interes dt{font-weight:600;margin-top:.9rem}
 .ev-personas{display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:1.6rem;margin-top:1.4rem}
 .ev-personas article{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:1rem;align-items:start}
 .ev-personas img,.ev-personas .sinfoto{width:5.5rem;height:7rem;object-fit:cover;border-radius:3px;filter:grayscale(1)}
+.ev-personas img.color{filter:none}
 .ev-personas .sinfoto{display:flex;align-items:center;justify-content:center;background:#d9cfbd;font-size:1.6rem;font-weight:600;color:#5a4632;filter:none}
 .ev-personas h3,
 .ev-personas h2.h3{margin:0;font-size:1.05rem}
