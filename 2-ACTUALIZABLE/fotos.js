@@ -528,5 +528,12 @@ window.FOTOS_SEA=[
 "y": 2012,
 "es": "Comida del taller sobre bentonitas organizado por la SEA en Almería, 2012.",
 "en": "Lunch during the bentonite workshop organised by the SEA in Almería, 2012."
+},
+{
+"f": "2022-tunez-cav-2",
+"g": "congresos",
+"y": 2022,
+"es": "Otro grupo de participantes en la conferencia internacional CAV2022 (Hammamet, Túnez, diciembre de 2022).",
+"en": "Another group of participants in the CAV2022 international conference (Hammamet, Tunisia, December 2022)."
 }
 ];

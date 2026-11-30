@@ -644,7 +644,7 @@ function tarjetaNoticia(n){
   return '<div class="convocatoria"><span class="fecha">'+esc(U("tipos")[n.tipo]||n.tipo)+'. '+esc(meta)+'</span><h3>'+esc(L(n).n)+'</h3>'+(n.img?'<img src="'+esc(n.img)+'" alt="" loading="lazy" style="margin:.4rem 0 .8rem;border-radius:3px;max-height:220px;object-fit:cover;width:100%">':'')+'<p>'+esc(L(n).t)+'</p>'+enlacesNoticia(n,1)+'</div>';
 }
 P.fotos=function(){ var es=lang==="es", F=window.FOTOS_SEA||[];
-  var G=[["reuniones",es?"Reuniones y asambleas":"Meetings and assemblies"],["premios",es?"Premios":"Awards"],["congresos",es?"AIPEA y congresos":"AIPEA and conferences"],["icc2017",es?"ICC Granada 2017":"ICC Granada 2017"],["historia",es?"Historia":"History"]].filter(function(g){ return F.some(function(f){ return f.g===g[0]; }); });
+  var G=[["reuniones",es?"Reuniones científicas, jornadas y excursiones de la SEA":"SEA scientific meetings, workshops and field trips"],["premios",es?"Premios":"Awards"],["congresos",es?"Congresos internacionales":"International conferences"],["icc2017",es?"ICC Granada 2017":"ICC Granada 2017"],["historia",es?"Historia":"History"]].filter(function(g){ return F.some(function(f){ return f.g===g[0]; }); });
   var est={g:G[0][0],y:null,i:0};
   function lista(){ return F.filter(function(f){ return f.g===est.g&&f.y===est.y; }); }
   function anios(){ var y={}; F.forEach(function(f){ if(f.g===est.g) y[f.y]=1; }); return Object.keys(y).map(Number).sort(function(a,b){ return est.g==="historia"?a-b:b-a; }); }

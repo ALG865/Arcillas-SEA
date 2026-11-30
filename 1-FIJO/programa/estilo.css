@@ -225,9 +225,9 @@ details.especialistas tr+tr th,details.especialistas tr+tr td{border-top:1px sol
 .hito{position:relative;margin-bottom:1.3rem}
 .hito::before{content:"";position:absolute;left:-1.85rem;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--caolin);border:2px solid var(--terracota)}
 .hito b{display:block;font-family:var(--sans);font-weight:500;font-size:var(--f-l);color:var(--terracota)}
-.personas{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:1.8rem 1.2rem}
+.personas{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1.8rem 1.2rem}
 .persona img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r);background:var(--sepiolita)}
-.persona .sinfoto{width:100%;aspect-ratio:4/5;border-radius:var(--r);background:var(--sepiolita);display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:2.6rem;color:var(--tinta2)}
+.persona .sinfoto{width:100%;aspect-ratio:4/5;border-radius:var(--r);background:var(--sepiolita);display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:2.1rem;color:var(--tinta2)}
 .persona h4,
 .persona h3.h4,
 .persona h2.h4{margin:.6rem 0 .1rem}
