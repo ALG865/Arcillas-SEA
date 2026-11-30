@@ -8,16 +8,18 @@ window.PALMARES = [
   ["2016","José Manuel Moreno Maroto y Daniel González Santamaría"],["2015","Eulalia Gómez-Pantoja y Javier García Rivas"],
   ["2014","Cristina Fernández Barranco"],["2013","Michelle Saltarelli"],["2012","Ana C. S. Alcântara y Chiara Cappelli"],
   ["2010","Francisco M. Fernandes (mejor comunicación oral, 2010TMC)"],["2009","Eva M. Manchado y Francisco M. Fernandes"],
-  ["2008","Bernd Wicklein"],["2007","Marcial Gabino Mázquez y Almudena Gómez-Avilés"],["2006","Xabier Arroyo"],
+  ["2008","Bernd Wicklein"],["2007","Marcial Gabino Márquez y Almudena Gómez-Avilés"],["2006","Xabier Arroyo"],
   ["2005","Rocío Fernández-Saavedra y Pedro Huerta"]]},
  {id:"mv", es:"Premio Martín Vivaldi (congresos Euroclay)", en:"Martín Vivaldi Award (Euroclay conferences)", l:[
   ["2023","Desierto"],["2019","Ediana P. Rebitski"],["2015","Bernd Wicklein"],["2011","Desierto"],["2007","Sadok Letaïef"],["2003","Tomás Undabeytia"],
   ["1999","Peter Uhlík; accésit: Patricia Aparicio y Juraj Bujdák"],["1995","Desierto"],["1991","Bella B. Smoliar-Zviagina"],
-  ["1988","Matilde Forteza y Esmeralda Morillo; accésit: Inmaculada Palomo"]]},
+  ["1987","Desierto (primera convocatoria)"],["1988","Matilde Forteza y Esmeralda Morillo; accésit: Inmaculada Palomo"]]},
  {id:"serratosa", es:"Premio José María Serratosa (International Clay Conference)", en:"José María Serratosa Award (International Clay Conference)", l:[
   ["2017","Marwa Akkari (Universidad de Cartago, Túnez)"]]},
  {id:"medalla", es:"Medalla de la Sociedad Española de Arcillas (creada en 2001)", en:"Spanish Clay Society Medal (established 2001)", l:[
   ["2002","Cerámicas de Sargadelos y Tolsa"]]},
+ {id:"tolsa", es:"Premio Tolsa para jóvenes licenciados", en:"Tolsa Award for young graduates", l:[
+  ["1980","B. Casal; accésit: J. L. Tirado"]]},
  {id:"galan", es:"Premio Emilio Galán (SEA y SEM)", en:"Emilio Galán Award (SEA and SEM)", l:[
   ["2024","Mercedes Suárez"]]},
  {id:"iniciacion", es:"Premio de Iniciación a la Investigación en Arcillas (trabajo fin de máster)", en:"Initiation in Clay Research Award (master’s thesis)", l:[
