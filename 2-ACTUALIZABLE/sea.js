@@ -28,7 +28,7 @@ window.SEA = {
  junta:[
   {c:{es:"Presidenta",en:"President"},n:"Pilar Aranda Gallego",o:"Instituto de Ciencia de Materiales de Madrid (CSIC)",e:"pilar.aranda@csic.es",f:"2022/10/PA.jpg"},
   {c:{es:"Vicepresidenta",en:"Vice-president"},n:"María Victoria Villar Galicia",o:"CIEMAT",e:"mv.villar@ciemat.es",f:"2026/03/MV.jpg"},
-  {c:{es:"Tesorera",en:"Treasurer"},n:"María José Bentabol Manzanares",o:"Universidad de Málaga",e:"bentabol@uma.es",f:""},
+  {c:{es:"Tesorera",en:"Treasurer"},n:"María José Bentabol Manzanares",o:"Universidad de Málaga",e:"bentabol@uma.es",f:"2026/11/MJBentabol.jpg"},
   {c:{es:"Secretario",en:"Secretary"},n:"Javier García Rivas",o:"Universidad Complutense de Madrid",e:"javier.garcia.rivas@ucm.es",f:"2022/10/JGR-s.jpg"},
   {c:{es:"Presidente anterior",en:"Past president"},n:"Jaime Fernando Cuevas Rodríguez",o:"Universidad Autónoma de Madrid",e:"jaime.cuevas@uam.es",f:"2022/10/JaimeCuevas.png"},
   {c:{es:"Vocal de sociedades internacionales",en:"Board member (international societies)"},n:"Mercedes Suárez Barrios",o:"Universidad de Salamanca",e:"msuarez@usal.es",f:"2023/03/MSuarez.png"},
