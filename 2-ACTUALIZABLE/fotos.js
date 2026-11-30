@@ -520,5 +520,21 @@ window.FOTOS_SEA=[
 "es": "Visita a un yacimiento de bentonita durante el taller sobre bentonitas de Almería, 2012.",
 "en": "Visit to a bentonite deposit during the bentonite workshop in Almería, 2012.",
 "src": "Emilia García Romero"
+},
+{
+"f": "2010-tmc-cabanas-afloramiento",
+"g": "congresos",
+"y": 2010,
+"es": "Discusión ante el afloramiento de sepiolita de Cabañas de la Sagra (Toledo), taller sobre sepiolita de la 2010TMC, junio de 2010.",
+"en": "Discussion at the Cabañas de la Sagra sepiolite outcrop (Toledo), 2010TMC sepiolite workshop, June 2010.",
+"src": "Emilia García Romero"
+},
+{
+"f": "2012-almeria-bentonitas-comida",
+"g": "reuniones",
+"y": 2012,
+"es": "Comida del taller sobre bentonitas de Almería, 2012.",
+"en": "Lunch during the bentonite workshop in Almería, 2012.",
+"src": "Emilia García Romero"
 }
 ];
