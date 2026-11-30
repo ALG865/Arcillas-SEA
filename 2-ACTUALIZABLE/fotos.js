@@ -74,7 +74,7 @@ window.FOTOS_SEA=[
 },
 {
 "f": "2024-sevilla",
-"g": "congresos",
+"g": "reuniones",
 "y": 2024,
 "es": "Grupo científico español de la SEA y la SEM en Sevilla, 2024.",
 "en": "Spanish scientific group of the SEA and SEM in Seville, 2024.",
@@ -235,7 +235,7 @@ window.FOTOS_SEA=[
 },
 {
 "f": "2019-aipea-notaria",
-"g": "congresos",
+"g": "historia",
 "y": 2019,
 "es": "Firma ante notario de los nuevos estatutos de la AIPEA (2019), que fijan su sede social en el Instituto Andaluz de Ciencias de la Tierra (CSIC, Granada): Reiner Dohrmann (presidente), Saverio Fiore (presidente anterior), Peter Ryan (secretario) y Alberto López Galindo (tesorero).",
 "en": "Signing of the new AIPEA statutes before a notary (2019), which establish its registered office at the Andalusian Institute of Earth Sciences (CSIC, Granada): Reiner Dohrmann (president), Saverio Fiore (past president), Peter Ryan (secretary) and Alberto López Galindo (treasurer).",
