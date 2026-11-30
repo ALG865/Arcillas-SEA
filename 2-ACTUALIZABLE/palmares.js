@@ -15,7 +15,7 @@ window.PALMARES = [
   ["1999","Peter Uhlík; accésit: Patricia Aparicio y Juraj Bujdák"],["1995","Desierto"],["1991","Bella B. Smoliar-Zviagina"],
   ["1988","Matilde Forteza y Esmeralda Morillo; accésit: Inmaculada Palomo"]]},
  {id:"serratosa", es:"Premio José María Serratosa (International Clay Conference)", en:"José María Serratosa Award (International Clay Conference)", l:[
-  ["2017","Marwa Akkari (Universidad de Cartago, Túnez). Tribunal: Saverio Fiore (presidente), Chris Breen, Giora Rytwo, Peter Ryan y Javier Huertas (secretario)"]]},
+  ["2017","Marwa Akkari (Universidad de Cartago, Túnez)"]]},
  {id:"galan", es:"Premio Emilio Galán (SEA y SEM)", en:"Emilio Galán Award (SEA and SEM)", l:[
   ["2024","Mercedes Suárez"]]},
  {id:"iniciacion", es:"Premio de Iniciación a la Investigación en Arcillas (trabajo fin de máster)", en:"Initiation in Clay Research Award (master’s thesis)", l:[
