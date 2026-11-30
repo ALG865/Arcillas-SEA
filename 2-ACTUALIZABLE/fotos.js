@@ -505,15 +505,15 @@ window.FOTOS_SEA=[
 "f": "2012-almeria-bentonitas-grupo",
 "g": "reuniones",
 "y": 2012,
-"es": "Participantes en el taller sobre bentonitas de Almería, 2012.",
-"en": "Participants in the bentonite workshop in Almería, 2012."
+"es": "Participantes en el taller sobre bentonitas organizado por la SEA en Almería, 2012.",
+"en": "Participants in the bentonite workshop organised by the SEA in Almería, 2012."
 },
 {
 "f": "2012-almeria-bentonitas-yacimiento",
 "g": "reuniones",
 "y": 2012,
-"es": "Visita a un yacimiento de bentonita durante el taller sobre bentonitas de Almería, 2012.",
-"en": "Visit to a bentonite deposit during the bentonite workshop in Almería, 2012."
+"es": "Visita a un yacimiento de bentonita durante el taller sobre bentonitas organizado por la SEA en Almería, 2012.",
+"en": "Visit to a bentonite deposit during the bentonite workshop organised by the SEA in Almería, 2012."
 },
 {
 "f": "2010-tmc-cabanas-afloramiento",
@@ -526,7 +526,7 @@ window.FOTOS_SEA=[
 "f": "2012-almeria-bentonitas-comida",
 "g": "reuniones",
 "y": 2012,
-"es": "Comida del taller sobre bentonitas de Almería, 2012.",
-"en": "Lunch during the bentonite workshop in Almería, 2012."
+"es": "Comida del taller sobre bentonitas organizado por la SEA en Almería, 2012.",
+"en": "Lunch during the bentonite workshop organised by the SEA in Almería, 2012."
 }
 ];
