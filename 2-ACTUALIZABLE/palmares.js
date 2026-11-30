@@ -16,6 +16,8 @@ window.PALMARES = [
   ["1988","Matilde Forteza y Esmeralda Morillo; accésit: Inmaculada Palomo"]]},
  {id:"serratosa", es:"Premio José María Serratosa (International Clay Conference)", en:"José María Serratosa Award (International Clay Conference)", l:[
   ["2017","Marwa Akkari (Universidad de Cartago, Túnez)"]]},
+ {id:"medalla", es:"Medalla de la Sociedad Española de Arcillas (creada en 2001)", en:"Spanish Clay Society Medal (established 2001)", l:[
+  ["2002","Cerámicas de Sargadelos y Tolsa"]]},
  {id:"galan", es:"Premio Emilio Galán (SEA y SEM)", en:"Emilio Galán Award (SEA and SEM)", l:[
   ["2024","Mercedes Suárez"]]},
  {id:"iniciacion", es:"Premio de Iniciación a la Investigación en Arcillas (trabajo fin de máster)", en:"Initiation in Clay Research Award (master’s thesis)", l:[

@@ -312,7 +312,7 @@ window.TECNICAS = [
 
 window.HITOS = [
  {a:"1959",es:"Se funda en mayo el Grupo Español de Minerales de la Arcilla (GEMA), filial de la Sociedad Española de Ciencia del Suelo.",en:"The Spanish Clay Minerals Group (GEMA) is founded in May as a branch of the Spanish Soil Science Society."},
- {a:"1969",es:"En su reunión del 13 y 14 de mayo se decide crear la Sociedad Española de Arcillas. Primer presidente: J. L. Martín-Vivaldi.",en:"At its meeting of 13–14 May, the Spanish Clay Society is created. First president: J. L. Martín-Vivaldi."},
+ {a:"1969",es:"En su reunión del 13 y 14 de junio se decide crear la Sociedad Española de Arcillas. Primer presidente: J. L. Martín-Vivaldi.",en:"At its meeting of 13–14 June, the Spanish Clay Society is created. First president: J. L. Martín-Vivaldi."},
  {a:"1970",es:"Primera reunión Euroclay, en Madrid.",en:"First Euroclay meeting, in Madrid."},
  {a:"1972",es:"IV International Clay Conference, en Madrid.",en:"4th International Clay Conference, in Madrid."},
  {a:"1988",es:"Se crea el Premio Martín-Vivaldi.",en:"The Martín-Vivaldi Award is created."},
