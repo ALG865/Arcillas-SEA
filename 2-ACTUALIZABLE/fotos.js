@@ -505,15 +505,15 @@ window.FOTOS_SEA=[
 "f": "2012-almeria-bentonitas-grupo",
 "g": "reuniones",
 "y": 2012,
-"es": "Participantes en el workshop «Bentonitas del Sureste de la Península Ibérica», organizado por la SEA (Almería, 2012).",
-"en": "Participants in the workshop “Bentonites of south-eastern Iberia”, organised by the SEA (Almería, 2012)."
+"es": "Participantes en el workshop «Bentonitas del Sureste de la Península Ibérica», organizado por la SEA (Almería, 31 de mayo – 3 de junio de 2012).",
+"en": "Participants in the workshop “Bentonites of south-eastern Iberia”, organised by the SEA (Almería, 31 May – 3 June 2012)."
 },
 {
 "f": "2012-almeria-bentonitas-yacimiento",
 "g": "reuniones",
 "y": 2012,
-"es": "Visita a un yacimiento de bentonita durante el workshop «Bentonitas del Sureste de la Península Ibérica», organizado por la SEA (Almería, 2012).",
-"en": "Visit to a bentonite deposit during the workshop “Bentonites of south-eastern Iberia”, organised by the SEA (Almería, 2012)."
+"es": "Visita a un yacimiento de bentonita durante el workshop «Bentonitas del Sureste de la Península Ibérica», organizado por la SEA (Almería, 31 de mayo – 3 de junio de 2012).",
+"en": "Visit to a bentonite deposit during the workshop “Bentonites of south-eastern Iberia”, organised by the SEA (Almería, 31 May – 3 June 2012)."
 },
 {
 "f": "2010-tmc-cabanas-afloramiento",
@@ -526,8 +526,8 @@ window.FOTOS_SEA=[
 "f": "2012-almeria-bentonitas-comida",
 "g": "reuniones",
 "y": 2012,
-"es": "Comida del workshop «Bentonitas del Sureste de la Península Ibérica», organizado por la SEA (Almería, 2012).",
-"en": "Lunch during the workshop “Bentonites of south-eastern Iberia”, organised by the SEA (Almería, 2012)."
+"es": "Comida del workshop «Bentonitas del Sureste de la Península Ibérica», organizado por la SEA (Almería, 31 de mayo – 3 de junio de 2012).",
+"en": "Lunch during the workshop “Bentonites of south-eastern Iberia”, organised by the SEA (Almería, 31 May – 3 June 2012)."
 },
 {
 "f": "2022-tunez-cav-2",
