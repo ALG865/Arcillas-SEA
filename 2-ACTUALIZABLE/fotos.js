@@ -764,8 +764,8 @@ window.FOTOS_SEA=[
 "f": "2025-dublin-cartel",
 "g": "congresos",
 "y": 2025,
-"es": "J. Fernández-Barrenechea, Isabel Boullosa, Emilia García Romero y Javier García Rivas en el XVIII ICC (Dublín, 2025).",
-"en": "J. Fernández-Barrenechea, Isabel Boullosa, Emilia García Romero and Javier García Rivas at the 18th ICC (Dublin, 2025)."
+"es": "José M.ª Fernández Barrenechea, Isabel Boullosa, Emilia García Romero y Javier García Rivas en el XVIII ICC (Dublín, 2025).",
+"en": "José M.ª Fernández Barrenechea, Isabel Boullosa, Emilia García Romero and Javier García Rivas at the 18th ICC (Dublin, 2025)."
 },
 {
 "f": "2021-hermosin-cornejo",
