@@ -535,5 +535,229 @@ window.FOTOS_SEA=[
 "y": 2022,
 "es": "Otro grupo de participantes en la conferencia internacional CAV2022 (Hammamet, Túnez, diciembre de 2022).",
 "en": "Another group of participants in the CAV2022 international conference (Hammamet, Tunisia, December 2022)."
+},
+{
+"f": "2025-dublin-consejo",
+"g": "congresos",
+"y": 2025,
+"es": "Presentación del nuevo Consejo de la AIPEA en el XVIII ICC (Dublín, 2025): Mercedes Suárez, presidenta; F. Javier Huertas, tesorero, y Jaime Cuevas, representante de CLAY 2027.",
+"en": "Presentation of the new AIPEA Council at the 18th ICC (Dublin, 2025): Mercedes Suárez, President; F. Javier Huertas, Treasurer; and Jaime Cuevas, CLAY 2027 representative."
+},
+{
+"f": "2025-dublin-premios",
+"g": "congresos",
+"y": 2025,
+"es": "Entrega de premios en el XVIII ICC (Dublín, 2025).",
+"en": "Award ceremony at the 18th ICC (Dublin, 2025)."
+},
+{
+"f": "2022-estambul-comida",
+"g": "congresos",
+"y": 2022,
+"es": "Comida en el XVII ICC (Estambul, 2022); en el centro, Mefail Yeniyol.",
+"en": "Lunch at the 17th ICC (Istanbul, 2022); in the centre, Mefail Yeniyol."
+},
+{
+"f": "2022-estambul-cartel",
+"g": "congresos",
+"y": 2022,
+"es": "Cartel del XVII ICC (Estambul, 25–29 de julio de 2022).",
+"en": "Poster of the 17th ICC (Istanbul, 25–29 July 2022)."
+},
+{
+"f": "2015-edimburgo-excursion",
+"g": "congresos",
+"y": 2015,
+"es": "Participantes en la excursión de campo de Euroclay 2015 (Edimburgo).",
+"en": "Participants in the Euroclay 2015 field trip (Edinburgh)."
+},
+{
+"f": "2015-edimburgo-grupo",
+"g": "congresos",
+"y": 2015,
+"es": "Grupo de participantes con la ciudad al fondo, excursión de campo de Euroclay 2015 (Edimburgo).",
+"en": "A group of participants with the city in the background, Euroclay 2015 field trip (Edinburgh)."
+},
+{
+"f": "2015-edimburgo-roca",
+"g": "congresos",
+"y": 2015,
+"es": "Observando un afloramiento en la excursión de campo de Euroclay 2015 (Edimburgo).",
+"en": "Examining an outcrop during the Euroclay 2015 field trip (Edinburgh)."
+},
+{
+"f": "2015-edimburgo-lluvia",
+"g": "congresos",
+"y": 2015,
+"es": "Bajo la lluvia ante los cantiles, excursión de campo de Euroclay 2015 (Edimburgo).",
+"en": "In the rain beneath the crags, Euroclay 2015 field trip (Edinburgh)."
+},
+{
+"f": "2011-antalya-coctel",
+"g": "congresos",
+"y": 2011,
+"es": "Participantes en el cóctel de Euroclay 2011 (Antalya, Turquía).",
+"en": "Participants at the reception of Euroclay 2011 (Antalya, Turkey)."
+},
+{
+"f": "2011-antalya-grupo",
+"g": "congresos",
+"y": 2011,
+"es": "Grupo de participantes junto al mar en Euroclay 2011 (Antalya, Turquía).",
+"en": "A group of participants by the sea at Euroclay 2011 (Antalya, Turkey)."
+},
+{
+"f": "2011-antalya-cena",
+"g": "congresos",
+"y": 2011,
+"es": "Cena en Euroclay 2011 (Antalya, Turquía).",
+"en": "Dinner at Euroclay 2011 (Antalya, Turkey)."
+},
+{
+"f": "2007-aveiro-posteres",
+"g": "congresos",
+"y": 2007,
+"es": "Emilia García Romero (izquierda) con otras participantes ante los pósteres sobre el caolín de Tamame de Sayago (Zamora), Euroclay 2007 (Aveiro, Portugal).",
+"en": "Emilia García Romero (left) with other participants beside the posters on the Tamame de Sayago kaolin (Zamora), Euroclay 2007 (Aveiro, Portugal)."
+},
+{
+"f": "2010-tmc-tren-riotinto",
+"g": "congresos",
+"y": 2010,
+"es": "En el tren minero de Riotinto durante la excursión de la 2010TMC (Huelva), junio de 2010.",
+"en": "On the Riotinto mining train during the 2010TMC field trip (Huelva), June 2010."
+},
+{
+"f": "2010-tmc-sepiolita-tejela",
+"g": "congresos",
+"y": 2010,
+"es": "Daniel Tejela con otros participantes en la visita del taller sobre sepiolita de la 2010TMC, junio de 2010.",
+"en": "Daniel Tejela with other participants on the visit of the 2010TMC sepiolite workshop, June 2010."
+},
+{
+"f": "2022-premio-garcia-vicente",
+"g": "premios",
+"y": 2022,
+"es": "Andrea García Vicente recibe el Premio de Iniciación a la Investigación en Arcillas en la reunión SEMSEA 2022 (Baeza).",
+"en": "Andrea García Vicente receives the Initiation in Clay Research Award at the SEMSEA 2022 meeting (Baeza)."
+},
+{
+"f": "2022-premio-foto-arroyo",
+"g": "premios",
+"y": 2022,
+"es": "Xabier Arroyo recibe el Premio de Fotografía Científica (V certamen) por «Greenalita en flor» en la reunión SEMSEA 2022 (Baeza).",
+"en": "Xabier Arroyo receives the Scientific Photography Award (5th edition) for “Greenalite in bloom” at the SEMSEA 2022 meeting (Baeza)."
+},
+{
+"f": "2021-homenaje-hermosin-cornejo-2",
+"g": "reuniones",
+"y": 2021,
+"es": "Otro momento del homenaje a M.ª Carmen Hermosín y Juan Cornejo, Jornada Científica de la SEA (Facultad de CC. Geológicas, UCM, 19 de noviembre de 2021).",
+"en": "Another moment of the tribute to M.ª Carmen Hermosín and Juan Cornejo, SEA Scientific Day (Faculty of Geological Sciences, UCM, 19 November 2021)."
+},
+{
+"f": "2021-homenaje-hermosin-cornejo-3",
+"g": "reuniones",
+"y": 2021,
+"es": "Homenaje a M.ª Carmen Hermosín y Juan Cornejo, Jornada Científica de la SEA (Facultad de CC. Geológicas, UCM, 19 de noviembre de 2021).",
+"en": "Tribute to M.ª Carmen Hermosín and Juan Cornejo, SEA Scientific Day (Faculty of Geological Sciences, UCM, 19 November 2021)."
+},
+{
+"f": "2021-jornada-mesa",
+"g": "reuniones",
+"y": 2021,
+"es": "Miembros de la Junta Directiva en la mesa de la Jornada Científica de la SEA (Facultad de CC. Geológicas, UCM, 19 de noviembre de 2021).",
+"en": "Board members at the speakers’ table of the SEA Scientific Day (Faculty of Geological Sciences, UCM, 19 November 2021)."
+},
+{
+"f": "2025-sevilla-catedral-2",
+"g": "reuniones",
+"y": 2025,
+"es": "Otro grupo de participantes en la reunión SEMSEA 2025 (Sevilla, enero de 2025) ante la catedral.",
+"en": "Another group of participants in the SEMSEA 2025 meeting (Seville, January 2025) in front of the cathedral."
+},
+{
+"f": "2025-sevilla-participantes",
+"g": "reuniones",
+"y": 2025,
+"es": "Participantes en la reunión SEMSEA 2025 (Sevilla, enero de 2025).",
+"en": "Participants in the SEMSEA 2025 meeting (Seville, January 2025)."
+},
+{
+"f": "2025-sevilla-cena",
+"g": "reuniones",
+"y": 2025,
+"es": "Cena de la reunión SEMSEA 2025 (Sevilla, enero de 2025).",
+"en": "Dinner of the SEMSEA 2025 meeting (Seville, January 2025)."
+},
+{
+"f": "2014-toledo-inauguracion",
+"g": "reuniones",
+"y": 2014,
+"es": "Inauguración de la XXIII Reunión Científica de la SEA (Toledo, septiembre de 2014).",
+"en": "Opening of the 23rd SEA Scientific Meeting (Toledo, September 2014)."
+},
+{
+"f": "2014-toledo-comunicacion",
+"g": "reuniones",
+"y": 2014,
+"es": "Una comunicación oral en la XXIII Reunión Científica de la SEA (Toledo, septiembre de 2014).",
+"en": "An oral presentation at the 23rd SEA Scientific Meeting (Toledo, September 2014)."
+},
+{
+"f": "2014-toledo-estrado",
+"g": "reuniones",
+"y": 2014,
+"es": "En el estrado de la XXIII Reunión Científica de la SEA (Toledo, septiembre de 2014).",
+"en": "On the stage of the 23rd SEA Scientific Meeting (Toledo, September 2014)."
+},
+{
+"f": "2014-toledo-cafe",
+"g": "reuniones",
+"y": 2014,
+"es": "Pausa para el café en la XXIII Reunión Científica de la SEA (Toledo, septiembre de 2014).",
+"en": "Coffee break at the 23rd SEA Scientific Meeting (Toledo, September 2014)."
+},
+{
+"f": "2014-toledo-asamblea",
+"g": "reuniones",
+"y": 2014,
+"es": "La Junta Directiva en la Asamblea General, XXIII Reunión Científica de la SEA (Toledo, septiembre de 2014).",
+"en": "The Board at the General Assembly, 23rd SEA Scientific Meeting (Toledo, September 2014)."
+},
+{
+"f": "2014-toledo-cena",
+"g": "reuniones",
+"y": 2014,
+"es": "Cena de la XXIII Reunión Científica de la SEA (Toledo, septiembre de 2014).",
+"en": "Dinner of the 23rd SEA Scientific Meeting (Toledo, September 2014)."
+},
+{
+"f": "2014-toledo-campo-grupo",
+"g": "reuniones",
+"y": 2014,
+"es": "Foto de grupo en la excursión a la cuenca del Tajo, XXIII Reunión Científica de la SEA (Toledo, septiembre de 2014).",
+"en": "Group photo on the field trip to the Tagus basin, 23rd SEA Scientific Meeting (Toledo, September 2014)."
+},
+{
+"f": "2014-toledo-campo-cantera",
+"g": "reuniones",
+"y": 2014,
+"es": "Entrando en una cantera durante la excursión a la cuenca del Tajo, XXIII Reunión Científica de la SEA (Toledo, septiembre de 2014).",
+"en": "Entering a quarry on the field trip to the Tagus basin, 23rd SEA Scientific Meeting (Toledo, September 2014)."
+},
+{
+"f": "2014-toledo-campo-panel",
+"g": "reuniones",
+"y": 2014,
+"es": "Explicación con un panel en la excursión a la cuenca del Tajo, XXIII Reunión Científica de la SEA (Toledo, septiembre de 2014).",
+"en": "Explanation with a panel on the field trip to the Tagus basin, 23rd SEA Scientific Meeting (Toledo, September 2014)."
+},
+{
+"f": "2014-toledo-campo-afloramiento",
+"g": "reuniones",
+"y": 2014,
+"es": "Discusión ante un afloramiento, excursión a la cuenca del Tajo, XXIII Reunión Científica de la SEA (Toledo, septiembre de 2014).",
+"en": "Discussion at an outcrop, field trip to the Tagus basin, 23rd SEA Scientific Meeting (Toledo, September 2014)."
 }
 ];
