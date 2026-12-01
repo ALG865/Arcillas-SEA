@@ -13,7 +13,7 @@ window.PALMARES = [
  {id:"mv", es:"Premio Martín Vivaldi (congresos Euroclay)", en:"Martín Vivaldi Award (Euroclay conferences)", l:[
   ["2023","Desierto"],["2019","Ediana P. Rebitski"],["2015","Bernd Wicklein"],["2011","Desierto"],["2007","Sadok Letaïef"],["2003","Tomás Undabeytia"],
   ["1999","Peter Uhlík; accésit: Patricia Aparicio y Juraj Bujdák"],["1995","Desierto"],["1991","Bella B. Smoliar-Zviagina"],
-  ["1987","Desierto (primera convocatoria)"],["1988","Matilde Forteza y Esmeralda Morillo; accésit: Inmaculada Palomo"]]},
+  ["1988","Matilde Forteza y Esmeralda Morillo; accésit: Inmaculada Palomo"],["1987","Desierto (primera convocatoria)"]]},
  {id:"serratosa", es:"Premio José María Serratosa (International Clay Conference)", en:"José María Serratosa Award (International Clay Conference)", l:[
   ["2017","Marwa Akkari (Universidad de Cartago, Túnez)"]]},
  {id:"medalla", es:"Medalla de la Sociedad Española de Arcillas (creada en 2001)", en:"Spanish Clay Society Medal (established 2001)", l:[
