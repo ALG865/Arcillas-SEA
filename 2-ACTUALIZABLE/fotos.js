@@ -12,16 +12,16 @@ window.FOTOS_SEA=[
 "f": "2023-reunion-nieto",
 "g": "reuniones",
 "y": 2023,
-"es": "Fernando Nieto imparte la conferencia plenaria «TEM y arcillas. La historia continúa» en la Reunión Científica de la SEA en el ICMM-CSIC (Madrid), 2023.",
-"en": "Fernando Nieto gives the plenary lecture “TEM and clays. The story continues” at the SEA Scientific Meeting at ICMM-CSIC (Madrid), 2023.",
+"es": "Fernando Nieto imparte la conferencia plenaria «TEM y arcillas. La historia continúa» en la Jornada Científica de la SEA en el ICMM-CSIC (Madrid), 2023.",
+"en": "Fernando Nieto gives the plenary lecture “TEM and clays. The story continues” at the SEA Scientific Day at ICMM-CSIC (Madrid), 2023.",
 "src": "Activities of the SEA in 2023"
 },
 {
 "f": "2021-reunion-posteres",
 "g": "reuniones",
 "y": 2021,
-"es": "Sesión de pósteres en la Reunión Científica de la SEA en la Facultad de Ciencias Geológicas (UCM), 2021.",
-"en": "Poster session at the SEA Scientific Meeting at the Faculty of Geological Sciences (UCM), 2021.",
+"es": "Sesión de pósteres en la Jornada Científica de la SEA en la Facultad de Ciencias Geológicas (UCM), 2021.",
+"en": "Poster session at the SEA Scientific Day at the Faculty of Geological Sciences (UCM), 2021.",
 "src": "Activities of the SEA in 2021"
 },
 {
