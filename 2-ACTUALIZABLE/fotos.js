@@ -778,7 +778,14 @@ window.FOTOS_SEA=[
 "f": "2017-premio-serratosa-akkari",
 "g": "premios",
 "y": 2017,
-"es": "Marwa Akkari (Universidad de Cartago, Túnez) recibe el Premio José María Serratosa en la 16th International Clay Conference (Granada, 2017).",
-"en": "Marwa Akkari (University of Carthage, Tunisia) receives the José María Serratosa Award at the 16th International Clay Conference (Granada, 2017)."
+"es": "Marwa Akkari (Universidad de Cartago, Túnez) recibe de F. Javier Huertas el Premio José María Serratosa en la 16th International Clay Conference (Granada, 2017).",
+"en": "Marwa Akkari (University of Carthage, Tunisia) receives the José María Serratosa Award from F. Javier Huertas at the 16th International Clay Conference (Granada, 2017)."
+},
+{
+"f": "2026-premio-jovenes-san-cipriano",
+"g": "premios",
+"y": 2026,
+"es": "Adrián San Cipriano Mata recibe el Premio a Jóvenes Investigadores de la SEA en la XXVIII Reunión Científica (Granada, 2026), con Pilar Aranda y Jaime Cuevas.",
+"en": "Adrián San Cipriano Mata receives the SEA Young Researchers Award at the 28th Scientific Meeting (Granada, 2026), with Pilar Aranda and Jaime Cuevas."
 }
 ];
