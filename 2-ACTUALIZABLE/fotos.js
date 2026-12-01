@@ -773,5 +773,12 @@ window.FOTOS_SEA=[
 "y": 2021,
 "es": "M.ª Carmen Hermosín y Juan Cornejo, junto a F. Javier Huertas y Emilia García Romero, en el homenaje que se les rindió en la Jornada Científica de la SEA (Facultad de CC. Geológicas, UCM, 19 de noviembre de 2021).",
 "en": "M.ª Carmen Hermosín and Juan Cornejo, with F. Javier Huertas and Emilia García Romero, at their tribute during the SEA Scientific Day (Faculty of Geological Sciences, UCM, 19 November 2021)."
+},
+{
+"f": "2017-premio-serratosa-akkari",
+"g": "premios",
+"y": 2017,
+"es": "Marwa Akkari (Universidad de Cartago, Túnez) recibe el Premio José María Serratosa en la 16th International Clay Conference (Granada, 2017).",
+"en": "Marwa Akkari (University of Carthage, Tunisia) receives the José María Serratosa Award at the 16th International Clay Conference (Granada, 2017)."
 }
 ];
