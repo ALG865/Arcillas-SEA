@@ -556,3 +556,14 @@ dl.interes{margin:1.2rem 0 .6rem}dl.interes dt{font-weight:600;margin-top:.9rem}
 
 dialog figure img{cursor:zoom-out}
 .fg-ampliar img{cursor:zoom-in}
+
+/* Publicaciones por pestañas */
+.pub-lista{list-style:none;margin:0;padding:0}
+.pub-lista li{display:grid;grid-template-columns:4.2rem 1fr auto;gap:.4rem 1rem;align-items:baseline;padding:.6rem 0;border-bottom:1px solid var(--linea,#d8d2c4)}
+.pub-lista li b{font-variant-numeric:tabular-nums}
+.pub-lista li .pequeno{white-space:nowrap;opacity:.7}
+.pub-n{font-size:.75em;opacity:.6;margin-left:.15rem}
+.pub-anios{display:grid;grid-template-columns:repeat(auto-fill,minmax(5.2rem,1fr));gap:.5rem}
+.pub-anios a{display:block;text-align:center;padding:.6rem 0;border:1px solid var(--linea,#d8d2c4);border-radius:.4rem;text-decoration:none;font-variant-numeric:tabular-nums}
+.pub-anios a:hover,.pub-anios a:focus-visible{border-color:currentColor}
+@media (max-width:600px){.pub-lista li{grid-template-columns:3.4rem 1fr}.pub-lista li .pequeno{grid-column:2}}

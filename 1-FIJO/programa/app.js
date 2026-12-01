@@ -746,12 +746,20 @@ P.reuniones=function(){
   main.innerHTML=cabezaPagina(U("nav.sociedad")[4][1],U("reunE"),migaSEA())+'<div class="envoltorio pagina-cuerpo">'+(clayPendiente()?'<div class="convocatoria" style="margin-bottom:3rem"><span class="fecha">20–26 '+(lang==="es"?"de junio de":"June")+' 2027</span><h2 class="h3">'+U("clayTit")+'</h2><p>'+U("clayTxt")+'</p><a href="https://clay.aipea.org/" target="_blank" rel="noopener">'+U("clayWeb")+'</a></div>':'')+'<div class="dos-col" style="align-items:start"><div><h2>'+U("nac")+'</h2>'+lista(SEA.reunionesNac)+'</div><div><h2>'+U("int")+'</h2>'+lista(SEA.reunionesInt)+'</div></div></div>';
 };
 function docURL(f){ return ((window.DOCS_FIJOS||[]).indexOf(f)>=0?"1-FIJO/archivo-historico/":"2-ACTUALIZABLE/documentos/")+f; }
-P.publicaciones=function(){
-  var G=[["glosario",U("glosarioPub")],["resumenes",U("resumenes")],["libros",U("libros")],["guias",U("guias")],["cursos",U("cursos")],["informes",U("actividades")]];
-  function li(p){ return '<li><a href="'+docURL(p.f)+'" target="_blank" rel="noopener">'+esc(L(p))+'</a> <span class="pequeno">PDF, '+num(p.mb)+' MB</span></li>'; }
-  main.innerHTML=cabezaPagina(U("nav.sociedad")[5][1],U("pubE"),migaSEA())+'<div class="envoltorio pagina-cuerpo">'+G.map(function(g){ var it=SEA.publicaciones.filter(function(p){return p.g===g[0];}); if(!it.length) return "";
-    return '<h2 style="margin-top:2rem">'+g[1]+'</h2><ul class="documentos">'+it.map(li).join("")+'</ul>'+(g[0]==="glosario"?'<p><a class="boton claro" href="#glosario">'+U("nav.sociedad")[6][1]+'</a></p>':'')+(g[0]==="informes"?'<p class="pequeno" style="margin-top:.8rem">'+(lang==="es"?"Desde 2011 los informes proceden de los boletines de la AIPEA. Todos los boletines, desde 1967, están en ":"Since 2011 the reports come from the AIPEA newsletters. All newsletters since 1967 are at ")+'<a href="https://aipea.org/newsletters/" target="_blank" rel="noopener">aipea.org/newsletters</a>.</p>':''); }).join("")+
-   '<h2 style="margin-top:2rem">'+U("interlab")+'</h2><p class="lectura">'+esc(L(SEA.interlab))+'</p></div>';
+P.publicaciones=function(arg){ var es=lang==="es";
+  var G=[["resumenes",U("resumenes")],["libros",U("libros")],["guias",U("guias")],["cursos",U("cursos")],["informes",U("actividades")],["glosario",U("glosarioPub")],["interlab",U("interlab")]].filter(function(g){ return g[0]==="interlab"?!!SEA.interlab:SEA.publicaciones.some(function(p){ return p.g===g[0]; }); });
+  var est=(G.some(function(g){ return g[0]===arg; }))?arg:G[0][0];
+  function items(g){ return SEA.publicaciones.filter(function(p){ return p.g===g; }).slice().sort(function(a,b){ return (+b.a||0)-(+a.a||0); }); }
+  function fila(p){ return '<li><b>'+(p.a||"")+'</b><a href="'+docURL(p.f)+'" target="_blank" rel="noopener">'+esc(L(p))+'</a><span class="pequeno">PDF · '+num(p.mb)+' MB</span></li>'; }
+  function cuerpo(){
+    if(est==="interlab") return '<p class="lectura">'+esc(L(SEA.interlab))+'</p>';
+    var it=items(est);
+    if(est==="informes") return '<p class="pequeno" style="margin:0 0 1rem">'+(es?"Informe anual «Activities of the SEA» enviado a la AIPEA. Pulsa un año para abrirlo.":"Annual report “Activities of the SEA” sent to AIPEA. Click a year to open it.")+'</p><div class="pub-anios">'+it.map(function(p){ return '<a href="'+docURL(p.f)+'" target="_blank" rel="noopener" title="'+esc(L(p))+'">'+p.a+'</a>'; }).join("")+'</div><p class="pequeno" style="margin-top:1.2rem">'+(es?"Desde 2011 los informes proceden de los boletines de la AIPEA. Todos los boletines, desde 1967, están en ":"Since 2011 the reports come from the AIPEA newsletters. All newsletters since 1967 are at ")+'<a href="https://aipea.org/newsletters/" target="_blank" rel="noopener">aipea.org/newsletters</a>.</p>';
+    return '<ul class="pub-lista">'+it.map(fila).join("")+'</ul>'+(est==="glosario"?'<p style="margin-top:1rem"><a class="boton claro" href="#glosario">'+U("nav.sociedad")[6][1]+'</a></p>':''); }
+  function pinta(){ document.getElementById("pub").innerHTML='<div class="fg-tabs" role="tablist">'+G.map(function(g){ var n=g[0]==="interlab"?0:items(g[0]).length; return '<button role="tab" aria-selected="'+(g[0]===est)+'" data-pt="'+g[0]+'">'+g[1]+(n>1?' <small class="pub-n">'+n+'</small>':'')+'</button>'; }).join("")+'</div><div role="tabpanel">'+cuerpo()+'</div>'; }
+  main.innerHTML=cabezaPagina(U("nav.sociedad")[5][1],U("pubE"),migaSEA())+'<div class="envoltorio pagina-cuerpo"><div id="pub"></div></div>';
+  pinta();
+  document.getElementById("pub").addEventListener("click",function(e){ var b=e.target.closest("button[data-pt]"); if(!b) return; est=b.dataset.pt; pinta(); history.replaceState(null,"",location.pathname+location.search+"#publicaciones/"+est); });
 };
 var gloLetra="", gloQ="";
 function sinAcentos(s){ return s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase(); }
