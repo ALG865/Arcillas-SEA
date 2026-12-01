@@ -759,5 +759,19 @@ window.FOTOS_SEA=[
 "y": 2014,
 "es": "Discusión ante un afloramiento, excursión a la cuenca del Tajo, XXIII Reunión Científica de la SEA (Toledo, septiembre de 2014).",
 "en": "Discussion at an outcrop, field trip to the Tagus basin, 23rd SEA Scientific Meeting (Toledo, September 2014)."
+},
+{
+"f": "2025-dublin-cartel",
+"g": "congresos",
+"y": 2025,
+"es": "J. Fernández-Barrenechea, Isabel Boullosa, Emilia García Romero y Javier García Rivas en el XVIII ICC (Dublín, 2025).",
+"en": "J. Fernández-Barrenechea, Isabel Boullosa, Emilia García Romero and Javier García Rivas at the 18th ICC (Dublin, 2025)."
+},
+{
+"f": "2021-hermosin-cornejo",
+"g": "reuniones",
+"y": 2021,
+"es": "M.ª Carmen Hermosín y Juan Cornejo con otros asistentes al homenaje que se les rindió en la Jornada Científica de la SEA (Facultad de CC. Geológicas, UCM, 19 de noviembre de 2021).",
+"en": "M.ª Carmen Hermosín and Juan Cornejo with other attendees at their tribute during the SEA Scientific Day (Faculty of Geological Sciences, UCM, 19 November 2021)."
 }
 ];
