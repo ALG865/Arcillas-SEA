@@ -785,7 +785,7 @@ window.FOTOS_SEA=[
 "f": "2026-premio-jovenes-san-cipriano",
 "g": "premios",
 "y": 2026,
-"es": "Adrián San Cipriano Mata recibe el Premio a Jóvenes Investigadores de la SEA en la XXVIII Reunión Científica (Granada, 2026), con Pilar Aranda y Jaime Cuevas.",
-"en": "Adrián San Cipriano Mata receives the SEA Young Researchers Award at the 28th Scientific Meeting (Granada, 2026), with Pilar Aranda and Jaime Cuevas."
+"es": "Adrián San Cipriano Mata recibe el Premio a Jóvenes Investigadores de la SEA en la XXVIII Reunión Científica (Granada, 2026), con Pilar Aranda, Jaime Cuevas y Ana Isabel Ruiz García.",
+"en": "Adrián San Cipriano Mata receives the SEA Young Researchers Award at the 28th Scientific Meeting (Granada, 2026), with Pilar Aranda, Jaime Cuevas and Ana Isabel Ruiz García."
 }
 ];

@@ -2,7 +2,7 @@
    Los años que faltan están pendientes de completar con el archivo de la Sociedad. */
 window.PALMARES = [
  {id:"jovenes", es:"Premio a Jóvenes Investigadores (reuniones científicas de la SEA)", en:"Young Researchers Award (SEA scientific meetings)", l:[
-  ["2025","Joab David Guerrero Proaño"],["2024","Alejandro Lorenzo"],["2023","Elisa Laita Florián"],
+  ["2026","Adrián San Cipriano Mata"],["2025","Joab David Guerrero Proaño"],["2024","Alejandro Lorenzo"],["2023","Elisa Laita Florián"],
   ["2022","Diego Domínguez-Carretero, Alex Tiewin Abu y Mar Morales-Hidalgo (reunión conjunta SEM-SEA)"],
   ["2021","Ana Filipa Cardoso Barra"],["2019","Elisa Laita Florián"],["2018","Ediana Paula Rebitski"],
   ["2016","José Manuel Moreno Maroto y Daniel González Santamaría"],["2015","Eulalia Gómez-Pantoja y Javier García Rivas"],
