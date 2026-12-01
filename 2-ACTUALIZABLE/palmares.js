@@ -25,6 +25,6 @@ window.PALMARES = [
  {id:"iniciacion", es:"Premio de Iniciación a la Investigación en Arcillas (trabajo fin de máster)", en:"Initiation in Clay Research Award (master’s thesis)", l:[
   ["2025","José Manuel Jiménez Barrera (Universidad de Huelva)"],["2022","Andrea García Vicente"],["2020","Adrián Lorenzo Hernández"],["2018","Yesenia Stephanie Martínez Lama"],["2016","Elisa Laita Florián"],["2014","Javier García Rivas e Inés Aguilar"],["2013","Cristina Ruiz García"]]},
  {id:"foto", es:"Premio de Fotografía Científica", en:"Scientific Photography Award", l:[
-  ["2025","Xabier Arroyo («Talco envuelto en algodón»)"],["2022","Xabier Arroyo («Greenalita en flor», V certamen)"],["2018","Ana M. Fernández-Díaz y Miguel Ángel Labajo («Clorita fractal», IV certamen)"],
+  ["2025","Xabier Arroyo («Talco entre algodones»)"],["2022","Xabier Arroyo («Greenalita en flor», V certamen)"],["2018","Ana M. Fernández-Díaz y Miguel Ángel Labajo («Clorita fractal», IV certamen)"],
   ["2016","M.ª Victoria Villar Galicia (1.er premio) y Xabier Arroyo (2.º premio), III certamen"],["2013","Emilia García-Romero (I certamen)"]]}
 ];
