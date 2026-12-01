@@ -20,8 +20,8 @@ window.PALMARES = [
   ["2002","Cerámicas de Sargadelos y Tolsa"]]},
  {id:"tolsa", es:"Premio Tolsa para jóvenes licenciados", en:"Tolsa Award for young graduates", l:[
   ["1980","B. Casal; accésit: J. L. Tirado"]]},
- {id:"galan", es:"Premio Emilio Galán (SEA y SEM)", en:"Emilio Galán Award (SEA and SEM)", l:[
-  ["2024","Mercedes Suárez"]]},
+ {id:"galan", es:"Premio Emilio Galán a la trayectoria científica (conjunto SEM-SEA; se concede en las reuniones conjuntas de ambas sociedades)", en:"Emilio Galán Award for a scientific career (joint SEM-SEA award, given at the joint meetings of both societies)", l:[
+  ["2025","Mercedes Suárez Barrios"]]},
  {id:"iniciacion", es:"Premio de Iniciación a la Investigación en Arcillas (trabajo fin de máster)", en:"Initiation in Clay Research Award (master’s thesis)", l:[
   ["2025","José Manuel Jiménez Barrera (Universidad de Huelva)"],["2022","Andrea García Vicente"],["2020","Adrián Lorenzo Hernández"],["2018","Yesenia Stephanie Martínez Lama"],["2016","Elisa Laita Florián"],["2014","Javier García Rivas e Inés Aguilar"],["2013","Cristina Ruiz García"]]},
  {id:"foto", es:"Premio de Fotografía Científica", en:"Scientific Photography Award", l:[
