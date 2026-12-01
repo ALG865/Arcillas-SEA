@@ -1,8 +1,8 @@
 /* Memoria histórica de la Junta Directiva. Fuentes: informes anuales «Activities of the SEA» 2005–2025, libro del 50 aniversario (2009), libros de resúmenes de las reuniones y jornadas de la SEA,
    semblanzas de socios de honor, boletines de la AIPEA (n.º 26, 1990; n.º 31, 1995; n.º 32, 1996; n.º 38, 2002), discurso de ingreso de Juan Cornejo en la Real Academia Sevillana de Ciencias y currículum de Miguel Ortega Huertas. Los periodos marcados «hacia» o «por confirmar» están pendientes de revisar con el archivo de la SEA. */
 window.PRESIDENTES = [
- {n:"Vicente Aleixandre", p:{es:"1959–1971 (Grupo Español de Minerales de la Arcilla, GEMA)",en:"1959–1971 (Spanish Clay Minerals Group, GEMA)"}},
- {n:"Juan Luis Martín Vivaldi", p:{es:"1971–1974, primer presidente de la SEA",en:"1971–1974, first SEA president"}},
+ {n:"Vicente Aleixandre", p:{es:"1959–1969 (Grupo Español de Minerales de la Arcilla, GEMA)",en:"1959–1969 (Spanish Clay Minerals Group, GEMA)"}},
+ {n:"Juan Luis Martín Vivaldi", p:{es:"1969–1974, primer presidente de la SEA (elegido en junio de 1969; acta de constitución en 1971)",en:"1969–1974, first SEA president (elected June 1969; deed of incorporation 1971)"}},
  {n:"José María Serratosa", p:{es:"Diciembre de 1974 (Granada) – 1979",en:"December 1974 (Granada) – 1979"}},
  {n:"José Antonio Rausell Colom", p:{es:"Septiembre de 1979 (Santander) – 1984",en:"September 1979 (Santander) – 1984"}},
  {n:"Emilio Galán Huertos", p:{es:"Septiembre de 1984 (Madrid) – 1991",en:"September 1984 (Madrid) – 1991"}},
@@ -19,7 +19,7 @@ window.PRESIDENTES = [
 ];
 window.JUNTAS = [
  {a:"1959", t:{es:"Junta Directiva del GEMA",en:"GEMA Board"}, m:"Presidente: Vicente Aleixandre · Secretario: Juan L. Martín Vivaldi · Vocales: Manuel Muñoz Taboadela, Francisco González García, Francisco Castell-Landete"},
-  {a:"1971", t:{es:"Primera Junta Directiva de la SEA (acta fundacional, Madrid, 7 de julio de 1971)",en:"First SEA Board (founding charter, Madrid, 7 July 1971)"}, m:"Presidente: Juan L. Martín Vivaldi · Vicepresidente: José M.ª Serratosa Márquez · Secretario: Joaquín Bermúdez Polonio · Tesorero: Rafael Campos Ginart · Vocales: Francisco Mingarro Martín, Francisco Arredondo Verdú, José L. de Justo Alpañés, José M.ª Fernández Navarro"},
+  {a:"1969", t:{es:"Primera Junta Directiva de la SEA (elegida en Madrid el 14 de junio de 1969; acta fundacional del 7 de julio de 1971)",en:"First SEA Board (elected in Madrid on 14 June 1969; founding charter of 7 July 1971)"}, m:"Presidente: Juan L. Martín Vivaldi · Vicepresidente: José M.ª Serratosa Márquez · Secretario: Joaquín Bermúdez Polonio · Tesorero: Rafael Campos Ginart · Vocales: Francisco Mingarro Martín, Francisco Arredondo Verdú, José L. de Justo Alpañés, José M.ª Fernández Navarro"},
  {a:"1974", t:{es:"Junta elegida en Granada (13 de diciembre de 1974)",en:"Board elected in Granada (13 December 1974)"}, m:"Presidente: José M.ª Serratosa Márquez · Vicepresidente: Juan de Dios López González · Secretario: Francisco López Aguayo · Tesorero: Rafael Campos Ginart · Vocales: Antonio Hidalgo, Francisco Mingarro Martín, Francisco Aragón, José M.ª Fernández Navarro"},
  {a:"1979", t:{es:"Junta elegida en Santander (septiembre de 1979)",en:"Board elected in Santander (September 1979)"}, m:"Presidente: José Antonio Rausell Colom · Vicepresidente: Emilio Galán Huertos · Secretario: M. Doval · Tesorero: A. Sánchez · Vocales: Antonio Hidalgo, Francisco Aragón, S. Martín, Antonio Álvarez"},
  {a:"1981", t:{es:"Junta elegida en Madrid (11 de diciembre de 1981)",en:"Board elected in Madrid (11 December 1981)"}, m:"Presidente: José Antonio Rausell Colom · Vicepresidente: José Linares González · Secretario: M. Doval · Tesorera: Magdalena Rodas González · Vocales: S. Martín, Antonio Álvarez, M. Sánchez-Camazano, A. Ruiz-Amil"},
