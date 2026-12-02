@@ -8,6 +8,8 @@
     if(O.indexOf(d)>=0) return false;
     if(M[d]&&M[d]!==sec){ var T=dict(M[d]); if(T){ (T[M[d]]=T[M[d]]||[]).push(z); return false; } }
     return true; }); }); });
+  /* ocultar también en las publicaciones recientes de socios (homónimos, etc.) */
+  var PS=window.PUBLICACIONES_SOCIOS; if(PS&&PS.obras) PS.obras=PS.obras.filter(function(z){ return O.indexOf(String(z.doi||"").toLowerCase().replace(/^https?:\/\/(dx\.)?doi\.org\//,""))<0; });
   /* citas de los destacados: la cifra más reciente de los rankings */
   var D=window.DESTACADOS||{}; Object.keys(D).forEach(function(sec){ D[sec]=D[sec].filter(function(z){ return O.indexOf(String(z.doi).toLowerCase())<0; });
     D[sec].forEach(function(z){ F.forEach(function(R){ Object.keys(R).forEach(function(k){ R[k].forEach(function(x){ if(String(x.doi||"").toLowerCase()===String(z.doi).toLowerCase()&&(x.c||0)>(z.c||0)) z.c=x.c; }); }); }); }); });

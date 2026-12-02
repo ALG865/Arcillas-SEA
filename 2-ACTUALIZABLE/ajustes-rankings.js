@@ -3,7 +3,7 @@
    anadir:   {"doi": "apartado"}  → candidato de 3-AUTOMATICO/candidatos.js revisado y aprobado: entra en ese apartado.
    rechazar: ["doi", ...]         → candidato revisado y rechazado: no se vuelve a proponer.
    mover:    {"doi": "apartado"}  → pasa un trabajo ya publicado a otro apartado.
-   ocultar:  ["doi", ...]         → no se muestra.
+   ocultar:  ["doi", ...]         → no se muestra (rankings y «Publicaciones científicas recientes de los socios»; p. ej., homónimos).
    Los DOI en minúsculas y sin https://doi.org/. */
 window.AJUSTES_RANKINGS={
  "anadir": {
@@ -111,5 +111,6 @@ window.AJUSTES_RANKINGS={
   "10.1016/j.clay.2013.02.003"
  ],
  "mover": {},
- "ocultar": []
+ "ocultar": [
+  "10.1186/s40798-026-00992-4",]
 };
