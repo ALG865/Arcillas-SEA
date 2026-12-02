@@ -7,6 +7,14 @@
    Los DOI en minúsculas y sin https://doi.org/. */
 window.AJUSTES_RANKINGS={
  "anadir": {
+  "10.1016/j.clay.2013.12.002": "farmacia",
+  "10.1016/j.jconrel.2013.03.034": "farmacia",
+  "10.1039/c0jm01211d": "farmacia",
+  "10.1016/s0010-8545(98)00216-1": "catalisis",
+  "10.1016/j.clay.2009.09.008": "cemento",
+  "10.1016/j.conbuildmat.2008.07.001": "estructural",
+  "10.1021/es970341l": "agricultura",
+  "10.1016/j.jhazmat.2016.02.028": "agua",
   "10.2136/sssaj1998.03615995006200040009x": "agricultura",
   "10.1080/03601239909373237": "agricultura",
   "10.1039/c3cp53258e": "nanocompuestos",
