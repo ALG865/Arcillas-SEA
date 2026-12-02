@@ -602,3 +602,6 @@ details.aport .destacados{margin:.6rem 0 .4rem;font-size:var(--f-s)}
 .res-grupo h2 small{color:var(--tinta2);font-weight:400;margin-left:.3rem}
 .res-mas summary{cursor:pointer;color:var(--terracota);font-size:var(--f-s);margin:.4rem 0}
 .texto-largo .firma{text-align:right;font-style:italic;margin-top:1.5rem}
+
+.glo-buscar{display:block;margin:0 0 1.2rem}
+.glo-pub{margin-top:1.4rem}
