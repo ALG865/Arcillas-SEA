@@ -6,9 +6,11 @@
  *   - publicaciones.js : artículos de los socios de los últimos 24 meses
  *   - aportaciones.js  : trabajos más citados por aplicación (actualiza las citas)
  *   - geo-refs.js      : trabajos más citados de geología (actualiza las citas)
- *   - candidatos.js    : trabajos de socios que podrían entrar en los rankings; NO se muestran
- *                        hasta que Claude los revisa (2-ACTUALIZABLE/ajustes-rankings.js)
- *   - otras.js         : otras contribuciones españolas (solo actualiza citas)
+ *   - candidatos.js    : solo los candidatos aprobados antes a mano (2-ACTUALIZABLE/ajustes-rankings.js).
+ *                        Los trabajos nuevos de socios entran SOLOS en los rankings si pasan todas las
+ *                        comprobaciones (ver 3b); si no, se descartan. No hay cola de revisión manual.
+ *   - otras.js         : otras contribuciones españolas, rehecho entero cada vez con reglas estrictas (ver 3c)
+ *   - 2-ACTUALIZABLE/noticias.xml : canal RSS de noticias; se rehace CADA NOCHE si noticias.js ha cambiado
  * Datos: OpenAlex (https://openalex.org), gratuito.
  *
  * Se programa en el cron A DIARIO (por ejemplo a las 4:00). El propio programa decide:
@@ -17,7 +19,9 @@
  *   - el resto de los días no hace nada y termina en un segundo.
  * Para forzar una actualización ahora:  php actualizar.php --forzar
  *
- * Todo lo privado (lista de socios, configuración, registro) está en esta misma carpeta,
+ * Regla general: ante cualquier duda, un trabajo NO se publica.
+ *
+ * Todo lo privado (lista de socios, nombres-sea.json, configuración, registro) está en esta misma carpeta,
  * que debe estar FUERA de public_html.
  */
 
@@ -99,8 +103,51 @@ function resumen($w) {
     ksort($pos); return implode(' ', $pos);
 }
 function doi_limpio($d) { return strtolower(str_replace('https://doi.org/', '', (string)$d)); }
+// Término de arcillas en el TÍTULO (más estricto que $TEMA: sin cemento, cerámica ni zeolitas a secas)
+$TEMA_TIT = '/clay|argil|arcill|smectit|montmorillon|bentonit|kaolin|caolin|metakaol|\billit|sepiolit|palygorsk|attapulg|vermiculit|chlorit|halloysit|hectorit|saponit|stevensit|kerolit|beidellit|nontronit|phyllosilic|pyrophyllit|\btalc\b|glauconit|celadonit|imogolit|allophan|layered double hydroxide|hydrotalc|\bldhs?\b|porcelain|stoneware|\bbricks?\b|\badobe\b|earthen|maya blue|corrensit|rectorit|tosudit|sudoit|dickit|nacrit/';
+function arcilla_titulo($w) { global $TEMA_TIT; return (bool)preg_match($TEMA_TIT, norm($w['title'] ?? '')); }
+// ¿Se parece el nombre a algún socio actual o histórico? (inicial del nombre + primer apellido). Ante la duda, sí.
+$NOMBRES_SEA = [];
+function parecido_socio($nombre) {
+    global $NOMBRES_SEA;
+    $t = array_values(array_filter(explode(' ', preg_replace('/[^a-z ]/', ' ', str_replace(['-', '.'], ' ', norm($nombre)))), fn($x) => $x !== '' && !in_array($x, ['de', 'del', 'la', 'las', 'los', 'y', 'i', 'von', 'van', 'der'])));
+    if (count($t) < 2) return true;
+    $ini = $t[0][0]; $resto = array_slice($t, 1);
+    foreach ($NOMBRES_SEA as $x) if ($x['i'] === $ini && in_array($x['ap'][0], $resto)) return true;
+    return false;
+}
+// Canal RSS de noticias (2-ACTUALIZABLE/noticias.xml) a partir de noticias.js; solo si noticias.js ha cambiado
+function rss_noticias($WEB) {
+    $W = rtrim($WEB, '/'); $js = "$W/2-ACTUALIZABLE/noticias.js"; $xml = "$W/2-ACTUALIZABLE/noticias.xml";
+    if (!is_file($js) || (is_file($xml) && filemtime($xml) >= filemtime($js))) return;
+    $t = file_get_contents($js); $i = strpos($t, '[', (int)strpos($t, 'window.NOTICIAS')); $j = strrpos($t, ']');
+    $N = json_decode(substr($t, $i, $j - $i + 1), true);
+    if (!is_array($N)) { registro('RSS: no se pudo leer noticias.js'); return; }
+    preg_match('/<link rel="canonical" href="([^"]+)"/', (string)@file_get_contents("$W/index.html"), $m);
+    $base = rtrim($m[1] ?? 'https://sea-arcillas.es/', '/') . '/';
+    usort($N, fn($a, $b) => strcmp($b['fecha'] ?? '', $a['fecha'] ?? ''));
+    $e = fn($x) => htmlspecialchars((string)$x, ENT_XML1 | ENT_QUOTES, 'UTF-8');
+    $items = '';
+    foreach (array_slice($N, 0, 20) as $n) {
+        $id = $n['id'] ?? '';
+        if ($id === '') {   // igual que idNoticia() de app.js
+            $x = (string)($n['es']['n'] ?? '');
+            if (class_exists('Normalizer')) $x = Normalizer::normalize($x, Normalizer::FORM_D);
+            $x = mb_strtolower(preg_replace('/\p{Mn}/u', '', $x), 'UTF-8');
+            $x = trim(preg_replace('/[^a-z0-9]+/', '-', $x), '-');
+            $id = ($n['fecha'] ?? '') . '-' . substr($x, 0, 50);
+        }
+        $url = $base . '#noticias/' . $id;
+        $fecha = gmdate('D, d M Y H:i:s', strtotime(($n['fecha'] ?? 'now') . ' 09:00:00 UTC')) . ' GMT';
+        $items .= '<item><title>' . $e($n['es']['n'] ?? '') . '</title><link>' . $e($url) . '</link><guid isPermaLink="true">' . $e($url) . '</guid><pubDate>' . $fecha . '</pubDate><description>' . $e($n['es']['t'] ?? '') . '</description></item>';
+    }
+    file_put_contents("$xml.tmp", '<?xml version="1.0" encoding="UTF-8"?>' . "\n" . '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Sociedad Española de Arcillas: noticias y convocatorias</title><link>' . $e($base) . '</link><atom:link href="' . $e($base) . '2-ACTUALIZABLE/noticias.xml" rel="self" type="application/rss+xml"/><description>Noticias, convocatorias y eventos de la Sociedad Española de Arcillas (SEA).</description><language>es</language>' . $items . "</channel></rss>\n");
+    rename("$xml.tmp", $xml);
+    registro('RSS: noticias.xml actualizado');
+}
 
 // ---------------------------------------------------------------------------
+rss_noticias($WEB);   // cada noche, aunque no toque la actualización completa
 $estado = leer_json("$DIR/estado.json", []);
 $ultima = $estado['ultima_completa'] ?? '2000-01-01';
 $pendiente = $estado['fase'] ?? null;
@@ -113,8 +160,10 @@ $socios = array_values(array_filter($socios, fn($s) => !in_array($s['n'], $honor
 $excl = array_map('strtolower', leer_json("$DIR/pubs-excluidas.json", []));
 $incl = array_map('strtolower', leer_json("$DIR/pubs-incluidas.json", []));
 $cache = leer_json("$DIR/socios-openalex.json", []);
+$NOMBRES_SEA = leer_json("$DIR/nombres-sea.json", []);   // socios actuales e históricos (privado)
+if (!$NOMBRES_SEA) { registro('Falta nombres-sea.json: no se actualiza otras.js'); }
 $revisados = array_flip(leer_json("$DIR/ya-revisados.json", []));   // trabajos ya valorados al montar los rankings: no se vuelven a proponer
-$TEMA = '/clay|arcilla|smectit|montmorillon|bentonit|kaolin|caolin|illit|sepiolit|palygorsk|attapulg|vermiculit|chlorit|tosudit|halloysit|hectorit|saponit|stevensit|kerolit|beidellit|nontronit|phyllosilic|pyrophyllit|\btalc|\bmicas?\b|glauconit|celadonit|imogolit|aluminum silicate|layered double|hydrotalc|hydrocalumit|ldh|zeolit|geopolym|metakaol|calcined clay|\bcement|ceramic|porcelain|brick|\btiles?\b|metapelit/';
+$TEMA = '/clay|arcilla|smectit|montmorillon|bentonit|kaolin|caolin|illit|sepiolit|palygorsk|attapulg|vermiculit|chlorit|tosudit|halloysit|hectorit|saponit|stevensit|kerolit|beidellit|nontronit|phyllosilic|pyrophyllit|\btalc|\bmicas?\b|glauconit|celadonit|imogolit|aluminum silicate|layered double|hydrotalc|hydrocalumit|\bldhs?\b|zeolit|geopolym|metakaol|calcined clay|\bcement|ceramic|porcelain|brick|\btiles?\b|metapelit/';
 
 try {
     // 1. Identificadores de OpenAlex de los socios nuevos (los ya buscados están en socios-openalex.json)
@@ -207,55 +256,129 @@ try {
             if ($c !== null && $c > ($z['c'] ?? 0)) { $z['c'] = $c; $cambios++; }
         }
         unset($secs, $sec, $z);
-        // 3b. Candidatos: trabajos de socios con más de 50 citas que aún no están en los rankings.
-        //     NO se publican: quedan en 3-AUTOMATICO/candidatos.js hasta que Claude los revisa y los aprueba
-        //     en 2-ACTUALIZABLE/ajustes-rankings.js («anadir») o los rechaza («rechazar»).
+        // 3b. Trabajos nuevos de socios con más de 50 citas. Entran SOLOS en su apartado si cumplen TODO:
+        //     - un socio firma con su identificador de OpenAlex, su nombre y su centro del listado de la SEA;
+        //     - revista científica, artículo o revisión; término de arcillas en el TÍTULO;
+        //     - al menos tantas citas como el trabajo menos citado del apartado.
+        //     Si falla algo, se descarta (ante la duda, no se publica). Los rechazados y ocultos de
+        //     2-ACTUALIZABLE/ajustes-rankings.js no se vuelven a considerar.
         $aj = leer_js(rtrim($WEB, '/') . '/2-ACTUALIZABLE/ajustes-rankings.js') ?? [];
         $ya = $revisados;
         foreach (array_keys($aj['anadir'] ?? []) as $x) $ya[doi_limpio($x)] = 1;
-        foreach (array_merge($aj['rechazar'] ?? [], $aj['ocultar'] ?? []) as $x) $ya[doi_limpio($x)] = 1;
+        $vetados = [];
+        foreach (array_merge($aj['rechazar'] ?? [], $aj['ocultar'] ?? []) as $x) { $ya[doi_limpio($x)] = 1; $vetados[doi_limpio($x)] = 1; }
+        foreach ($excl as $x) $vetados[doi_limpio($x)] = 1;
+        $minimo = function ($L) { $c = []; foreach ($L as $z) if (empty($z['p']) && !empty($z['doi'])) $c[] = $z['c'] ?? 0; return $c ? min($c) : PHP_INT_MAX; };
+        $entra = function ($k, $sec, $z) use (&$D, &$todos, $minimo) {
+            if (!isset($D[$k][$sec]) || ($z['c'] ?? 0) < $minimo($D[$k][$sec])) return false;
+            $D[$k][$sec][] = ['a' => $z['a'], 'y' => $z['y'], 't' => $z['t'], 'r' => $z['r'], 'c' => $z['c'], 'doi' => $z['doi']];
+            usort($D[$k][$sec], fn($a, $b) => (empty($b['p']) ? 0 : 1) - (empty($a['p']) ? 0 : 1) ?: ($b['c'] ?? 0) - ($a['c'] ?? 0));
+            $todos[$z['doi']] = 1; return true;
+        };
         $cand = leer_js("$AUTO/candidatos.js") ?? [];
-        $ap = [];   // aprobados: se quedan en candidatos.js, porque la web los toma de ahí
+        $ap = [];   // aprobados a mano antes: se quedan en candidatos.js, porque la web los toma de ahí
         foreach (array_keys($aj['anadir'] ?? []) as $x) $ap[doi_limpio($x)] = 1;
-        foreach ($cand as $doi => $z) {
+        $nuevos = 0; $descartados = 0;
+        foreach ($cand as $doi => $z) {   // la antigua cola de revisión se resuelve con las reglas nuevas
             if (isset($ap[$doi])) { $cand[$doi]['aprobado'] = true; continue; }
-            if (isset($todos[$doi]) || isset($ya[$doi])) unset($cand[$doi]);
+            unset($cand[$doi]);
+            if (isset($todos[$doi]) || isset($ya[$doi])) continue;
+            if (preg_match($TEMA_TIT, norm($z['t'] ?? '')) && $entra($z['k'], $z['sec'], $z)) { $nuevos++; registro("Rankings: entra {$z['doi']} en {$z['sec']}"); }
+            else $descartados++;
         }
-        $nuevos = 0;
         foreach (['aportaciones', 'geologia'] as $k) {
             foreach ($consultas[$k] ?? [] as $sec => $qs) {
                 if (!isset($D[$k][$sec])) continue;
-                registro("Rankings: buscando candidatos en $k/$sec");
+                registro("Rankings: buscando trabajos nuevos en $k/$sec");
                 foreach ($qs as $q) foreach ($lotesG as $lote) {
                     $d = oa('works', ['per-page' => 25, 'sort' => 'cited_by_count:desc', 'select' => $CAMPOS, 'filter' => 'author.id:' . implode('|', $lote) . ",cited_by_count:>50,type:article|review,title_and_abstract.search:$q"]);
                     foreach ($d['results'] as $w) {
                         $doi = doi_limpio($w['doi'] ?? '');
-                        if (!$doi || isset($todos[$doi]) || isset($ya[$doi]) || isset($cand[$doi]) || in_array("https://doi.org/$doi", $excl) || in_array($doi, $excl)) continue;
+                        if (!$doi || isset($todos[$doi]) || isset($ya[$doi]) || isset($vetados[$doi])) continue;
                         if (($w['primary_location']['source']['type'] ?? '') !== 'journal') continue;
-                        if (!preg_match($TEMA, norm(($w['title'] ?? '') . ' ' . resumen($w)))) continue;
+                        if (!arcilla_titulo($w)) { $ya[$doi] = 1; continue; }
                         $quien = [];
                         foreach ($w['authorships'] ?? [] as $au) {
                             $s = $porid[basename($au['author']['id'] ?? '')] ?? null;
                             if ($s && nombre_socio($au, $s) && firma_socio($au, $s)) $quien[] = $s['n'];
                         }
-                        if (!$quien) continue;
+                        if (!$quien) { $ya[$doi] = 1; continue; }
                         $au = array_map(fn($x) => $x['author']['display_name'] ?? '', $w['authorships'] ?? []);
-                        $cand[$doi] = ['k' => $k, 'sec' => $sec, 'a' => count($au) > 2 ? $au[0] . ' y otros' : implode(' y ', $au),
-                            'y' => $w['publication_year'] ?? null, 't' => $w['title'] ?? '', 'r' => $w['primary_location']['source']['display_name'] ?? '',
-                            'c' => $w['cited_by_count'] ?? 0, 'doi' => $doi, 'socios' => array_values(array_unique($quien)), 'desde' => date('Y-m-d')];
-                        $nuevos++;
+                        $z = ['a' => count($au) > 2 ? $au[0] . ' y otros' : implode(' y ', $au), 'y' => $w['publication_year'] ?? null,
+                            't' => $w['title'] ?? '', 'r' => $w['primary_location']['source']['display_name'] ?? '', 'c' => $w['cited_by_count'] ?? 0, 'doi' => $doi];
+                        if ($entra($k, $sec, $z)) { $nuevos++; registro("Rankings: entra $doi en $sec (" . implode(', ', array_unique($quien)) . ')'); }
+                        $ya[$doi] = 1;
                     }
                 }
             }
         }
-        // citas al día de los candidatos que ya estaban
+        // citas al día de los candidatos aprobados
         foreach (array_chunk(array_keys($cand), 40) as $lote) {
             $d = oa('works', ['per-page' => 50, 'select' => 'doi,cited_by_count', 'filter' => 'doi:' . implode('|', array_map(fn($x) => "https://doi.org/$x", $lote))]);
             foreach ($d['results'] as $w) { $x = doi_limpio($w['doi']); if (isset($cand[$x])) $cand[$x]['c'] = max($cand[$x]['c'], $w['cited_by_count'] ?? 0); }
         }
-        escribir_js("$AUTO/candidatos.js", 'CANDIDATOS', (object)$cand, 'Candidatos para los rankings, pendientes de revisión con Claude. La web no los muestra hasta que se aprueban en 2-ACTUALIZABLE/ajustes-rankings.js.');
+
+        // 3c. Otras contribuciones españolas: se rehace entero. Un trabajo entra solo si cumple TODO:
+        //     - más de 200 citas; revista científica; artículo o revisión; término de arcillas en el TÍTULO;
+        //     - el primer o el último autor firma con un centro español Y su centro actual (OpenAlex) está en España;
+        //     - ningún autor es ni ha sido socio: ni por identificador de OpenAlex ni por parecido de nombre
+        //       (nombres-sea.json: socios actuales e históricos);
+        //     - no está en los rankings de socios ni en las listas de excluidos, rechazados u ocultos.
+        //     Se quedan los 5 más citados de cada apartado. Ante cualquier duda, el trabajo no entra.
+        if ($NOMBRES_SEA) {
+            $idsSEA = [];
+            foreach ($cache as $L) foreach ($L as $x) $idsSEA[$x] = 1;
+            $deSocios = [];
+            foreach (['aportaciones', 'geologia'] as $k) foreach ($D[$k] as $sec) foreach ($sec as $z) if (!empty($z['doi'])) $deSocios[doi_limpio($z['doi'])] = 1;
+            foreach (array_keys($ap) as $x) $deSocios[$x] = 1;
+            $prevO = $D['otras']; $O = []; $visto = []; $autCache = [];
+            foreach (['aportaciones', 'geologia'] as $k) foreach ($consultas[$k] ?? [] as $sec => $qs) {
+                registro("Otras contribuciones: $sec");
+                foreach ($qs as $q) {
+                    $d = oa('works', ['per-page' => 50, 'sort' => 'cited_by_count:desc', 'select' => 'id,doi,title,publication_year,cited_by_count,type,authorships,primary_location',
+                        'filter' => "institutions.country_code:ES,cited_by_count:>200,type:article|review,title_and_abstract.search:$q"]);
+                    $pend = [];
+                    foreach ($d['results'] as $w) {
+                        $doi = doi_limpio($w['doi'] ?? '');
+                        if (!$doi || isset($deSocios[$doi]) || isset($vetados[$doi]) || isset($visto["$sec|$doi"])) continue;
+                        $visto["$sec|$doi"] = 1;
+                        if (($w['primary_location']['source']['type'] ?? '') !== 'journal' || !arcilla_titulo($w)) continue;
+                        $A = $w['authorships'] ?? [];
+                        if (!$A) continue;
+                        $socio = false;
+                        foreach ($A as $au) if (isset($idsSEA[basename($au['author']['id'] ?? '')]) || parecido_socio($au['author']['display_name'] ?? '')) { $socio = true; break; }
+                        if ($socio) continue;
+                        $esES = fn($au) => (bool)array_filter($au['institutions'] ?? [], fn($i) => ($i['country_code'] ?? '') === 'ES');
+                        $lider = [];
+                        foreach ([$A[0], $A[count($A) - 1]] as $au) if ($esES($au) && !empty($au['author']['id'])) $lider[] = basename($au['author']['id']);
+                        if (!$lider) continue;
+                        $pend[] = [$w, $doi, array_unique($lider)];
+                    }
+                    // centro actual de los autores que dirigen (en lote)
+                    $faltan = []; foreach ($pend as $p) foreach ($p[2] as $x) if (!isset($autCache[$x])) $faltan[$x] = 1;
+                    foreach (array_chunk(array_keys($faltan), 50) as $lote) {
+                        $r = oa('authors', ['per-page' => 50, 'select' => 'id,last_known_institutions', 'filter' => 'openalex:' . implode('|', $lote)]);
+                        foreach ($r['results'] as $a) $autCache[basename($a['id'])] = (bool)array_filter($a['last_known_institutions'] ?? [], fn($i) => ($i['country_code'] ?? '') === 'ES');
+                    }
+                    foreach ($pend as [$w, $doi, $lider]) {
+                        $ok = false; foreach ($lider as $x) if (!empty($autCache[$x])) $ok = true;
+                        if (!$ok) continue;
+                        $au = array_map(fn($x) => $x['author']['display_name'] ?? '', $w['authorships']);
+                        $O[$sec][$doi] = ['a' => count($au) > 3 ? implode(', ', array_slice($au, 0, 3)) . ' y otros' : (count($au) > 1 ? implode(', ', array_slice($au, 0, -1)) . ' y ' . end($au) : $au[0]),
+                            'y' => $w['publication_year'] ?? null, 't' => $w['title'] ?? '', 'r' => $w['primary_location']['source']['display_name'] ?? '', 'c' => $w['cited_by_count'] ?? 0, 'doi' => $doi];
+                    }
+                }
+            }
+            $D['otras'] = [];
+            foreach ($O as $sec => $L) { $L = array_values($L); usort($L, fn($a, $b) => $b['c'] - $a['c']); $D['otras'][$sec] = array_slice($L, 0, 5); }
+            $n0 = 0; foreach ($prevO as $L) $n0 += count($L);
+            $n1 = 0; foreach ($D['otras'] as $L) $n1 += count($L);
+            if ($n1 < 0.5 * $n0) { registro("Otras contribuciones: $n1 frente a $n0 la vez anterior; parece un fallo, no se cambia otras.js"); $D['otras'] = $prevO; }
+            else registro("Otras contribuciones: $n1 trabajos (antes $n0)");
+        }
+        escribir_js("$AUTO/candidatos.js", 'CANDIDATOS', (object)$cand, 'Candidatos aprobados a mano antes del cambio a la actualización automática (2-ACTUALIZABLE/ajustes-rankings.js, «anadir»). Los trabajos nuevos ya no pasan por aquí: entran solos en los rankings si cumplen todas las comprobaciones.');
         foreach ($F as $k => [$f, $v]) if ($D[$k]) escribir_js("$AUTO/$f", $v, $D[$k], 'Generado automáticamente desde OpenAlex; no editar a mano. Correcciones: 2-ACTUALIZABLE/ajustes-rankings.js');
-        registro("Rankings: $cambios citas actualizadas, $nuevos candidatos nuevos (" . count($cand) . ' pendientes de revisión)');
+        registro("Rankings: $cambios citas actualizadas, $nuevos trabajos nuevos de socios publicados, $descartados candidatos antiguos descartados");
     }
 
     $estado = ['ultima_completa' => date('Y-m-d'), 'fase' => null];
