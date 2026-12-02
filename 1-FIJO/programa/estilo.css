@@ -249,7 +249,7 @@ details.especialistas tr+tr th,details.especialistas tr+tr td{border-top:1px sol
 .documentos li{padding:.45rem 0;border-bottom:1px solid var(--sepiolita);list-style:none}
 .semblanzas{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:1.6rem 1.2rem}
 .semblanzas a{text-decoration:none;color:var(--tinta)}
-.semblanzas img{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:var(--r);background:var(--sepiolita);filter:grayscale(1)}
+.semblanzas img{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:var(--r);background:var(--sepiolita)}
 .semblanzas h4,
 .semblanzas h3.h4,
 .semblanzas h2.h4{margin:.6rem 0 0}
