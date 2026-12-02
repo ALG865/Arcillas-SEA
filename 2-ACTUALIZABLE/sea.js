@@ -74,7 +74,7 @@ window.SEA = {
  inscripcion:{word:"",pdf:"2-ACTUALIZABLE/documentos/Ficha-inscripcion-SEA.pdf"},
  interlab:{es:"En 2014 la SEA puso en marcha un ejercicio colectivo de cuantificación de arcillas por difracción de rayos X con una veintena de laboratorios. Sus resultados se presentaron en la reunión de Toledo (2014) y en Euroclay 2015, y dieron paso a una segunda fase basada en difractogramas comunes. Comité: Mercedes Suárez, Patricia Aparicio, Emilia García-Romero y Alberto López Galindo.",
    en:"In 2014 the SEA launched a collective exercise on clay quantification by X-ray diffraction with some twenty laboratories. Results were presented at the Toledo meeting (2014) and at Euroclay 2015, and led to a second phase based on shared diffractograms. Committee: Mercedes Suárez, Patricia Aparicio, Emilia García-Romero and Alberto López Galindo."},
- semblanzasFoto:{"martin-vivaldi":"2018/06/FotoVivaldi.png",serratosa:"2018/06/Foto-Serratosa.jpg",galan:"2019/09/Galan.jpg",rausell:"2019/09/Rausell-Colom.jpg",veniale:"2019/09/Veniale.jpg",macewan:"2019/09/MacEwan.jpg"},
+ semblanzasFoto:{"martin-vivaldi":"2018/06/FotoVivaldi.png",serratosa:"2018/06/Foto-Serratosa.jpg",galan:"2019/09/Galan.jpg",rausell:"2019/09/Rausell-Colom.jpg",veniale:"2019/09/Veniale.jpg",macewan:"2019/09/MacEwan.jpg",nir:"2026/12/Shlomo-Nir.jpg"},
  historiaFotos:["2018/01/P5141732_Trancos-2.jpg","2018/01/Martin-Vivaldi-en-EEUU-1950-1.jpg"]
 };
 
