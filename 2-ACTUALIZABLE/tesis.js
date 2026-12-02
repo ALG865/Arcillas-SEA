@@ -14,6 +14,7 @@ window.TESIS=[
 ["1972", "Emilio Galán Huertos", "Caolines españoles: geología, mineralogía y génesis", "Universidad Complutense de Madrid", "Juan Luis Martín Vivaldi", ""],
 ["1972", "Francisco López Aguayo", "Mineralogía de las arcillas de la facies Wealdense española", "Universidad Complutense de Madrid", "Juan Luis Martín Vivaldi", "https://eprints.ucm.es/id/eprint/51981/1/5304757916.pdf"],
 ["1973", "Juan Cornejo Suero", "Conversión catalítica de ácido acético en acetona sobre óxidos de los elementos de la primera serie de transición", "Universidad de Sevilla", "", "https://dialnet.unirioja.es/servlet/tesis?codigo=285939"],
+["1974", "Eduardo Ruiz-Hitzky", "Contribution à l'étude des réactions de greffage de groupements organiques sur les surfaces minérales. Greffage de la sépiolite", "Université Catholique de Louvain (Bélgica)", "José J. Fripiat", ""],
 ["1974", "Enrique Barahona Fernández", "Arcillas de ladrillería de la provincia de Granada: evaluación de algunos ensayos de materias primas", "Universidad de Granada", "Juan Luis Martín Vivaldi y José Linares González", ""],
 ["1976", "Juan Poyato Ferrera", "Génesis, constitución y propiedades de yacimientos de caolín de Sierra Morena occidental", "Universidad de Sevilla", "Francisco González García", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O797/detalle"],
 ["1977", "M.ª Jesús Sánchez Martín", "Interacción de pesticidas organofosforados con montmorillonita", "Universidad de Salamanca", "María Sánchez Camazano", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O1701/detalle"],
