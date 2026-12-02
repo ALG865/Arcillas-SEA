@@ -596,4 +596,3 @@ dialog figure img{cursor:zoom-out}
 .tesis-sin{display:inline-block;margin-left:.4rem;font-size:var(--f-xs);padding:0 .45rem;border-radius:999px;background:var(--caolin);border:1px solid var(--sepiolita)}
 @media(max-width:600px){.tesis-ficha{grid-template-columns:1fr;gap:.2rem}}
 .tesis-ficha[hidden],.tesis-dec[hidden],.tesis-decadas a[hidden]{display:none}
-.dest-crit{margin:-.2rem 0 1rem;font-style:italic}
