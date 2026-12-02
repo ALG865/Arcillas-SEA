@@ -910,6 +910,7 @@ function indiceBusqueda(){ var es=lang==="es", I=[];
   ((window.PUBLICACIONES_SOCIOS||{}).obras||[]).forEach(function(o){ I.push({t:o.t,u:o.doi||"#pubsocios",x:(o.a||[]).join(", ")+" ("+o.y+"). "+(o.r||""),k:K.rec}); });
   (window.JUNTAS||[]).forEach(function(j){ I.push({t:L(j.t)+" ("+j.a+")",u:"#junta",x:j.m||"",k:K.jun}); });
   (SEA.junta||[]).forEach(function(p){ I.push({t:p.n,u:"#junta",x:L(p.c)+". "+(p.o||""),k:K.jun}); });
+  (SEA.internacional||[]).forEach(function(b){ (b.it||[]).forEach(function(x){ I.push({t:L(x),u:"#sociedad",x:L(b.g),k:es?"Presencia internacional":"International presence"}); }); });
   (window.PALMARES||[]).forEach(function(g){ (g.l||[]).forEach(function(e){ I.push({t:e[1],u:"#premios",x:(es?g.es:g.en)+" ("+e[0]+")",k:K.pre}); }); });
   (SEA.honor||[]).forEach(function(h){ I.push({t:h[1],u:"#premios",x:(es?"Socio de honor":"Honorary member")+" ("+h[0]+")",k:K.pre}); });
   (SEA.distinciones||[]).forEach(function(d){ I.push({t:d.n,u:"#premios",x:d.p+" ("+d.a+")",k:K.pre}); });
@@ -924,7 +925,7 @@ P.buscar=function(arg){ var es=lang==="es", q=decodeURIComponent(arg||"");
     var RX=p.map(function(w){ return new RegExp("(^|[^a-z0-9])"+w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")); });
     var res=indiceBusqueda().map(function(e){ var t=sinAcentos(e.t), x=sinAcentos(e.x), s=0; RX.forEach(function(r){ if(r.test(t)) s+=5; if(r.test(x)) s+=1; }); return {e:e,s:s,todas:RX.every(function(r){ return r.test(t)||r.test(x); })}; }).filter(function(r){ return r.todas; }).sort(function(a,b){ return b.s-a.s; });
     var grupos=[], porK={}; res.forEach(function(r){ if(!porK[r.e.k]){ porK[r.e.k]=[]; grupos.push(r.e.k); } porK[r.e.k].push(r); });
-    var ORD=es?["Glosario","Páginas","Tesis doctorales","Trabajos pioneros y otros altamente citados","Publicaciones recientes de socios","Publicaciones de la SEA","Juntas directivas","Premios y distinciones","Semblanzas","Noticias","Minerales","Fotos"]:["Glossary","Pages","Doctoral theses","Pioneering and highly cited papers","Recent publications by members","SEA publications","Boards","Awards and honours","Profiles","News","Minerals","Photos"];
+    var ORD=es?["Glosario","Páginas","Presencia internacional","Tesis doctorales","Trabajos pioneros y otros altamente citados","Publicaciones recientes de socios","Publicaciones de la SEA","Juntas directivas","Premios y distinciones","Semblanzas","Noticias","Minerales","Fotos"]:["Glossary","Pages","International presence","Doctoral theses","Pioneering and highly cited papers","Recent publications by members","SEA publications","Boards","Awards and honours","Profiles","News","Minerals","Photos"];
     grupos.sort(function(a,b){ return (ORD.indexOf(a)+99)%99-(ORD.indexOf(b)+99)%99; });
     function li(r){ var e=r.e, frag=e.d||e.x; var i=sinAcentos(frag).indexOf(p[0]); frag=!frag?"":frag.length<=260?frag:((i>60?"…":"")+frag.slice(Math.max(0,i-60),Math.max(0,i-60)+220)+"…");
       return '<li><a href="'+esc(e.u)+'"'+(/^https?:|\.pdf$/i.test(e.u)?' target="_blank" rel="noopener"':'')+'>'+esc(e.t)+'</a>'+(frag?'<p>'+esc(frag)+'</p>':'')+'</li>'; }
