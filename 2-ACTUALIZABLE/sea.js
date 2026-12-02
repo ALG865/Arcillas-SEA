@@ -9,7 +9,7 @@ window.SEA = {
          en:["Geology and sedimentology","Mineralogy and geochemistry","Crystallography, structure and modelling","Physico-chemical properties","Soil science","Clay deposits","Industrial use","Catalysis and modified clays (pillared clays, organoclays)","Advanced materials: nanocomposites, hybrids and bionanocomposites","Health: pharmacy, cosmetics and pelotherapy","Agriculture and remediation of soils and water","Environment, clay barriers and geotechnical applications","Archaeometry","Monuments and heritage"]},
  red:{es:"Forma parte de la Asociación Internacional para el Estudio de las Arcillas (AIPEA) y de la Asociación Europea de Grupos de Arcilla (ECGA), y es una de las sociedades coeditoras de la revista Clay Minerals. Su sede, como la de la AIPEA, está en el Instituto Andaluz de Ciencias de la Tierra (IACT-CSIC).",
       en:"It is a member of the International Association for the Study of Clays (AIPEA) and of the European Clay Groups Association (ECGA), and is one of the co-publishing societies of the journal Clay Minerals. Its seat, like that of AIPEA, is at the Andalusian Institute of Earth Sciences (IACT-CSIC)."},
- socios:{es:"Más de un centenar de socios, especialistas en muy distintas materias, y el CIEMAT como socio colectivo.",en:"More than a hundred members from many fields, and CIEMAT as a corporate member."},
+ socios:{es:"Más de 90 socios, especialistas en muy distintas materias, y el CIEMAT como socio colectivo.",en:"More than 90 members from many fields, and CIEMAT as a corporate member."},
  sede:"Instituto Andaluz de Ciencias de la Tierra (IACT-CSIC). Avda. de las Palmeras, 4. 18100 Armilla (Granada)",
  correo:"sea@sea-arcillas.es", secretaria:"secretaria@sea-arcillas.es",
  hitos:[
