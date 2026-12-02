@@ -34,6 +34,14 @@ window.TESIS=[
 "https://digibug.ugr.es/bitstream/10481/28635/1/FCI_T_3_63.pdf"
 ],
 [
+"1980",
+"Rafael Delgado Calvo-Flores",
+"Edafología y geoquímica de las alteraciones superficiales en la cuenca alta del río Dílar (Sierra Nevada)",
+"Universidad de Granada",
+"José Linares González y Enrique Barahona Fernández",
+"http://hdl.handle.net/10481/52673"
+],
+[
 "1982",
 "Fernando Nieto García",
 "Las cloritas de las Cordilleras Béticas",
@@ -98,6 +106,14 @@ window.TESIS=[
 "http://hdl.handle.net/10481/14146"
 ],
 [
+"1992",
+"Carlos J. Sánchez Jiménez",
+"Estudio mineralógico y genético de las arcillas fibrosas de la cuenca de Carrión de Calatrava (Ciudad Real)",
+"Universidad de Granada",
+"Anselmo Acosta Echeverría",
+"https://dialnet.unirioja.es/servlet/tesis?codigo=107420"
+],
+[
 "1993",
 "Francisca Martínez Ruiz",
 "Geoquímica y mineralogía del tránsito Cretácico-Terciario en las Cordilleras Béticas y en la cuenca Vasco-Cantábrica",
@@ -106,12 +122,36 @@ window.TESIS=[
 "http://hdl.handle.net/10481/33236"
 ],
 [
+"1993",
+"Ángel Sánchez Bellón",
+"Caracterización mineralógica y geoquímica del tránsito Mioceno-Plioceno en las cuencas de Vera y Sorbas (Almería)",
+"",
+"",
+"https://dialnet.unirioja.es/servlet/tesis?codigo=110612"
+],
+[
 "1994",
 "Javier Cuadros Ojeda",
 "Estudio cinético experimental de la transformación de esmectita en ilita",
 "Universidad de Granada",
 "José Linares González",
 "https://dialnet.unirioja.es/servlet/tesis?codigo=121448"
+],
+[
+"1994",
+"María José de la Torre López",
+"Estudio de los materiales de construcción en la Alhambra",
+"",
+"",
+"https://dialnet.unirioja.es/servlet/tesis?codigo=121280"
+],
+[
+"1996",
+"M.ª Cruz Zuluaga Ibargallartu",
+"Estudio diagenético y sedimentario de la formación de Gordexola (flanco sur del anticlinorio de Bilbao, Vizcaya)",
+"",
+"",
+"https://dialnet.unirioja.es/servlet/tesis?codigo=214120"
 ],
 [
 "1996",
@@ -128,6 +168,38 @@ window.TESIS=[
 "",
 "",
 "https://dialnet.unirioja.es/servlet/tesis?codigo=200044"
+],
+[
+"1997",
+"M.ª Pilar Mata Campo",
+"Caracterización y evolución mineralógicas de la cuenca mesozoica de Cameros (Soria, La Rioja)",
+"",
+"",
+"https://dialnet.unirioja.es/servlet/tesis?codigo=113889"
+],
+[
+"2000",
+"Francisco Ignacio Franco Duro",
+"Comportamiento térmico de los complejos de intercalación de minerales del grupo del caolín con acetato potásico, hidracina y dimetil sulfóxido",
+"",
+"",
+"https://dialnet.unirioja.es/servlet/tesis?codigo=235639"
+],
+[
+"2000",
+"Sonsoles Leguey Galán",
+"La Torre del Oro (Sevilla): entorno medioambiental y caracterización y estado de conservación de los materiales de construcción",
+"",
+"",
+"https://dialnet.unirioja.es/servlet/tesis?codigo=261664"
+],
+[
+"2001",
+"Carmen B. Molina Caballero",
+"Síntesis y caracterización de arcillas pilareadas y su aplicación como catalizadores en la reducción catalítica selectiva de NOx",
+"",
+"",
+"https://dialnet.unirioja.es/servlet/tesis?codigo=71444"
 ],
 [
 "2001",
@@ -147,11 +219,11 @@ window.TESIS=[
 ],
 [
 "2003",
-"Pedro Ignacio Iriarte Lecumberri",
-"Formación de minerales de la arcilla en el sistema SiO2-Al2O3-Fe2O3-MgO-Na2O-H2O entre 150 y 225 ºC",
+"José Antonio Martínez Díaz",
+"Comportamiento físico-químico de la bentonita bajo condiciones naturales de temperatura y pH. Análogo natural del almacenamiento geológico profundo",
 "Universidad de Granada",
-"José Linares González, Francisco Javier Huertas Puerta y Sabine Petit",
-"http://hdl.handle.net/10481/56172"
+"Emilia Caballero Mesa y Concepción Jiménez de Cisneros",
+"https://dialnet.unirioja.es/servlet/tesis?codigo=143048"
 ],
 [
 "2003",
@@ -160,6 +232,14 @@ window.TESIS=[
 "",
 "",
 "https://dialnet.unirioja.es/servlet/tesis?codigo=171676"
+],
+[
+"2003",
+"Pedro Ignacio Iriarte Lecumberri",
+"Formación de minerales de la arcilla en el sistema SiO2-Al2O3-Fe2O3-MgO-Na2O-H2O entre 150 y 225 ºC",
+"Universidad de Granada",
+"José Linares González, Francisco Javier Huertas Puerta y Sabine Petit",
+"http://hdl.handle.net/10481/56172"
 ],
 [
 "2004",
@@ -179,19 +259,19 @@ window.TESIS=[
 ],
 [
 "2006",
-"Raúl Fernández Martín",
-"Transporte reactivo de disoluciones alcalinas en la interfase mortero de cemento-bentonita",
-"Universidad Autónoma de Madrid",
-"",
-"http://hdl.handle.net/10486/2549"
-],
-[
-"2006",
 "María Luisa Rozalén Astudillo",
 "Mecanismo y velocidad de disolución de montmorillonita en soluciones de electrolitos inertes. Influencia del pH y la temperatura",
 "Universidad de Granada",
 "Francisco Javier Huertas Puerta y José Linares González",
 "http://hdl.handle.net/10481/1043"
+],
+[
+"2006",
+"Raúl Fernández Martín",
+"Transporte reactivo de disoluciones alcalinas en la interfase mortero de cemento-bentonita",
+"Universidad Autónoma de Madrid",
+"",
+"http://hdl.handle.net/10486/2549"
 ],
 [
 "2010",
@@ -200,6 +280,14 @@ window.TESIS=[
 "",
 "",
 "http://hdl.handle.net/10261/31427"
+],
+[
+"2010",
+"Felipe Bruna",
+"Aplicación de hidrotalcitas como adsorbentes para la reducción de la contaminación por plaguicidas de aguas y suelos",
+"",
+"",
+"http://hdl.handle.net/10261/66284"
 ],
 [
 "2011",
@@ -227,11 +315,11 @@ window.TESIS=[
 ],
 [
 "2012",
-"Mercedes Regadío García",
-"Difusión de contaminantes bajo vertederos urbanos en suelos arcillosos",
-"Universidad Autónoma de Madrid",
+"Eva M. Manchado Macías",
+"Arcillas especiales de Tamame de Sayago (Zamora): mineralogía, génesis y propiedades",
+"Universidad de Salamanca",
 "",
-"http://hdl.handle.net/10486/9040"
+"https://doi.org/10.14201/gredos.121190"
 ],
 [
 "2012",
@@ -240,6 +328,14 @@ window.TESIS=[
 "Universidad de Salamanca",
 "",
 "https://doi.org/10.14201/gredos.121384"
+],
+[
+"2012",
+"Mercedes Regadío García",
+"Difusión de contaminantes bajo vertederos urbanos en suelos arcillosos",
+"Universidad Autónoma de Madrid",
+"",
+"http://hdl.handle.net/10486/9040"
 ],
 [
 "2014",
@@ -259,19 +355,19 @@ window.TESIS=[
 ],
 [
 "2016",
-"Cristina Fernández Barranco",
-"Caracterización de nanocomposites poliamida 66/sepiolita y su comportamiento tras la degradación",
-"Universidad de Jaén",
-"",
-"http://hdl.handle.net/10953/711"
-],
-[
-"2016",
 "Chiara Cappelli",
 "Study of the dissolution kinetics of montmorillonite, biotite and phlogopite (2:1 phyllosilicates) and reaction mechanisms",
 "Universidad de Granada",
 "",
 "http://hdl.handle.net/10481/40151"
+],
+[
+"2016",
+"Cristina Fernández Barranco",
+"Caracterización de nanocomposites poliamida 66/sepiolita y su comportamiento tras la degradación",
+"Universidad de Jaén",
+"",
+"http://hdl.handle.net/10953/711"
 ],
 [
 "2017",
@@ -280,6 +376,14 @@ window.TESIS=[
 "Universidad de Jaén",
 "",
 "http://hdl.handle.net/10953/858"
+],
+[
+"2018",
+"Ana María Borrego Sánchez",
+"Interacción de prazicuantel con excipientes inorgánicos micro- y nanoestructurados",
+"Universidad de Granada",
+"",
+"http://hdl.handle.net/10481/54777"
 ],
 [
 "2018",
@@ -296,14 +400,6 @@ window.TESIS=[
 "Universidad Complutense de Madrid",
 "",
 "https://eprints.ucm.es/id/eprint/56646/1/T41186.pdf"
-],
-[
-"2018",
-"Ana María Borrego Sánchez",
-"Interacción de prazicuantel con excipientes inorgánicos micro- y nanoestructurados",
-"Universidad de Granada",
-"",
-"http://hdl.handle.net/10481/54777"
 ],
 [
 "2019",
