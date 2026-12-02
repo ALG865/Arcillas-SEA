@@ -684,6 +684,14 @@ window.FOTOS_SEA=[
 "en": "Participants in the SEMSEA 2025 meeting (Seville, January 2025)."
 },
 {
+"f": "2022-estambul-beca-garcia-vicente",
+"g": "premios",
+"y": 2022,
+"es": "Andrea García Vicente recibe de Reiner Dohrmann, presidente de la AIPEA, una de las becas de viaje para estudiantes de la AIPEA en el XVII ICC (Estambul, 2022).",
+"en": "Andrea García Vicente receives from Reiner Dohrmann, AIPEA President, one of the AIPEA student travel grants at the 17th ICC (Istanbul, 2022).",
+"src": "Archivo de la SEA"
+},
+{
 "f": "2025-sevilla-premio-galan",
 "g": "premios",
 "y": 2025,
