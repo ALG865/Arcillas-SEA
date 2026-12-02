@@ -920,7 +920,7 @@ function indiceBusqueda(){ var es=lang==="es", I=[];
 function sinAcentos(s){ return String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase(); }
 P.buscar=function(arg){ var es=lang==="es", q=decodeURIComponent(arg||"");
   main.innerHTML=cabezaPagina(es?"Buscar en la web":"Search the website","",migaSEA())+'<div class="envoltorio pagina-cuerpo"><form id="fbuscar" class="buscador" role="search"><input id="qbuscar" type="search" value="'+esc(q)+'" placeholder="'+(es?"Por ejemplo: sepiolita, cerámica, Marte…":"For example: sepiolite, ceramics, Mars…")+'" aria-label="'+(es?"Buscar":"Search")+'" autofocus><button class="boton">'+(es?"Buscar":"Search")+'</button></form><div id="rbuscar"></div></div>';
-  function busca(q){ var p=sinAcentos(q).split(/\s+/).filter(function(w){ return w.length>1; }), R=$("#rbuscar"); if(!p.length){ R.innerHTML=""; return; }
+  function busca(q){ var p0=sinAcentos(q).split(/\s+/).filter(function(w){ return w.length>1; }), p=p0.filter(function(w){ return w.length>2; }), R=$("#rbuscar"); if(!p.length) p=p0; if(!p.length){ R.innerHTML=""; return; }
     var RX=p.map(function(w){ return new RegExp("(^|[^a-z0-9])"+w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")); });
     var res=indiceBusqueda().map(function(e){ var t=sinAcentos(e.t), x=sinAcentos(e.x), s=0; RX.forEach(function(r){ if(r.test(t)) s+=5; if(r.test(x)) s+=1; }); return {e:e,s:s,todas:RX.every(function(r){ return r.test(t)||r.test(x); })}; }).filter(function(r){ return r.todas; }).sort(function(a,b){ return b.s-a.s; });
     var grupos=[], porK={}; res.forEach(function(r){ if(!porK[r.e.k]){ porK[r.e.k]=[]; grupos.push(r.e.k); } porK[r.e.k].push(r); });
