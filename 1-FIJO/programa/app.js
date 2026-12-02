@@ -457,10 +457,12 @@ function refLi(z){ var es=lang==="es", a=nomAutor(z.a); return '<li>'+esc(es?a:a
 function otrasES(id){ var O=(window.OTRAS_ES||{})[id]; if(!O||!O.length) return "";
   return '<details class="aport"><summary>'+U("otrasT")+' ('+O.length+')</summary><p class="pequeno">'+U("otrasI")+'</p><ul>'+O.map(refLi).join("")+'</ul></details>'; }
 function destacados(id){ var D=(window.DESTACADOS||{})[id], es=lang==="es"; if(!D||!D.length) return "";
-  return '<div class="destacados"><h3 class="h4">'+U("aportT")+'</h3>'+D.map(function(z){ var t=L(z); return '<article><h4 class="h5">'+esc(t.t)+'</h4><p>'+esc(t.x)+'</p><p class="dest-ref">'+esc(es?z.a:z.a.replace(/ y otros/g," et al.").replace(/ y /g," and "))+' ('+z.y+'). <i>'+esc(z.r)+'</i>. <a href="https://doi.org/'+esc(z.doi)+'" target="_blank" rel="noopener">'+(es?"Ver el artículo":"View the article")+'</a>'+'</p></article>'; }).join("")+'</div>'; }
+  return '<div class="destacados">'+D.map(function(z){ var t=L(z); return '<article><h4 class="h5">'+esc(t.t)+'</h4><p>'+esc(t.x)+'</p><p class="dest-ref">'+esc(es?z.a:z.a.replace(/ y otros/g," et al.").replace(/ y /g," and "))+' ('+z.y+'). <i>'+esc(z.r)+'</i>. <a href="https://doi.org/'+esc(z.doi)+'" target="_blank" rel="noopener">'+(es?"Ver el artículo":"View the article")+'</a>'+'</p></article>'; }).join("")+'</div>'; }
+function bloqueAport(id,A){ var D=(window.DESTACADOS||{})[id]||[], n=D.length+(A?A.length:0); if(!n) return "";
+  return '<details class="aport"><summary>'+U("aportT")+' ('+n+')</summary>'+destacados(id)+(A&&A.length?'<ul>'+A.map(refLi).join("")+'</ul>':'')+'</details>'; }
 function sinDest(id,A){ var d=((window.DESTACADOS||{})[id]||[]).map(function(z){ return z.doi.toLowerCase(); }); return (A||[]).filter(function(z){ return d.indexOf(String(z.doi||"").toLowerCase())<0; }); }
 function aportes(id){ var A=sinDest(id,(window.APORTES||{})[id]);
-  return destacados(id)+(A&&A.length?'<details class="aport"><summary>'+U("aportT")+' ('+A.length+')</summary><ul>'+A.map(refLi).join("")+'</ul></details>':'')+otrasES(id); }
+  return bloqueAport(id,A)+otrasES(id); }
 P.aplicaciones=function(arg){ if(arg){ GRUPOS_APL.forEach(function(q){ if(q.ids.indexOf(arg)>=0) aplTab=q.id; }); }
   main.innerHTML=cabezaPagina(navI("aplicaciones")[1],U("aplE"),migaArcillas())+'<div class="envoltorio pagina-cuerpo"><p class="intro-aport">'+U("aportI")+'</p>'+bloquesApl()+'</div>';
   var caja=$(".salto-apl").parentNode;
@@ -611,7 +613,7 @@ function modDeMineral(id){ var M=[]; (window.MODIFICADAS||[]).forEach(function(g
 P.geologia=function(arg){ var es=lang==="es", G=window.GEOLOGIA||[], R=window.GEO_REFS||{};
   var ent=es?"Las arcillas guardan la memoria de la Tierra: registran el clima, la temperatura y la edad de las rocas, el movimiento de las fallas y la historia de los suelos, e incluso la presencia de agua en Marte.":"Clays hold the Earth's memory: they record climate, the temperature and age of rocks, fault movement and soil history, and even the presence of water on Mars.";
   main.innerHTML=cabezaPagina(navI("geologia")[1],ent,migaArcillas())+'<div class="envoltorio pagina-cuerpo"><div class="afines">'+G.map(function(b){ var x=b[lang], r=sinDest(b.id,R[b.id]);
-    return '<div class="afin" id="geo-'+b.id+'"><h2 class="h3">'+esc(x.n)+'</h2><p>'+esc(x.t)+'</p>'+(b.id==="marte"?'<p class="apl-min"><a href="#historia/marte">'+esc(L(HISTORIAS[2]).n)+'</a></p>':'')+destacados(b.id)+(r.length?'<details class="aport"><summary>'+U("aportT")+' ('+r.length+')</summary><ul>'+r.map(refLi).join("")+'</ul></details>':'')+otrasES(b.id)+'</div>'; }).join("")+'</div></div>'; if(arg){ var c=document.getElementById("geo-"+arg); if(c) setTimeout(function(){ c.scrollIntoView({block:"start"}); },50); } };
+    return '<div class="afin" id="geo-'+b.id+'"><h2 class="h3">'+esc(x.n)+'</h2><p>'+esc(x.t)+'</p>'+(b.id==="marte"?'<p class="apl-min"><a href="#historia/marte">'+esc(L(HISTORIAS[2]).n)+'</a></p>':'')+bloqueAport(b.id,r)+otrasES(b.id)+'</div>'; }).join("")+'</div></div>'; if(arg){ var c=document.getElementById("geo-"+arg); if(c) setTimeout(function(){ c.scrollIntoView({block:"start"}); },50); } };
 P.galeria=function(){
   var todas=imgSEA().concat([].concat.apply([],Object.keys(SEM).filter(function(k){return minById(k);}).map(imgIOC)),imgLibre().filter(function(i){return minById(i.m);}));
   var mins=[]; todas.forEach(function(i){ if(mins.indexOf(i.m)<0) mins.push(i.m); });
