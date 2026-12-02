@@ -1,6 +1,22 @@
 /* Galería fotográfica de la SEA: personas, reuniones y congresos. Fuentes: informes anuales «Activities of the SEA» (ECGA) y libros de resúmenes de la SEA. */
 window.FOTOS_SEA=[
 {
+"f": "1996-granada-hispano-italiana",
+"g": "congresos",
+"y": 1996,
+"es": "Mesa de la II Reunión hispano-italiana sobre minerales de la arcilla (Granada, 19–21 de septiembre de 1996). Entre otros, Miguel Ortega, Emilio Galán, Inmaculada Palomo y el rector de la Universidad de Granada, Lorenzo Morillas.",
+"en": "Panel of the 2nd Spanish-Italian Meeting on Clay Minerals (Granada, 19–21 September 1996). Among others, Miguel Ortega, Emilio Galán, Inmaculada Palomo and the Rector of the University of Granada, Lorenzo Morillas.",
+"src": "Universidad de Granada (50 años de Geología en la UGR)"
+},
+{
+"f": "1997-santiago-sargadelos",
+"g": "reuniones",
+"y": 1997,
+"es": "Javier Luque, Isabel González, Magdalena Rodas, Inmaculada Palomo y Miguel Ortega en Sargadelos, durante la XIV Reunión de la SEA (Santiago de Compostela, 1997).",
+"en": "Javier Luque, Isabel González, Magdalena Rodas, Inmaculada Palomo and Miguel Ortega at Sargadelos, during the 14th SEA Meeting (Santiago de Compostela, 1997).",
+"src": "Universidad de Granada (50 años de Geología en la UGR)"
+},
+{
 "f": "2025-asamblea-corrala",
 "g": "reuniones",
 "y": 2025,
