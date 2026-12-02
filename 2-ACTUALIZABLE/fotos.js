@@ -692,6 +692,14 @@ window.FOTOS_SEA=[
 "src": "Archivo de la SEA"
 },
 {
+"f": "2022-tunez-premio-garcia-vicente",
+"g": "premios",
+"y": 2022,
+"es": "Andrea García Vicente recibe un premio a la mejor presentación en la conferencia internacional CAV2022 (Hammamet, Túnez, diciembre de 2022).",
+"en": "Andrea García Vicente receives a best presentation award at the CAV2022 international conference (Hammamet, Tunisia, December 2022).",
+"src": "Archivo de la SEA"
+},
+{
 "f": "2025-sevilla-premio-galan",
 "g": "premios",
 "y": 2025,
