@@ -1,460 +1,97 @@
 /* Tesis doctorales sobre arcillas de socios de la SEA o dirigidas por socios.
-   [año, autor, título (original), universidad, director/es, enlace al repositorio]. Campos vacíos: dato no confirmado. Fuentes: repositorios, Dialnet, TESEO (exportación por director) y lista de tesis de Geología de la UGR. */
+   [año, autor, título (original), universidad, director/es, enlace al repositorio]. Campos vacíos: dato no confirmado. Fuentes: repositorios, Dialnet, TESEO y lista de tesis de Geología de la UGR. */
 window.TESIS=[
-[
-"1966",
-"Purificación Fenoll Hach-Alí",
-"Complejos orgánicos de silicatos, comportamiento térmico y estructura",
-"Universidad de Granada",
-"Juan Luis Martín Vivaldi",
-""
-],
-[
-"1968",
-"Nicolás Bellinfante Crocci",
-"Caracteres químicos, morfológicos, mineralogía y génesis de los suelos de Sierra Morena occidental",
-"Universidad de Sevilla",
-"",
-"https://hdl.handle.net/11441/83063"
-],
-[
-"1972",
-"Francisco López Aguayo",
-"Mineralogía de las arcillas de la facies Wealdense española",
-"Universidad Complutense de Madrid",
-"",
-"https://eprints.ucm.es/id/eprint/51981/1/5304757916.pdf"
-],
-[
-"1979",
-"Eduardo Sebastián Pardo",
-"Mineralogía de los materiales plio-pleistocenos de la depresión de Guadix-Baza (Granada)",
-"Universidad de Granada",
-"Manuel Rodríguez Gallego",
-"https://digibug.ugr.es/bitstream/10481/28635/1/FCI_T_3_63.pdf"
-],
-[
-"1980",
-"Rafael Delgado Calvo-Flores",
-"Edafología y geoquímica de las alteraciones superficiales en la cuenca alta del río Dílar (Sierra Nevada)",
-"Universidad de Granada",
-"José Linares González y Enrique Barahona Fernández",
-"http://hdl.handle.net/10481/52673"
-],
-[
-"1982",
-"Fernando Nieto García",
-"Las cloritas de las Cordilleras Béticas",
-"Universidad de Granada",
-"Manuel Rodríguez Gallego",
-"http://hdl.handle.net/10481/28702"
-],
-[
-"1985",
-"Blanca Casal Piga",
-"Estudio de la interacción de compuestos macrocíclicos (éteres-corona y criptandos) con filosilicatos",
-"Universidad Complutense de Madrid",
-"",
-"https://eprints.ucm.es/id/eprint/53239/1/5309868568.pdf"
-],
-[
-"1986",
-"Alberto López Galindo",
-"Las facies oscuras del Cretácico medio en la zona Subbética: mineralogía y sedimentación",
-"Universidad de Granada",
-"Purificación Fenoll Hach-Alí y María del Carmen Comas Minondo",
-"http://hdl.handle.net/10481/28654"
-],
-[
-"1987",
-"Inmaculada Palomo Delgado",
-"Mineralogía y geoquímica de sedimentos pelágicos del Jurásico inferior de las Cordilleras Béticas (SE de España)",
-"Universidad de Granada",
-"Miguel Ortega Huertas",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=63208"
-],
-[
-"1988",
-"Emilia García Romero",
-"Estudio mineralógico y estratigráfico de las arcillas de las facies centrales del Neógeno del borde sur de la cuenca del Tajo",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=197213"
-],
-[
-"1988",
-"Esmeralda Morillo González",
-"Interacción de varios plaguicidas con montmorillonita y vermiculita y sus complejos de decilamonio, y con ácidos húmicos y fúlvicos",
-"Universidad de Sevilla",
-"",
-"https://idus.us.es/handle/11441/78903"
-],
-[
-"1989",
-"Javier Arostegi",
-"La diagénesis en los materiales pelíticos de la zona central de la cuenca Vasco-Cantábrica y anticlinorio de Bilbao",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=215245"
-],
-[
-"1991",
-"Francisco Javier Huertas Puerta",
-"Síntesis hidrotermal de caolinita: estudio cinético",
-"Universidad de Granada",
-"José Linares González",
-"http://hdl.handle.net/10481/14146"
-],
-[
-"1992",
-"Carlos J. Sánchez Jiménez",
-"Estudio mineralógico y genético de las arcillas fibrosas de la cuenca de Carrión de Calatrava (Ciudad Real)",
-"Universidad de Granada",
-"Anselmo Acosta Echeverría",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=107420"
-],
-[
-"1993",
-"Francisca Martínez Ruiz",
-"Geoquímica y mineralogía del tránsito Cretácico-Terciario en las Cordilleras Béticas y en la cuenca Vasco-Cantábrica",
-"Universidad de Granada",
-"Miguel Ortega Huertas e Inmaculada Palomo Delgado",
-"http://hdl.handle.net/10481/33236"
-],
-[
-"1993",
-"Ángel Sánchez Bellón",
-"Caracterización mineralógica y geoquímica del tránsito Mioceno-Plioceno en las cuencas de Vera y Sorbas (Almería)",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=110612"
-],
-[
-"1994",
-"Javier Cuadros Ojeda",
-"Estudio cinético experimental de la transformación de esmectita en ilita",
-"Universidad de Granada",
-"José Linares González",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=121448"
-],
-[
-"1994",
-"María José de la Torre López",
-"Estudio de los materiales de construcción en la Alhambra",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=121280"
-],
-[
-"1996",
-"César Viseras Iborra",
-"Caracterización de distintos materiales de origen mineral para su empleo en la elaboración de medicamentos: esmectitas, paligorskitas, sepiolitas",
-"Universidad de Granada",
-"Alberto López Galindo",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=126786"
-],
-[
-"1996",
-"M.ª Cruz Zuluaga Ibargallartu",
-"Estudio diagenético y sedimentario de la formación de Gordexola (flanco sur del anticlinorio de Bilbao, Vizcaya)",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=214120"
-],
-[
-"1996",
-"Patricia Aparicio Fernández",
-"Determinación del orden-desorden de la caolinita por difracción de rayos X e infrarrojo en caolines y rocas caoliníferas: influencia de la mineralogía en la exactitud y reproducibilidad de las medidas",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=261904"
-],
-[
-"1997",
-"Jacinto Alonso Azcárate",
-"Evolución de los filosilicatos y génesis de los yacimientos de pirita: su relación con las facies sedimentarias y el metamorfismo en la cuenca de Cameros. Cretácico inferior. La Rioja-Soria",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=200044"
-],
-[
-"1997",
-"M.ª Pilar Mata Campo",
-"Caracterización y evolución mineralógicas de la cuenca mesozoica de Cameros (Soria, La Rioja)",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=113889"
-],
-[
-"1998",
-"Aziza Ben Aboud",
-"Depósitos terciarios de paligorskitas en cuencas circum-mediterráneas (Marruecos, España, Túnez). Mineralogía, geoquímica y génesis",
-"Universidad de Granada",
-"Alberto López Galindo",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=140240"
-],
-[
-"2000",
-"Francisco Ignacio Franco Duro",
-"Comportamiento térmico de los complejos de intercalación de minerales del grupo del caolín con acetato potásico, hidracina y dimetil sulfóxido",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=235639"
-],
-[
-"2000",
-"Sonsoles Leguey Galán",
-"La Torre del Oro (Sevilla): entorno medioambiental y caracterización y estado de conservación de los materiales de construcción",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=261664"
-],
-[
-"2000",
-"África Yebra Rodríguez",
-"Influencia de la mineralogía, quimismo y textura en las aplicaciones básicas industriales de la sepiolita",
-"Universidad de Granada",
-"Alberto López Galindo",
-""
-],
-[
-"2001",
-"Carmen B. Molina Caballero",
-"Síntesis y caracterización de arcillas pilareadas y su aplicación como catalizadores en la reducción catalítica selectiva de NOx",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=71444"
-],
-[
-"2001",
-"Giuseppe Cultrone",
-"Estudio mineralógico-petrográfico y físico-mecánico de ladrillos macizos para su aplicación en intervenciones del patrimonio histórico",
-"Universidad de Granada",
-"Eduardo Sebastián Pardo",
-"http://hdl.handle.net/10481/24881"
-],
-[
-"2001",
-"María Victoria Villar Galicia",
-"Caracterización termo-hidro-mecánica de una bentonita de Cabo de Gata",
-"Universidad Complutense de Madrid",
-"",
-"https://eprints.ucm.es/id/eprint/7289/1/T24922.pdf"
-],
-[
-"2003",
-"José Antonio Martínez Díaz",
-"Comportamiento físico-químico de la bentonita bajo condiciones naturales de temperatura y pH. Análogo natural del almacenamiento geológico profundo",
-"Universidad de Granada",
-"Emilia Caballero Mesa y Concepción Jiménez de Cisneros",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=143048"
-],
-[
-"2003",
-"María Pilar Cerezo González",
-"Mecanismos y cinéticas de adsorción-liberación de fármacos en soporte arcilloso. Contribución al estudio de complejos timolol maleato con esmectitas, paligorskitas y sepiolitas",
-"Universidad de Granada",
-"Antonio Cerezo Galán y Alberto López Galindo",
-""
-],
-[
-"2003",
-"Mercedes Vázquez Vílchez",
-"Posibilidades de uso cerámico de los minerales y rocas industriales de la provincia de Jaén",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=171676"
-],
-[
-"2003",
-"Pedro Ignacio Iriarte Lecumberri",
-"Formación de minerales de la arcilla en el sistema SiO2-Al2O3-Fe2O3-MgO-Na2O-H2O entre 150 y 225 ºC",
-"Universidad de Granada",
-"José Linares González, Francisco Javier Huertas Puerta y Sabine Petit",
-"http://hdl.handle.net/10481/56172"
-],
-[
-"2004",
-"Carolina Belver Coldeira",
-"Arcillas químicamente modificadas: caracterización y aplicación como catalizadores en la eliminación de óxidos de nitrógeno",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=220549"
-],
-[
-"2004",
-"Juan Diego Martín Martín",
-"Los minerales de la arcilla del Permo-Triásico de la Cordillera Ibérica oriental: procedencia y evolución diagenética",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=220194"
-],
-[
-"2006",
-"María Luisa Rozalén Astudillo",
-"Mecanismo y velocidad de disolución de montmorillonita en soluciones de electrolitos inertes. Influencia del pH y la temperatura",
-"Universidad de Granada",
-"Francisco Javier Huertas Puerta y José Linares González",
-"http://hdl.handle.net/10481/1043"
-],
-[
-"2006",
-"Raúl Fernández Martín",
-"Transporte reactivo de disoluciones alcalinas en la interfase mortero de cemento-bentonita",
-"Universidad Autónoma de Madrid",
-"",
-"http://hdl.handle.net/10486/2549"
-],
-[
-"2010",
-"Almudena Gómez-Avilés",
-"Materiales inorgánicos micro- y nano-heteroestructurados basados en sepiolita",
-"",
-"",
-"http://hdl.handle.net/10261/31427"
-],
-[
-"2010",
-"Felipe Bruna",
-"Aplicación de hidrotalcitas como adsorbentes para la reducción de la contaminación por plaguicidas de aguas y suelos",
-"",
-"",
-"http://hdl.handle.net/10261/66284"
-],
-[
-"2011",
-"Bernd Wicklein",
-"Bio-nanohybrid materials based on clays and phospholipids",
-"Universidad Autónoma de Madrid",
-"",
-"http://hdl.handle.net/10486/7808"
-],
-[
-"2011",
-"María José Bentabol Manzanares",
-"Transformaciones hidrotermales de la caolinita",
-"Universidad de Málaga",
-"",
-"http://hdl.handle.net/10630/2692"
-],
-[
-"2011",
-"Tatiana Sánchez Motta",
-"Utilización de microondas y ultrasonidos en la preparación de hectoritas mesoporosas para su aplicación como soportes de catalizadores de cobre en la reacción catalítica de hidrogenólisis de glicerol a 1,2-propanodiol",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=101517"
-],
-[
-"2012",
-"Eva M. Manchado Macías",
-"Arcillas especiales de Tamame de Sayago (Zamora): mineralogía, génesis y propiedades",
-"Universidad de Salamanca",
-"",
-"https://doi.org/10.14201/gredos.121190"
-],
-[
-"2012",
-"Guiomar Mata Ortiz",
-"Preparación y actividad catalítica de sistemas cromo-arcilla y níquel-arcilla",
-"Universidad de Salamanca",
-"",
-"https://doi.org/10.14201/gredos.121384"
-],
-[
-"2012",
-"Mercedes Regadío García",
-"Difusión de contaminantes bajo vertederos urbanos en suelos arcillosos",
-"Universidad Autónoma de Madrid",
-"",
-"http://hdl.handle.net/10486/9040"
-],
-[
-"2014",
-"Inmaculada Salcedo Bellido",
-"Nanocomposites de quitosano y montmorillonita como protectores de la permeabilidad celular de oxitetraciclina",
-"Universidad de Granada",
-"",
-"http://hdl.handle.net/10481/30831"
-],
-[
-"2014",
-"Rita María Sánchez Espejo",
-"Sistemas dispersos de arcillas especiales en aguas mineromedicinales para su empleo en terapéutica balnearia",
-"Universidad de Granada",
-"Alberto López Galindo, César Viseras Iborra y María Pilar Cerezo González",
-"http://hdl.handle.net/10481/39555"
-],
-[
-"2015",
-"Cristina Villanova de Benavent",
-"Compositional and structural characterisation of Ni-phyllosilicates in hydrous silicate type Ni-laterite deposits",
-"Universitat de Barcelona",
-"",
-"http://hdl.handle.net/2445/103320"
-],
-[
-"2016",
-"Chiara Cappelli",
-"Study of the dissolution kinetics of montmorillonite, biotite and phlogopite (2:1 phyllosilicates) and reaction mechanisms",
-"Universidad de Granada",
-"",
-"http://hdl.handle.net/10481/40151"
-],
-[
-"2016",
-"Cristina Fernández Barranco",
-"Caracterización de nanocomposites poliamida 66/sepiolita y su comportamiento tras la degradación",
-"Universidad de Jaén",
-"",
-"http://hdl.handle.net/10953/711"
-],
-[
-"2017",
-"Catalina Sánchez Roa",
-"Caracterización mineral de zonas de falla ricas en minerales fibrosos de la arcilla: una aproximación experimental y termodinámica",
-"Universidad de Jaén",
-"",
-"http://hdl.handle.net/10953/858"
-],
-[
-"2018",
-"Ana María Borrego Sánchez",
-"Interacción de prazicuantel con excipientes inorgánicos micro- y nanoestructurados",
-"Universidad de Granada",
-"",
-"http://hdl.handle.net/10481/54777"
-],
-[
-"2018",
-"Javier García Rivas",
-"Cristaloquímica y génesis de arcillas magnésicas",
-"Universidad de Salamanca",
-"",
-"https://doi.org/10.14201/gredos.139509"
-],
-[
-"2018",
-"Vanesa Gutiérrez Rodrigo",
-"Transporte de gas en materiales de barrera",
-"Universidad Complutense de Madrid",
-"",
-"https://eprints.ucm.es/id/eprint/56646/1/T41186.pdf"
-],
-[
-"2019",
-"Esperanza Carazo Gil",
-"Nanohíbridos basados en minerales de la arcilla como transportadores de fármacos antituberculosos",
-"",
-"",
-"https://dialnet.unirioja.es/servlet/tesis?codigo=221483"
-],
-[
-"2022",
-"Alexander Misol Gallego",
-"Nanorrellenos inorgánicos preparados a partir de LDHs para la obtención de nanocomposites de matriz polimérica. Determinación de la incidencia del método de preparación sobre sus propiedades",
-"Universidad de Salamanca",
-"",
-"https://doi.org/10.14201/gredos.150968"
-]
+["1966", "Purificación Fenoll Hach-Alí", "Complejos orgánicos de silicatos, comportamiento térmico y estructura", "Universidad de Granada", "Juan Luis Martín Vivaldi", ""],
+["1968", "Nicolás Bellinfante Crocci", "Caracteres químicos, morfológicos, mineralogía y génesis de los suelos de Sierra Morena occidental", "Universidad de Sevilla", "", "https://hdl.handle.net/11441/83063"],
+["1972", "Francisco López Aguayo", "Mineralogía de las arcillas de la facies Wealdense española", "Universidad Complutense de Madrid", "", "https://eprints.ucm.es/id/eprint/51981/1/5304757916.pdf"],
+["1977", "M.ª Jesús Sánchez Martín", "Interacción de pesticidas organofosforados con montmorillonita", "Universidad de Salamanca", "María Sánchez Camazano", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O1701/detalle"],
+["1977", "Magdalena Rodas González", "Estudio mineralógico y genético de los yacimientos de talco de la Serranía de Ronda (Málaga)", "Universidad Complutense de Madrid", "Emilio Galán Huertos", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O1519/detalle"],
+["1978", "Eduardo Sebastián Pardo", "Mineralogía de los materiales plio-pleistocenos de la depresión de Guadix-Baza (Granada)", "Universidad de Granada", "Manuel Rodríguez Gallego", "https://digibug.ugr.es/bitstream/10481/28635/1/FCI_T_3_63.pdf"],
+["1978", "M.ª del Carmen Hermosín Gaviño", "Estudio de la adsorción del pesticida clordimeform por minerales de la arcilla", "Universidad de Sevilla", "José Luis Pérez Rodríguez", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O2887/detalle"],
+["1980", "Rafael Delgado Calvo-Flores", "Edafología y geoquímica de las alteraciones superficiales en la cuenca alta del río Dílar (Sierra Nevada)", "Universidad de Granada", "José Linares González y Enrique Barahona Fernández", "http://hdl.handle.net/10481/52673"],
+["1981", "Josefa Capel Martínez", "Estudio mineralógico y geoquímico de sedimentos y cerámicas arqueológicas de algunos yacimientos de La Mancha", "Universidad de Granada", "Antonio Arribas Palau", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O6478/detalle"],
+["1982", "Esperança Tauler Ferré", "Organización del espacio interlaminar de la vermiculita Sta. Olalla saturada por metanol", "Universidad de Barcelona", "Carlos de la Fuente Marcos", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O7970/detalle"],
+["1982", "Fernando Nieto García", "Las cloritas de las Cordilleras Béticas", "Universidad de Granada", "Manuel Rodríguez Gallego", "http://hdl.handle.net/10481/28702"],
+["1985", "Blanca Casal Piga", "Estudio de la interacción de compuestos macrocíclicos (éteres-corona y criptandos) con filosilicatos", "Universidad Complutense de Madrid", "", "https://eprints.ucm.es/id/eprint/53239/1/5309868568.pdf"],
+["1985", "José M.ª Mesa López-Colmenar", "Contribución al estudio mineralógico de las pizarras alumínicas (tierras blancas) del Paleozoico de la provincia de Badajoz", "Universidad de Sevilla", "Emilio Galán Huertos", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O13131/detalle"],
+["1986", "Alberto López Galindo", "Las facies oscuras del Cretácico medio en la zona Subbética: mineralogía y sedimentación", "Universidad de Granada", "Purificación Fenoll Hach-Alí y María del Carmen Comas Minondo", "http://hdl.handle.net/10481/28654"],
+["1986", "Inmaculada Palomo Delgado", "Mineralogía y geoquímica de sedimentos pelágicos del Jurásico inferior de las Cordilleras Béticas (SE de España)", "Universidad de Granada", "Miguel Ortega Huertas", "https://dialnet.unirioja.es/servlet/tesis?codigo=63208"],
+["1986", "Manuel Pozo Rodríguez", "Mineralogía y sedimentología de la facies de Las Cuestas en la zona central de la cuenca del Duero: génesis de sepiolita y paligorskita", "Universidad Autónoma de Madrid", "", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O16938/detalle"],
+["1987", "Emilia García Romero", "Estudio mineralógico y estratigráfico de las arcillas de las facies centrales del Neógeno del borde sur de la cuenca del Tajo", "Universidad Complutense de Madrid", "", "https://dialnet.unirioja.es/servlet/tesis?codigo=197213"],
+["1987", "Esmeralda Morillo González", "Interacción de varios plaguicidas con montmorillonita y vermiculita y sus complejos de decilamonio, y con ácidos húmicos y fúlvicos", "Universidad de Sevilla", "", "https://idus.us.es/handle/11441/78903"],
+["1988", "Javier Arostegi", "La diagénesis en los materiales pelíticos de la zona central de la cuenca Vasco-Cantábrica y anticlinorio de Bilbao", "Universidad del País Vasco/Euskal Herriko Unibertsitatea", "", "https://dialnet.unirioja.es/servlet/tesis?codigo=215245"],
+["1989", "Jaime Cuevas Rodríguez", "Caracterización de esmectitas magnésicas de la cuenca de Madrid como material de sellado: ensayos de alteración hidrotermal", "Universidad Autónoma de Madrid", "", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O27627/detalle"],
+["1989", "Pedro José Sánchez Soto", "Influencia de los tratamientos mecánicos y térmicos sobre pirofilita y sus efectos en la formación de mullita", "Universidad de Sevilla", "", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O26327/detalle"],
+["1990", "Francisco Javier Huertas Puerta", "Síntesis hidrotermal de caolinita: estudio cinético", "Universidad de Granada", "José Linares González", "http://hdl.handle.net/10481/14146"],
+["1991", "Carlos J. Sánchez Jiménez", "Estudio mineralógico y genético de las arcillas fibrosas de la cuenca de Carrión de Calatrava (Ciudad Real)", "Universidad de Granada", "Anselmo Acosta Echeverría", "https://dialnet.unirioja.es/servlet/tesis?codigo=107420"],
+["1992", "Ángel Sánchez Bellón", "Caracterización mineralógica y geoquímica del tránsito Mioceno-Plioceno en las cuencas de Vera y Sorbas (Almería)", "Universidad de Granada", "Eduardo Sebastián Pardo", "https://dialnet.unirioja.es/servlet/tesis?codigo=110612"],
+["1993", "Francisca Martínez Ruiz", "Geoquímica y mineralogía del tránsito Cretácico-Terciario en las Cordilleras Béticas y en la cuenca Vasco-Cantábrica", "Universidad de Granada", "Miguel Ortega Huertas e Inmaculada Palomo Delgado", "http://hdl.handle.net/10481/33236"],
+["1993", "Javier Cuadros Ojeda", "Estudio cinético experimental de la transformación de esmectita en ilita", "Universidad de Granada", "José Linares González", "https://dialnet.unirioja.es/servlet/tesis?codigo=121448"],
+["1993", "José M. Fernández Barrenechea", "Evolución de la mineralogía de arcillas en el tránsito diagénesis-metamorfismo de bajo grado en el grupo Urbión (Cretácico inferior) de la cuenca de los Cameros (Soria-La Rioja)", "Universidad Complutense de Madrid", "Magdalena Rodas González", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O42801/detalle"],
+["1993", "Miguel Ángel Vicente Rodríguez", "Estudio comparativo de los procesos de activación ácida de sepiolita, saponita y montmorillonita, y de los productos resultantes", "Universidad Nacional de Educación a Distancia", "Juan de Dios López González", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O45791/detalle"],
+["1994", "Carmen del Hoyo Martínez", "Sistemas fármaco-arcilla: preparación, caracterización y aplicación como filtros de radiaciones ultravioleta", "Universidad de Salamanca", "Vicente Rives Arnau y M.ª Ángeles Vicente Hernández", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O48748/detalle"],
+["1994", "María José de la Torre López", "Estudio de los materiales de construcción en la Alhambra", "", "", "https://dialnet.unirioja.es/servlet/tesis?codigo=121280"],
+["1995", "M.ª Cruz Zuluaga Ibargallartu", "Estudio diagenético y sedimentario de la formación de Gordexola (flanco sur del anticlinorio de Bilbao, Vizcaya)", "Universidad del País Vasco/Euskal Herriko Unibertsitatea", "Javier Arostegi García", "https://dialnet.unirioja.es/servlet/tesis?codigo=214120"],
+["1995", "Patricia Aparicio Fernández", "Determinación del orden-desorden de la caolinita por difracción de rayos X e infrarrojo en caolines y rocas caoliníferas: influencia de la mineralogía en la exactitud y reproducibilidad de las medidas", "Universidad de Sevilla", "Emilio Galán Huertos", "https://dialnet.unirioja.es/servlet/tesis?codigo=261904"],
+["1996", "César Viseras Iborra", "Caracterización de distintos materiales de origen mineral para su empleo en la elaboración de medicamentos: esmectitas, paligorskitas, sepiolitas", "Universidad de Granada", "Alberto López Galindo", "https://dialnet.unirioja.es/servlet/tesis?codigo=126786"],
+["1996", "Jacinto Alonso Azcárate", "Evolución de los filosilicatos y génesis de los yacimientos de pirita: su relación con las facies sedimentarias y el metamorfismo en la cuenca de Cameros. Cretácico inferior. La Rioja-Soria", "Universidad Complutense de Madrid", "Magdalena Rodas González", "https://dialnet.unirioja.es/servlet/tesis?codigo=200044"],
+["1996", "M.ª Pilar Mata Campo", "Caracterización y evolución mineralógicas de la cuenca mesozoica de Cameros (Soria, La Rioja)", "Universidad de Zaragoza", "Francisco López Aguayo", "https://dialnet.unirioja.es/servlet/tesis?codigo=113889"],
+["1996", "Manuel Miguel Jordán Vidal", "Estudio físico-químico y mineralotécnico de cinco afloramientos de arcillas cretácicas en la provincia de Castellón", "Universitat Jaume I", "Teófilo Sanfeliu Montolio", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O63374/detalle"],
+["1997", "Meaza Tsige", "Microfábrica y mineralogía de las arcillas azules del Guadalquivir: influencia en su comportamiento geotécnico", "Universidad Complutense de Madrid", "Luis González de Vallejo", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O65362/detalle"],
+["1998", "Aziza Ben Aboud", "Depósitos terciarios de paligorskitas en cuencas circum-mediterráneas (Marruecos, España, Túnez). Mineralogía, geoquímica y génesis", "Universidad de Granada", "Alberto López Galindo", "https://dialnet.unirioja.es/servlet/tesis?codigo=140240"],
+["2000", "Francisco Ignacio Franco Duro", "Comportamiento térmico de los complejos de intercalación de minerales del grupo del caolín con acetato potásico, hidracina y dimetil sulfóxido", "Universidad de Málaga", "M.ª Dolores Ruiz Cruz", "https://dialnet.unirioja.es/servlet/tesis?codigo=235639"],
+["2000", "Sonsoles Leguey Galán", "La Torre del Oro (Sevilla): entorno medioambiental y caracterización y estado de conservación de los materiales de construcción", "", "", "https://dialnet.unirioja.es/servlet/tesis?codigo=261664"],
+["2000", "Susana Ramírez Martín", "Alteración alcalina hidrotermal de la barrera de bentonita por aguas intersticiales de cementos", "Universidad Autónoma de Madrid", "Santiago Leguey Jiménez y Jaime Cuevas Rodríguez", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O78656/detalle"],
+["2000", "África Yebra Rodríguez", "Influencia de la mineralogía, quimismo y textura en las aplicaciones básicas industriales de la sepiolita", "Universidad de Granada", "Alberto López Galindo", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O75484/detalle"],
+["2001", "Carmen B. Molina Caballero", "Síntesis y caracterización de arcillas pilareadas y su aplicación como catalizadores en la reducción catalítica selectiva de NOx", "Universidad de Castilla-La Mancha", "Pablo Cañizares Cañizares y José Luis Valverde Palomino", "https://dialnet.unirioja.es/servlet/tesis?codigo=71444"],
+["2001", "Giuseppe Cultrone", "Estudio mineralógico-petrográfico y físico-mecánico de ladrillos macizos para su aplicación en intervenciones del patrimonio histórico", "Universidad de Granada", "Eduardo Sebastián Pardo", "http://hdl.handle.net/10481/24881"],
+["2001", "María Victoria Villar Galicia", "Caracterización termo-hidro-mecánica de una bentonita de Cabo de Gata", "Universidad Complutense de Madrid", "Antonio Lloret Morancho", "https://eprints.ucm.es/id/eprint/7289/1/T24922.pdf"],
+["2002", "María Isabel Abad Martínez", "Procesos diagenéticos y metamórficos de grado muy bajo en rocas clásticas: evolución textural y química de los filosilicatos", "Universidad de Granada", "Fernando Nieto García y Nicolás Velilla Sánchez", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O87499/detalle"],
+["2003", "José Antonio Martínez Díaz", "Comportamiento físico-químico de la bentonita bajo condiciones naturales de temperatura y pH. Análogo natural del almacenamiento geológico profundo", "Universidad de Granada", "Emilia Caballero Mesa y Concepción Jiménez de Cisneros", "https://dialnet.unirioja.es/servlet/tesis?codigo=143048"],
+["2003", "María José Bentabol Manzanares", "Transformaciones hidrotermales de la caolinita", "Universidad de Málaga", "M.ª Dolores Ruiz Cruz y Francisco Javier Huertas Puerta", "http://hdl.handle.net/10630/2692"],
+["2003", "María Pilar Cerezo González", "Mecanismos y cinéticas de adsorción-liberación de fármacos en soporte arcilloso. Contribución al estudio de complejos timolol maleato con esmectitas, paligorskitas y sepiolitas", "Universidad de Granada", "Antonio Cerezo Galán y Alberto López Galindo", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O94347/detalle"],
+["2003", "Mercedes Vázquez Vílchez", "Posibilidades de uso cerámico de los minerales y rocas industriales de la provincia de Jaén", "Universidad de Jaén", "Juan Jiménez Millán", "https://dialnet.unirioja.es/servlet/tesis?codigo=171676"],
+["2003", "Pedro Ignacio Iriarte Lecumberri", "Formación de minerales de la arcilla en el sistema SiO2-Al2O3-Fe2O3-MgO-Na2O-H2O entre 150 y 225 ºC", "Universidad de Granada", "José Linares González, Francisco Javier Huertas Puerta y Sabine Petit", "http://hdl.handle.net/10481/56172"],
+["2004", "Ana María Fernández Díaz", "Caracterización y modelización del agua intersticial de materiales arcillosos: estudio de la bentonita de Cortijo de Archidona", "Universidad Autónoma de Madrid", "Jaime Cuevas Rodríguez", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O104727/detalle"],
+["2004", "Carolina Belver Coldeira", "Arcillas químicamente modificadas: caracterización y aplicación como catalizadores en la eliminación de óxidos de nitrógeno", "Universidad de Salamanca", "Miguel Ángel Vicente Rodríguez y Miguel Ángel Bañares Muñoz", "https://dialnet.unirioja.es/servlet/tesis?codigo=220549"],
+["2004", "Juan Diego Martín Martín", "Los minerales de la arcilla del Permo-Triásico de la Cordillera Ibérica oriental: procedencia y evolución diagenética", "Universitat Jaume I", "David Gómez Gas y Teófilo Sanfeliu Montolio", "https://dialnet.unirioja.es/servlet/tesis?codigo=220194"],
+["2006", "María Luisa Rozalén Astudillo", "Mecanismo y velocidad de disolución de montmorillonita en soluciones de electrolitos inertes. Influencia del pH y la temperatura", "Universidad de Granada", "Francisco Javier Huertas Puerta y José Linares González", "http://hdl.handle.net/10481/1043"],
+["2006", "Raúl Fernández Martín", "Transporte reactivo de disoluciones alcalinas en la interfase mortero de cemento-bentonita", "Universidad Autónoma de Madrid", "Jaime Cuevas Rodríguez y Raquel Vigil de la Villa Mencía", "http://hdl.handle.net/10486/2549"],
+["2008", "María Teresa Viseras Iborra", "Desarrollo galénico de preparados obtenidos por interacción del ácido 5-aminosalicílico con halloysita", "Universidad de Granada", "Carola Aguzzi, César Viseras Iborra y María Pilar Cerezo González", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O275802/detalle"],
+["2010", "Almudena Gómez-Avilés", "Materiales inorgánicos micro- y nano-heteroestructurados basados en sepiolita", "Universidad Autónoma de Madrid", "Eduardo Ruiz-Hitzky y M.ª Pilar Aranda Gallego", "http://hdl.handle.net/10261/31427"],
+["2010", "Carmen Trigo Córdoba", "Evaluación de formulaciones basadas en minerales de la arcilla para aumentar la eficacia y reducir la contaminación de aguas superficiales y subterráneas por herbicidas utilizados en el olivar", "Universidad de Sevilla", "Rafael Celis García y Juan Cornejo Suero", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O309160/detalle"],
+["2010", "Felipe Bruna González", "Aplicación de hidrotalcitas como adsorbentes para la reducción de la contaminación por plaguicidas de aguas y suelos", "Universidad de Córdoba", "Cristobalina Barriga Carrasco, M.ª Ángeles Ulibarri Cormenzana y Rafael Celis García", "http://hdl.handle.net/10261/66284"],
+["2010", "Isabel Iglesias Martín", "Estudio de las arcillas de Santa Cruz de Mudela (Ciudad Real) y de su comportamiento cerámico con adición de escoria de la central térmica GICC de Puertollano", "Universidad Complutense de Madrid", "Anselmo Acosta Echevarría y Emilia García Romero", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O312582/detalle"],
+["2010", "Xabier Arroyo Rey", "Evolución de las esmectitas e interestratificados I/S en la serie carbonatada del Cretácico superior del bloque alavés. Implicaciones sobre el mecanismo de illitización durante la diagénesis", "Universidad del País Vasco/Euskal Herriko Unibertsitatea", "Fernando Nieto García y Javier Arostegi García", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O292194/detalle"],
+["2011", "Bernd Wicklein", "Bio-nanohybrid materials based on clays and phospholipids", "Universidad Autónoma de Madrid", "M.ª Pilar Aranda Gallego y Eduardo Ruiz-Hitzky", "http://hdl.handle.net/10486/7808"],
+["2011", "Isabel Vicente Valverde", "Synthesis of hectorites and saponites with microwaves and their application in catalysis and composites", "Universitat Rovira i Virgili", "M.ª Pilar Salagre Carnero y Yolanda Cesteros", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O316826/detalle"],
+["2011", "Tatiana Sánchez Motta", "Utilización de microondas y ultrasonidos en la preparación de hectoritas mesoporosas para su aplicación como soportes de catalizadores de cobre en la reacción catalítica de hidrogenólisis de glicerol a 1,2-propanodiol", "Universitat Rovira i Virgili", "Yolanda Cesteros y M.ª Pilar Salagre Carnero", "https://dialnet.unirioja.es/servlet/tesis?codigo=101517"],
+["2012", "Eva M. Manchado Macías", "Arcillas especiales de Tamame de Sayago (Zamora): mineralogía, génesis y propiedades", "Universidad de Salamanca", "Mercedes Suárez Barrios y Emilia García Romero", "https://doi.org/10.14201/gredos.121190"],
+["2012", "Guiomar Mata Ortiz", "Preparación y actividad catalítica de sistemas cromo-arcilla y níquel-arcilla", "Universidad de Salamanca", "Raquel Trujillano Hernández y Miguel Ángel Vicente Rodríguez", "https://doi.org/10.14201/gredos.121384"],
+["2012", "Mercedes Regadío García", "Difusión de contaminantes bajo vertederos urbanos en suelos arcillosos", "Universidad Autónoma de Madrid", "Jaime Cuevas Rodríguez", "http://hdl.handle.net/10486/9040"],
+["2013", "Alejandro Herrero Pizarro", "Tratamiento de contaminantes clorados y nitrogenados en medio acuoso mediante catalizadores de metales nobles soportados sobre arcillas pilareadas", "Universidad Autónoma de Madrid", "Juan José Rodríguez Jiménez y Carmen Belén Molina Caballero", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O354399/detalle"],
+["2013", "Inmaculada Salcedo Bellido", "Nanocomposites de quitosano y montmorillonita como protectores de la permeabilidad celular de oxitetraciclina", "Universidad de Granada", "Carola Aguzzi, M.ª Pilar Cerezo González y César Viseras Iborra", "http://hdl.handle.net/10481/30831"],
+["2013", "M. Elena Ramos Jareño", "Dissolution mechanism of montmorillonite in synthetic lung fluids: effect of organic ligands and biodurability", "Universidad de Granada", "Francisco Javier Huertas Puerta", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O338093/detalle"],
+["2014", "M.ª Ángeles Adelino Serra", "Estudio de diversos sistemas órgano-arcillosos como adsorbentes de plaguicidas para reducir su impacto ambiental", "Universidad de Sevilla", "Rafael Celis García y M.ª del Carmen Hermosín Gaviño", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O362393/detalle"],
+["2014", "Marta María Pelayo Bayón", "Estudio del yacimiento de bentonita de Morrón de Mateo (Cabo de Gata, Almería) como análogo natural del comportamiento de la barrera de arcilla de un almacenamiento de residuos radiactivos", "Universidad Complutense de Madrid", "Luis Pérez del Villar", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O118789/detalle"],
+["2014", "Rita María Sánchez Espejo", "Sistemas dispersos de arcillas especiales en aguas mineromedicinales para su empleo en terapéutica balnearia", "Universidad de Granada", "Alberto López Galindo, César Viseras Iborra y María Pilar Cerezo González", "http://hdl.handle.net/10481/39555"],
+["2015", "Chiara Cappelli", "Study of the dissolution kinetics of montmorillonite, biotite and phlogopite (2:1 phyllosilicates) and reaction mechanisms", "Universidad de Granada", "Francisco Javier Huertas Puerta y Jordi Cama Robert", "http://hdl.handle.net/10481/40151"],
+["2015", "Cristina Fernández Barranco", "Caracterización de nanocomposites poliamida 66/sepiolita y su comportamiento tras la degradación", "Universidad de Jaén", "África Yebra Rodríguez, Juan Jiménez Millán y M.ª Dolores La Rubia García", "http://hdl.handle.net/10953/711"],
+["2015", "Cristina Villanova de Benavent", "Compositional and structural characterisation of Ni-phyllosilicates in hydrous silicate type Ni-laterite deposits", "Universitat de Barcelona", "Joaquín A. Proenza Fernández y Salvador Galí Medina", "http://hdl.handle.net/2445/103320"],
+["2017", "Catalina Sánchez Roa", "Caracterización mineral de zonas de falla ricas en minerales fibrosos de la arcilla: una aproximación experimental y termodinámica", "Universidad de Jaén", "Fernando Nieto García, Juan Jiménez Millán y Daniel Faulkner", "http://hdl.handle.net/10953/858"],
+["2017", "Esperanza Durán Reina", "Arcillas y biocarbones para la eliminación de contaminantes de origen agrícola en aguas: ensayo en filtro a escala precomercial", "Universidad de Sevilla", "Beatriz Gámiz Ruiz, Lucía Cox Meana y M.ª del Carmen Hermosín Gaviño", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O522357/detalle"],
+["2017", "M.ª del Mar González del Campo Rodríguez-Barbero", "Desarrollo de materiales biohíbridos funcionales mediante ensamblado de nanofibras de celulosa y sepiolita", "Universidad Autónoma de Madrid", "Margarita Darder Colom, Eduardo Ruiz-Hitzky y M.ª Pilar Aranda Gallego", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O506335/detalle"],
+["2017", "María Dolores Rodríguez Ruiz", "Procesos diagenéticos y metamórficos en rocas clásticas de la zona interna septentrional de la cordillera del Rif (Marruecos)", "Universidad de Málaga", "María Isabel Abad Martínez y María José Bentabol Manzanares", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O505914/detalle"],
+["2018", "Ana María Borrego Sánchez", "Interacción de prazicuantel con excipientes inorgánicos micro- y nanoestructurados", "Universidad de Granada", "César Viseras Iborra, C. Ignacio Sainz-Díaz y Carola Aguzzi", "http://hdl.handle.net/10481/54777"],
+["2018", "Javier García Rivas", "Cristaloquímica y génesis de arcillas magnésicas", "Universidad de Salamanca", "Mercedes Suárez Barrios y Emilia García Romero", "https://doi.org/10.14201/gredos.139509"],
+["2018", "Vanesa Gutiérrez Rodrigo", "Transporte de gas en materiales de barrera", "Universidad Complutense de Madrid", "Pedro Luis Martín Martín, Meaza Tsige y M.ª Victoria Villar Galicia", "https://eprints.ucm.es/id/eprint/56646/1/T41186.pdf"],
+["2019", "Esperanza Carazo Gil", "Nanohíbridos basados en minerales de la arcilla como transportadores de fármacos antituberculosos", "Universidad de Granada", "César Viseras Iborra y Carola Aguzzi", "https://dialnet.unirioja.es/servlet/tesis?codigo=221483"],
+["2019", "José Manuel Moreno Maroto", "Development of high performance ceramic lightweight aggregates by recycling carbon fiber, plastic and mineral wastes: innovations in materials, methods and technological applications", "Universidad de Castilla-La Mancha", "Jacinto Alonso Azcárate y Beatriz González Corrochano", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O576593/detalle"],
+["2019", "Juan Emilio Herranz Luque", "Factores formadores de arcillas autigénicas y detríticas en facies lacustres-palustres neógenas con yacimientos paleontológicos (cuencas de Madrid y de Daroca)", "Universidad Autónoma de Madrid", "Manuel Pozo Rodríguez", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O610157/detalle"],
+["2020", "Daniel González Santamaría", "Reactividad y alteración en la superficie de contacto entre una bentonita y morteros de cemento: aplicación al comportamiento de barreras de ingeniería en el almacenamiento geológico de residuos radiactivos", "Universidad Autónoma de Madrid", "Jaime Cuevas Rodríguez", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O639534/detalle"],
+["2020", "Ediana Paula Rebitski", "Clay-based hybrid nanoplatforms: preparation, characterization and evaluation of properties for controlled release of bioactive species", "Universidad Autónoma de Madrid", "M.ª Pilar Aranda Gallego y Margarita Darder Colom", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O619641/detalle"],
+["2020", "Fátima García Villén", "Aplicaciones farmacéuticas de aluminosilicatos mesoporosos: estudios de arcillas fibrosas (sepiolita y palygorskita) en geles con agua mineromedicinal", "Universidad de Granada", "César Viseras Iborra", "http://hdl.handle.net/10481/65331"],
+["2022", "Alexander Misol Gallego", "Nanorrellenos inorgánicos preparados a partir de LDHs para la obtención de nanocomposites de matriz polimérica. Determinación de la incidencia del método de preparación sobre sus propiedades", "Universidad de Salamanca", "Vicente Rives Arnau y Francisco Martín Labajos", "https://doi.org/10.14201/gredos.150968"],
+["2022", "Elisa Laita Florián", "Caracterización mineral y química de arcillas alumínicas (Cretácico inferior, NE península ibérica): implicaciones paleoclimáticas e industriales", "Universidad de Zaragoza", "Alfonso Yuste Oliete y Blanca Bauluz Lázaro", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O749134/detalle"],
+["2022", "Pablo del Buey Fernández", "Interacciones bióticas en la neoformación de minerales en lagunas salinas y alcalinas, con énfasis en los minerales de la arcilla", "Universidad Complutense de Madrid", "M.ª Esther Sanz Montero", "https://aplicaciones.ciencia.gob.es/teseo/#/tesis/O734053/detalle"]
 ];

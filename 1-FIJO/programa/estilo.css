@@ -567,4 +567,32 @@ dialog figure img{cursor:zoom-out}
 .pub-anios a{display:block;text-align:center;padding:.6rem 0;border:1px solid var(--linea,#d8d2c4);border-radius:.4rem;text-decoration:none;font-variant-numeric:tabular-nums}
 .pub-anios a:hover,.pub-anios a:focus-visible{border-color:currentColor}
 @media (max-width:600px){.pub-lista li{grid-template-columns:3.4rem 1fr}.pub-lista li .pequeno{grid-column:2}}
-.tesis-lista li{grid-template-columns:4.2rem 1fr}.tesis-lista li .pequeno{white-space:normal;opacity:.75}
+/* Pestañas de Publicaciones como botones */
+.fg-tabs.pub-tabs{border-bottom:0;gap:.45rem;margin-bottom:1.6rem;padding:.4rem;background:#fff;border:1px solid var(--sepiolita);border-radius:12px}
+.pub-tabs button{border:1px solid transparent;border-radius:8px;padding:.55rem 1rem;opacity:1;color:var(--tinta2);font-weight:500;min-height:42px;transition:background-color .15s,color .15s}
+.pub-tabs button:hover{background:var(--caolin);color:var(--tinta)}
+.pub-tabs button[aria-selected=true]{background:var(--terracota);border-color:var(--terracota);color:#fff;font-weight:600}
+.pub-tabs button[aria-selected=true] .pub-n{opacity:.85}
+.pub-tabs button:focus-visible{outline:2px solid var(--terracota);outline-offset:2px}
+@media(max-width:760px){.fg-tabs.pub-tabs{flex-wrap:wrap;overflow:visible}.pub-tabs button{padding:.45rem .75rem;min-height:40px}}
+/* Tesis doctorales */
+.tesis-cab{display:grid;gap:.8rem;margin-bottom:1.4rem}
+.tesis-cab .pequeno{margin:0;max-width:var(--texto)}
+.tesis-buscar{font:inherit;width:100%;max-width:34rem;padding:.6rem .85rem;border:1px solid var(--sepiolita2);border-radius:8px;background:#fff;color:var(--tinta)}
+.tesis-buscar:focus{outline:2px solid var(--terracota);outline-offset:1px;border-color:transparent}
+.tesis-decadas{display:flex;flex-wrap:wrap;gap:.4rem}
+.tesis-decadas a{display:inline-flex;align-items:baseline;gap:.35rem;padding:.3rem .75rem;border:1px solid var(--sepiolita2);border-radius:999px;text-decoration:none;color:var(--tinta);font-size:var(--f-s);background:#fff}
+.tesis-decadas a small{color:var(--tinta2);font-variant-numeric:tabular-nums}
+.tesis-decadas a:hover,.tesis-decadas a:focus-visible{border-color:var(--terracota);color:var(--terracota)}
+.tesis-dec{scroll-margin-top:6rem;margin-bottom:1.6rem}
+.tesis-dec h3{font-size:var(--f-xl);color:var(--terracota2);border-bottom:2px solid var(--sepiolita);padding-bottom:.35rem;margin:0 0 .3rem;font-variant-numeric:tabular-nums}
+.tesis-ficha{display:grid;grid-template-columns:4.2rem 1fr;gap:1rem;padding:.95rem 0;border-bottom:1px solid var(--sepiolita)}
+.tesis-anio{font-family:var(--serif);font-size:var(--f-l);font-weight:600;color:var(--ocre);font-variant-numeric:tabular-nums;line-height:1.35}
+.tesis-tit{font-size:var(--f-m);font-weight:600;line-height:1.4;margin:0 0 .25rem;color:var(--tinta)}
+.tesis-tit a{color:inherit;text-decoration:underline;text-decoration-color:var(--sepiolita2);text-underline-offset:3px}
+.tesis-tit a:hover{color:var(--terracota);text-decoration-color:currentColor}
+.tesis-autor{margin:0;font-weight:500}
+.tesis-meta{margin:.15rem 0 0;font-size:var(--f-s);color:var(--tinta2)}
+.tesis-sin{display:inline-block;margin-left:.4rem;font-size:var(--f-xs);padding:0 .45rem;border-radius:999px;background:var(--caolin);border:1px solid var(--sepiolita)}
+@media(max-width:600px){.tesis-ficha{grid-template-columns:1fr;gap:.2rem}}
+.tesis-ficha[hidden],.tesis-dec[hidden],.tesis-decadas a[hidden]{display:none}
