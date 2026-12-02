@@ -597,3 +597,7 @@ dialog figure img{cursor:zoom-out}
 @media(max-width:600px){.tesis-ficha{grid-template-columns:1fr;gap:.2rem}}
 .tesis-ficha[hidden],.tesis-dec[hidden],.tesis-decadas a[hidden]{display:none}
 details.aport .destacados{margin:.6rem 0 .4rem;font-size:var(--f-s)}
+.res-grupo{margin:1.4rem 0 0}
+.res-grupo h2{border-bottom:2px solid var(--sepiolita);padding-bottom:.3rem;margin-bottom:.4rem}
+.res-grupo h2 small{color:var(--tinta2);font-weight:400;margin-left:.3rem}
+.res-mas summary{cursor:pointer;color:var(--terracota);font-size:var(--f-s);margin:.4rem 0}

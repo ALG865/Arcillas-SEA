@@ -888,21 +888,38 @@ P.cuestionario=function(){ var es=lang==="es", Q=PREGUNTAS[lang], ok=0, hechas=0
 };
 
 function indiceBusqueda(){ var es=lang==="es", I=[];
-  U("nav.arcillas").concat(U("nav.sociedad")).forEach(function(x){ I.push({t:x[1],u:"#"+x[0],x:"",k:es?"Página":"Page"}); });
+  U("nav.arcillas").concat(U("nav.sociedad")).forEach(function(x){ I.push({t:x[1],u:"#"+x[0],x:"",k:es?"Páginas":"Pages"}); });
   (window.MINERALES||[]).forEach(function(m){ var di=((window.DATOS_INTERES||{})[m.id]||{})[lang]||[];
-    I.push({t:L(m).n,u:"#mineral/"+m.id,x:L(m).t+" "+di.map(function(d){ return d[0]+" "+d[1]; }).join(" "),k:es?"Mineral":"Mineral"}); });
+    I.push({t:L(m).n,u:"#mineral/"+m.id,x:L(m).t+" "+di.map(function(d){ return d[0]+" "+d[1]; }).join(" "),k:es?"Minerales":"Minerals"}); });
   (window.GLOSARIO||[]).forEach(function(g){ I.push({t:g.t,u:"#glosario",x:g.d,k:es?"Glosario":"Glossary",d:g.d}); });
-  (window.NOTICIAS||[]).forEach(function(n){ var t=L(n); I.push({t:t.n,u:"#noticias"+(t.l?"/"+idNoticia(n):""),x:t.t+" "+(t.l||""),k:es?"Noticia":"News"}); });
-  (window.FOTOS_SEA||[]).forEach(function(f){ I.push({t:f[lang].slice(0,90),u:"#fotos",x:f[lang],k:es?"Foto":"Photo"}); });
-  [["clay2027","CLAY 2027"],["aprende",es?"Aprende con arcillas":"Learn with clays"],["cuestionario",es?"Cuestionario":"Quiz"],["legal",es?"Aviso legal y privacidad":"Legal notice and privacy"]].forEach(function(x){ I.push({t:x[1],u:"#"+x[0],x:"",k:es?"Página":"Page"}); });
+  (window.NOTICIAS||[]).forEach(function(n){ var t=L(n); I.push({t:t.n,u:"#noticias"+(t.l?"/"+idNoticia(n):""),x:t.t+" "+(t.l||""),k:es?"Noticias":"News"}); });
+  (window.FOTOS_SEA||[]).forEach(function(f){ I.push({t:f[lang].slice(0,90),u:"#fotos",x:f[lang],k:es?"Fotos":"Photos"}); });
+  /* Personas y obra: tesis, trabajos citados, publicaciones recientes, juntas, premios, publicaciones y semblanzas */
+  var K={tes:es?"Tesis doctorales":"Doctoral theses",tra:es?"Trabajos pioneros y otros altamente citados":"Pioneering and highly cited papers",rec:es?"Publicaciones recientes de socios":"Recent publications by members",jun:es?"Juntas directivas":"Boards",pre:es?"Premios y distinciones":"Awards and honours",pub:es?"Publicaciones de la SEA":"SEA publications",sem:es?"Semblanzas":"Profiles"};
+  (window.TESIS||[]).forEach(function(t){ I.push({t:t[2],u:"#publicaciones/tesis",x:t[1]+" ("+t[0]+"). "+t[3]+(t[4]?". "+(es?"Dirección: ":"Supervision: ")+t[4]:""),k:K.tes}); });
+  [["aplicaciones",window.APORTES||{}],["geologia",window.GEO_REFS||{}]].forEach(function(F){ Object.keys(F[1]).forEach(function(sec){ (F[1][sec]||[]).forEach(function(z){ I.push({t:z.t,u:"#"+F[0]+"/"+sec,x:nomAutor(z.a)+" ("+z.y+"). "+(z.r||""),k:K.tra}); }); }); });
+  Object.keys(window.DESTACADOS||{}).forEach(function(sec){ var pag=(window.GEO_REFS||{}).hasOwnProperty(sec)?"geologia":"aplicaciones"; window.DESTACADOS[sec].forEach(function(z){ I.push({t:L(z).t,u:"#"+pag+"/"+sec,x:z.a+" ("+z.y+"). "+z.r+". "+L(z).x,k:K.tra}); }); });
+  ((window.PUBLICACIONES_SOCIOS||{}).obras||[]).forEach(function(o){ I.push({t:o.t,u:"#pubsocios",x:(o.a||[]).join(", ")+" ("+o.y+"). "+(o.r||""),k:K.rec}); });
+  (window.JUNTAS||[]).forEach(function(j){ I.push({t:L(j.t)+" ("+j.a+")",u:"#junta",x:j.m||"",k:K.jun}); });
+  (SEA.junta||[]).forEach(function(p){ I.push({t:p.n,u:"#junta",x:L(p.c)+". "+(p.o||""),k:K.jun}); });
+  (window.PALMARES||[]).forEach(function(g){ (g.l||[]).forEach(function(e){ I.push({t:e[1],u:"#premios",x:(es?g.es:g.en)+" ("+e[0]+")",k:K.pre}); }); });
+  (SEA.honor||[]).forEach(function(h){ I.push({t:h[1],u:"#premios",x:(es?"Socio de honor":"Honorary member")+" ("+h[0]+")",k:K.pre}); });
+  (SEA.distinciones||[]).forEach(function(d){ I.push({t:d.n,u:"#premios",x:d.p+" ("+d.a+")",k:K.pre}); });
+  (SEA.publicaciones||[]).forEach(function(p){ I.push({t:L(p),u:"#publicaciones/"+p.g,x:String(p.a||""),k:K.pub}); });
+  (((window.SEA_TEXTOS||{}).semblanzas)||[]).forEach(function(m){ var t=L(m)||{}; I.push({t:t.n||"",u:"#semblanza/"+m.id,x:String(t.t||"").replace(/<[^>]+>/g," "),k:K.sem}); });
+  [["clay2027","CLAY 2027"],["aprende",es?"Aprende con arcillas":"Learn with clays"],["cuestionario",es?"Cuestionario":"Quiz"],["legal",es?"Aviso legal y privacidad":"Legal notice and privacy"]].forEach(function(x){ I.push({t:x[1],u:"#"+x[0],x:"",k:es?"Páginas":"Pages"}); });
   return I; }
 function sinAcentos(s){ return String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase(); }
 P.buscar=function(arg){ var es=lang==="es", q=decodeURIComponent(arg||"");
   main.innerHTML=cabezaPagina(es?"Buscar en la web":"Search the website","",migaSEA())+'<div class="envoltorio pagina-cuerpo"><form id="fbuscar" class="buscador" role="search"><input id="qbuscar" type="search" value="'+esc(q)+'" placeholder="'+(es?"Por ejemplo: sepiolita, cerámica, Marte…":"For example: sepiolite, ceramics, Mars…")+'" aria-label="'+(es?"Buscar":"Search")+'" autofocus><button class="boton">'+(es?"Buscar":"Search")+'</button></form><div id="rbuscar"></div></div>';
   function busca(q){ var p=sinAcentos(q).split(/\s+/).filter(function(w){ return w.length>1; }), R=$("#rbuscar"); if(!p.length){ R.innerHTML=""; return; }
-    var res=indiceBusqueda().map(function(e){ var t=sinAcentos(e.t), x=sinAcentos(e.x), s=0; p.forEach(function(w){ if(t.indexOf(w)>=0) s+=5; if(x.indexOf(w)>=0) s+=1; }); return {e:e,s:s,todas:p.every(function(w){ return t.indexOf(w)>=0||x.indexOf(w)>=0; })}; }).filter(function(r){ return r.todas; }).sort(function(a,b){ return b.s-a.s; }).slice(0,40);
-    R.innerHTML=res.length?'<p class="pequeno">'+res.length+(es?" resultados":" results")+'</p><ul class="resultados">'+res.map(function(r){ var e=r.e, frag=e.d||e.x; var i=sinAcentos(frag).indexOf(p[0]); frag=frag?((i>60?"…":"")+frag.slice(Math.max(0,i-60),Math.max(0,i-60)+220)+(frag.length>220?"…":"")):"";
-      return '<li><span class="tipo">'+e.k+'</span><a href="'+e.u+'">'+esc(e.t)+'</a>'+(frag?'<p>'+esc(frag)+'</p>':'')+'</li>'; }).join("")+'</ul>':'<p>'+(es?"No hay resultados. Prueba con otra palabra o en inglés.":"No results. Try another word.")+'</p>'; }
+    var res=indiceBusqueda().map(function(e){ var t=sinAcentos(e.t), x=sinAcentos(e.x), s=0; p.forEach(function(w){ if(t.indexOf(w)>=0) s+=5; if(x.indexOf(w)>=0) s+=1; }); return {e:e,s:s,todas:p.every(function(w){ return t.indexOf(w)>=0||x.indexOf(w)>=0; })}; }).filter(function(r){ return r.todas; }).sort(function(a,b){ return b.s-a.s; });
+    var grupos=[], porK={}; res.forEach(function(r){ if(!porK[r.e.k]){ porK[r.e.k]=[]; grupos.push(r.e.k); } porK[r.e.k].push(r); });
+    var ORD=es?["Páginas","Tesis doctorales","Trabajos pioneros y otros altamente citados","Publicaciones recientes de socios","Publicaciones de la SEA","Juntas directivas","Premios y distinciones","Semblanzas","Noticias","Minerales","Glosario","Fotos"]:["Pages","Doctoral theses","Pioneering and highly cited papers","Recent publications by members","SEA publications","Boards","Awards and honours","Profiles","News","Minerals","Glossary","Photos"];
+    grupos.sort(function(a,b){ return (ORD.indexOf(a)+99)%99-(ORD.indexOf(b)+99)%99; });
+    function li(r){ var e=r.e, frag=e.d||e.x; var i=sinAcentos(frag).indexOf(p[0]); frag=!frag?"":frag.length<=260?frag:((i>60?"…":"")+frag.slice(Math.max(0,i-60),Math.max(0,i-60)+220)+"…");
+      return '<li><a href="'+e.u+'">'+esc(e.t)+'</a>'+(frag?'<p>'+esc(frag)+'</p>':'')+'</li>'; }
+    R.innerHTML=res.length?'<p class="pequeno">'+res.length+(es?" resultados":" results")+'</p>'+grupos.map(function(k){ var L2=porK[k]; return '<section class="res-grupo"><h2 class="h4">'+esc(k)+' <small>'+L2.length+'</small></h2><ul class="resultados">'+L2.slice(0,8).map(li).join("")+'</ul>'+(L2.length>8?'<details class="res-mas"><summary>'+(es?"Ver ":"Show ")+(L2.length-8)+(es?" más":" more")+'</summary><ul class="resultados">'+L2.slice(8).map(li).join("")+'</ul></details>':'')+'</section>'; }).join(""):'<p>'+(es?"No hay resultados. Prueba con otra palabra o en inglés.":"No results. Try another word.")+'</p>'; }
   $("#fbuscar").onsubmit=function(e){ e.preventDefault(); var v=$("#qbuscar").value; history.replaceState(null,"","#buscar/"+encodeURIComponent(v)); busca(v); };
   $("#qbuscar").oninput=function(){ busca(this.value); };
   busca(q);
