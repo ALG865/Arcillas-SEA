@@ -3,9 +3,11 @@
    anadir:   {"doi": "apartado"}  → candidato de 3-AUTOMATICO/candidatos.js revisado y aprobado: entra en ese apartado.
    rechazar: ["doi", ...]         → candidato revisado y rechazado: no se vuelve a proponer.
    mover:    {"doi": "apartado"}  → pasa un trabajo ya publicado a otro apartado.
+   libros:   [{sec:[apartados], a, y, t, r, c, url}] → obras sin DOI (libros) que entran en esos apartados; las citas no se actualizan solas.
    ocultar:  ["doi", ...]         → no se muestra (rankings y «Publicaciones científicas recientes de los socios»; p. ej., homónimos).
    Los DOI en minúsculas y sin https://doi.org/. */
 window.AJUSTES_RANKINGS={
+ "libros": [{"sec":["catalisis","farmacia"],"a":"V. Rives (ed.)","y":2001,"t":"Layered Double Hydroxides: Present and Future","r":"Nova Science Publishers","c":1206,"url":"https://search.worldcat.org/isbn/1590330609"}],
  "anadir": {
   "10.1016/j.clay.2013.12.002": "farmacia",
   "10.1016/j.jconrel.2013.03.034": "farmacia",

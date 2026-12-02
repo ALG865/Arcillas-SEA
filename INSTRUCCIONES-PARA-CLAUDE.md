@@ -55,6 +55,7 @@ En la raíz están `index.html`, `sw.js`, `404.html`, `.htaccess` (redirecciones
 
 **Noticia, convocatoria o evento**
 1. Añade un objeto al principio de `noticias.js`, con todos los campos en español y en inglés.
+   Después ejecuta `python3 tools/rss.py`, que regenera el canal RSS `2-ACTUALIZABLE/noticias.xml` (inclúyelo también en `CAMBIOS-para-el-servidor.zip`). En el servidor, `actualizar.php` lo regenera además cada noche si `noticias.js` es más reciente.
 2. El `id` se forma con la fecha y unas palabras del título, sin tildes y unidas por guiones: `2027-01-10-asamblea-general`.
 3. Si hay un documento, ponlo en `documentos/` con un nombre sin espacios ni tildes y escribe en `doc` la ruta `2-ACTUALIZABLE/documentos/nombre.pdf`.
 4. Las convocatorias salen como abiertas hasta su `plazo` y después pasan solas a «cerrada».
