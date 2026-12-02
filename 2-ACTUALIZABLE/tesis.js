@@ -2,6 +2,7 @@
    [año, autor, título (original), universidad, director/es, enlace al repositorio]. Campos vacíos: dato no confirmado. Fuentes: repositorios, Dialnet, TESEO y lista de tesis de Geología de la UGR. */
 window.TESIS=[
 ["1949", "Juan Luis Martín Vivaldi", "Hidratación de los silicatos de estructura laminar por los cationes de cambio", "Universidad de Madrid", "Enrique Gutiérrez Ríos", ""],
+["1949", "Francisco González García", "[Deshidratación de la montmorillonita y sus cationes de cambio] (título exacto sin localizar; año aproximado)", "Universidad de Granada", "", ""],
 ["1953", "José María Serratosa Márquez", "[Hinchamiento y compresibilidad de geles de montmorillonita] (título exacto sin localizar)", "Universidad de Madrid", "", ""],
 ["1958", "José Antonio Rausell-Colom", "El hinchamiento de la montmorillonita sódica y del complejo montmorillonita-krilium en electrolitos", "Universidad de Madrid", "Juan Luis Martín Vivaldi", ""],
 ["1960", "Manuel Rodríguez Gallego", "Estudio mineralógico de la fracción arcilla de los suelos de la vega de Granada", "Universidad de Granada", "Juan Luis Martín Vivaldi", ""],
