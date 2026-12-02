@@ -106,14 +106,34 @@ function doi_limpio($d) { return strtolower(str_replace('https://doi.org/', '', 
 // Término de arcillas en el TÍTULO (más estricto que $TEMA: sin cemento, cerámica ni zeolitas a secas)
 $TEMA_TIT = '/clay|argil|arcill|smectit|montmorillon|bentonit|kaolin|caolin|metakaol|\billit|sepiolit|palygorsk|attapulg|vermiculit|chlorit|halloysit|hectorit|saponit|stevensit|kerolit|beidellit|nontronit|phyllosilic|pyrophyllit|\btalc\b|glauconit|celadonit|imogolit|allophan|layered double hydroxide|hydrotalc|\bldhs?\b|porcelain|stoneware|\bbricks?\b|\badobe\b|earthen|maya blue|corrensit|rectorit|tosudit|sudoit|dickit|nacrit/';
 function arcilla_titulo($w) { global $TEMA_TIT; return (bool)preg_match($TEMA_TIT, norm($w['title'] ?? '')); }
+// ¿Trata el TÍTULO del tema de la consulta? Al menos la mitad de las palabras de la consulta (raíz de 5 letras)
+// deben estar en el título. Evita que un trabajo caiga en un apartado que no es el suyo.
+function titulo_consulta($w, $q) {
+    $t = ' ' . preg_replace('/[^a-z0-9]+/', ' ', norm($w['title'] ?? '')) . ' ';
+    $p = array_values(array_filter(explode(' ', preg_replace('/[^a-z0-9]+/', ' ', norm($q))), fn($x) => strlen($x) >= 4));
+    if (!$p) return false;
+    $n = 0; foreach ($p as $x) if (strpos($t, ' ' . substr($x, 0, 5)) !== false) $n++;
+    return $n >= ceil(count($p) / 2);
+}
 // ¿Se parece el nombre a algún socio actual o histórico? (inicial del nombre + primer apellido). Ante la duda, sí.
 $NOMBRES_SEA = [];
 function parecido_socio($nombre) {
     global $NOMBRES_SEA;
     $t = array_values(array_filter(explode(' ', preg_replace('/[^a-z ]/', ' ', str_replace(['-', '.'], ' ', norm($nombre)))), fn($x) => $x !== '' && !in_array($x, ['de', 'del', 'la', 'las', 'los', 'y', 'i', 'von', 'van', 'der'])));
     if (count($t) < 2) return true;
+    // nombres de pila compuestos fuera: «María Teresa Blanco» → inicial m, apellidos [blanco]
+    static $PILA = null;
+    if ($PILA === null) $PILA = array_flip(explode(' ', 'maria jose juan luis teresa victoria pilar carmen angel angeles isabel antonio manuel francisco javier jesus ana rosa dolores mercedes josefa carlos miguel pedro pablo emilio eduardo fernando alberto alfonso andres blanca cristina elena eva ines jaime jorge julia julio laura lucia luisa marta mar margarita rafael ramon raquel ricardo santiago sergio vicente concepcion consuelo encarnacion esperanza inmaculada purificacion soledad montserrat nuria jordi josep joan'));
     $ini = $t[0][0]; $resto = array_slice($t, 1);
-    foreach ($NOMBRES_SEA as $x) if ($x['i'] === $ini && in_array($x['ap'][0], $resto)) return true;
+    while (count($resto) > 1 && (isset($PILA[$resto[0]]) || strlen($resto[0]) == 1)) array_shift($resto);
+    foreach ($NOMBRES_SEA as $x) {
+        if ($x['i'] !== $ini) continue;
+        $k = array_search($x['ap'][0], $resto);
+        if ($k === false) continue;
+        // mismo primer apellido: es el mismo salvo que los dos tengan segundo apellido y sea distinto
+        $s1 = $x['ap'][1] ?? null; $s2 = $resto[$k + 1] ?? null;
+        if ($s1 === null || $s2 === null || $s1 === $s2) return true;
+    }
     return false;
 }
 // Canal RSS de noticias (2-ACTUALIZABLE/noticias.xml) a partir de noticias.js; solo si noticias.js ha cambiado
@@ -283,8 +303,7 @@ try {
             if (isset($ap[$doi])) { $cand[$doi]['aprobado'] = true; continue; }
             unset($cand[$doi]);
             if (isset($todos[$doi]) || isset($ya[$doi])) continue;
-            if (preg_match($TEMA_TIT, norm($z['t'] ?? '')) && $entra($z['k'], $z['sec'], $z)) { $nuevos++; registro("Rankings: entra {$z['doi']} en {$z['sec']}"); }
-            else $descartados++;
+            $descartados++;   // si es válido, la búsqueda de abajo lo vuelve a encontrar y lo comprueba con todas las reglas
         }
         foreach (['aportaciones', 'geologia'] as $k) {
             foreach ($consultas[$k] ?? [] as $sec => $qs) {
@@ -296,7 +315,7 @@ try {
                         $doi = doi_limpio($w['doi'] ?? '');
                         if (!$doi || isset($todos[$doi]) || isset($ya[$doi]) || isset($vetados[$doi])) continue;
                         if (($w['primary_location']['source']['type'] ?? '') !== 'journal') continue;
-                        if (!arcilla_titulo($w)) { $ya[$doi] = 1; continue; }
+                        if (!arcilla_titulo($w) || !titulo_consulta($w, $q)) continue;
                         $quien = [];
                         foreach ($w['authorships'] ?? [] as $au) {
                             $s = $porid[basename($au['author']['id'] ?? '')] ?? null;
@@ -342,7 +361,7 @@ try {
                         $doi = doi_limpio($w['doi'] ?? '');
                         if (!$doi || isset($deSocios[$doi]) || isset($vetados[$doi]) || isset($visto["$sec|$doi"])) continue;
                         $visto["$sec|$doi"] = 1;
-                        if (($w['primary_location']['source']['type'] ?? '') !== 'journal' || !arcilla_titulo($w)) continue;
+                        if (($w['primary_location']['source']['type'] ?? '') !== 'journal' || !arcilla_titulo($w) || !titulo_consulta($w, $q)) continue;
                         $A = $w['authorships'] ?? [];
                         if (!$A) continue;
                         $socio = false;
