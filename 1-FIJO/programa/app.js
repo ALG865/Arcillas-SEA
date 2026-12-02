@@ -458,7 +458,7 @@ function nomAutor(t){ return String(t||"").replace(/\s+/g," ").replace(/[A-ZÁÉ
 function refLi(z){ var es=lang==="es", a=nomAutor(z.a); return '<li>'+esc(es?a:a.replace(" y otros"," et al."))+' ('+z.y+'). '+(z.doi||z.url?'<a href="'+(z.doi?'https://doi.org/'+z.doi:z.url)+'" target="_blank" rel="noopener">'+esc(z.t)+'</a>':esc(z.t))+'. <i>'+esc(String(z.r||"").replace(/\s+\d[\d()]*\s*:.*$/,""))+'</i>.</li>'; }
 function otrasES(id){ var O=(window.OTRAS_ES||{})[id]; if(!O||!O.length) return "";
   return '<details class="aport"><summary>'+U("otrasT")+' ('+O.length+')</summary><p class="pequeno">'+U("otrasI")+'</p><ul>'+O.map(refLi).join("")+'</ul></details>'; }
-function destacados(id){ var D=(window.DESTACADOS||{})[id], es=lang==="es"; if(!D||!D.length) return "";
+function destacados(id,lista){ var D=lista||(window.DESTACADOS||{})[id], es=lang==="es"; if(!D||!D.length) return "";
   return '<div class="destacados">'+D.map(function(z){ var t=L(z); return '<article><h4 class="h5">'+esc(t.t)+'</h4><p>'+esc(t.x)+'</p><p class="dest-ref">'+esc(es?z.a:z.a.replace(/ y otros/g," et al.").replace(/ y /g," and "))+' ('+z.y+'). <i>'+esc(z.r)+'</i>. <a href="https://doi.org/'+esc(z.doi)+'" target="_blank" rel="noopener">'+(es?"Ver el artículo":"View the article")+'</a>'+'</p></article>'; }).join("")+'</div>'; }
 function bloqueAport(id,A){ var D=(window.DESTACADOS||{})[id]||[], n=D.length+(A?A.length:0); if(!n) return "";
   return '<details class="aport"><summary>'+U("aportT")+' ('+n+')</summary>'+destacados(id)+(A&&A.length?'<ul>'+A.map(refLi).join("")+'</ul>':'')+'</details>'; }
@@ -600,7 +600,9 @@ function refsMod(m){ var re=CLAVE_MOD[m.es.n]; if(!re) return ""; var vistos={},
   (m.r||[]).forEach(function(z){ var w={a:z.a,y:z.y,t:z.t,r:z.j,c:z.c,doi:z.d}; if(otras[w.t.toLowerCase()]||/Fernández-Jiménez|Arroyo/.test(w.a)) mete(O,w); else mete(S,w); });
   m.ap.forEach(function(ap){ ((window.APORTES||{})[ap]||[]).forEach(function(z){ if(re.test(z.t)) mete(S,z); }); });
   function ord(L){ return L.sort(function(a,b){ return (b.p?1:0)-(a.p?1:0)||(b.c||0)-(a.c||0); }); }
-  return (S.length?'<details class="aport"><summary>'+U("aportT")+' ('+S.length+')</summary><ul>'+ord(S).map(refLi).join("")+'</ul></details>':'')+(O.length?'<details class="aport"><summary>'+U("otrasT")+' ('+O.length+')</summary><p class="pequeno">'+U("otrasI")+'</p><ul>'+ord(O).map(refLi).join("")+'</ul></details>':''); }
+  var TJ={}; Object.keys(window.DESTACADOS||{}).forEach(function(k){ window.DESTACADOS[k].forEach(function(z){ TJ[z.doi.toLowerCase()]=z; }); });
+  var Dm=[], Sr=[]; ord(S).forEach(function(z){ var t=TJ[String(z.doi||"").replace(/^https?:\/\/doi.org\//,"").toLowerCase()]; if(t&&Dm.indexOf(t)<0) Dm.push(t); else Sr.push(z); });
+  return (S.length?'<details class="aport"><summary>'+U("aportT")+' ('+S.length+')</summary>'+destacados(null,Dm)+(Sr.length?'<ul>'+Sr.map(refLi).join("")+'</ul>':'')+'</details>':'')+(O.length?'<details class="aport"><summary>'+U("otrasT")+' ('+O.length+')</summary><p class="pequeno">'+U("otrasI")+'</p><ul>'+ord(O).map(refLi).join("")+'</ul></details>':''); }
 function fichaMat(m,conEnlaces){ var es=lang==="es", x=m[lang];
   var enl=conEnlaces&&m.m?'<p class="apl-min">'+(es?"Minerales de partida: ":"Starting minerals: ")+m.m.map(function(id){ var mm=minById(id); return mm?'<a href="#mineral/'+id+'">'+esc(L(mm).n)+'</a>':''; }).filter(Boolean).join(", ")+'<br>'+(es?"Se usa en: ":"Used in: ")+m.ap.map(function(id){ var ap=APLICACIONES.filter(function(q){return q.id===id;})[0]; return ap?'<a href="#aplicaciones/'+id+'">'+esc(L(ap).n)+'</a>':''; }).filter(Boolean).join(", ")+'</p>':'';
   if(conEnlaces) enl+=refsMod(m);
