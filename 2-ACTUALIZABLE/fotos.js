@@ -684,6 +684,22 @@ window.FOTOS_SEA=[
 "en": "Participants in the SEMSEA 2025 meeting (Seville, January 2025)."
 },
 {
+"f": "2021-madrid-premio-cardoso",
+"g": "premios",
+"y": 2021,
+"es": "Fernando Nieto, presidente de la SEA, entrega el Premio Jóvenes Investigadores a Ana Filipa Cardoso Barra (Universidad de Aveiro) en la Jornada Científica de la SEA (Madrid, 2021).",
+"en": "Fernando Nieto, SEA President, presents the Young Researchers’ Award to Ana Filipa Cardoso Barra (University of Aveiro) at the SEA Scientific Day (Madrid, 2021).",
+"src": "Archivo de la SEA"
+},
+{
+"f": "2025-dublin-premiados",
+"g": "premios",
+"y": 2025,
+"es": "Estudiantes premiados en el XVIII ICC (Dublín, 2025); entre los premiados, las socias de la SEA Celia Martín Morales (mejor presentación oral) y María Tijero Martín (mejor póster).",
+"en": "Student award winners at the 18th ICC (Dublin, 2025); among them, SEA members Celia Martín Morales (best oral presentation) and María Tijero Martín (best poster).",
+"src": "Archivo de la SEA"
+},
+{
 "f": "2022-estambul-beca-garcia-vicente",
 "g": "premios",
 "y": 2022,
