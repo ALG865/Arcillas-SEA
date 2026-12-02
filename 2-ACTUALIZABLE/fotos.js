@@ -684,6 +684,14 @@ window.FOTOS_SEA=[
 "en": "Participants in the SEMSEA 2025 meeting (Seville, January 2025)."
 },
 {
+"f": "2025-sevilla-premio-galan",
+"g": "premios",
+"y": 2025,
+"es": "Mercedes Suárez recibe el Premio Emilio Galán, en su primera edición, durante la reunión SEMSEA 2025 (Sevilla, enero de 2025).",
+"en": "Mercedes Suárez receives the Emilio Galán Award, in its first edition, at the SEMSEA 2025 meeting (Seville, January 2025).",
+"src": "Archivo de la SEA"
+},
+{
 "f": "2025-sevilla-cena",
 "g": "reuniones",
 "y": 2025,
