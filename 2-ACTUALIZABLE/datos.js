@@ -315,7 +315,7 @@ window.HITOS = [
  {a:"1969",es:"En su reunión de ese año se decide crear la Sociedad Española de Arcillas. Primer presidente: J. L. Martín-Vivaldi.",en:"At its meeting that year, the Spanish Clay Society is created. First president: J. L. Martín-Vivaldi."},
  {a:"1970",es:"Primera reunión Euroclay, en Madrid.",en:"First Euroclay meeting, in Madrid."},
  {a:"1972",es:"IV International Clay Conference, en Madrid.",en:"4th International Clay Conference, in Madrid."},
- {a:"1988",es:"Se crea el Premio Martín-Vivaldi.",en:"The Martín-Vivaldi Award is created."},
+ {a:"1987",es:"Se crea el Premio Martín-Vivaldi.",en:"The Martín-Vivaldi Award is created."},
  {a:"2009",es:"50 aniversario.",en:"50th anniversary."},
  {a:"2017",es:"16.ª International Clay Conference en Granada, con más de 700 participantes.",en:"16th International Clay Conference in Granada, with more than 700 participants."},
  {a:"2027",es:"CLAY 2027, en Madrid.",en:"CLAY 2027, in Madrid."}
