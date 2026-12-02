@@ -753,6 +753,7 @@ P.reuniones=function(){
 function docURL(f){ return ((window.DOCS_FIJOS||[]).indexOf(f)>=0?"1-FIJO/archivo-historico/":"2-ACTUALIZABLE/documentos/")+f; }
 P.publicaciones=function(arg){ var es=lang==="es";
   var G=[["glosario",U("glosarioPub")],["resumenes",U("resumenes")],["libros",U("libros")],["guias",U("guias")],["cursos",U("cursos")],["tesis",es?"Tesis doctorales":"Doctoral theses"],["informes",U("actividades")],["interlab",U("interlab")]].filter(function(g){ return g[0]==="interlab"?!!SEA.interlab:g[0]==="tesis"?!!(window.TESIS||[]).length:SEA.publicaciones.some(function(p){ return p.g===g[0]; }); });
+  var qTes=""; if(arg&&arg.indexOf("tesis/")===0){ qTes=decodeURIComponent(arg.slice(6)); arg="tesis"; }
   var est=(G.some(function(g){ return g[0]===arg; }))?arg:G[0][0];
   function items(g){ return SEA.publicaciones.filter(function(p){ return p.g===g; }).slice().sort(function(a,b){ return (+b.a||0)-(+a.a||0); }); }
   function fila(p){ return '<li><b>'+(p.a||"")+'</b><a href="'+docURL(p.f)+'" target="_blank" rel="noopener">'+esc(L(p))+'</a><span class="pequeno">PDF · '+num(p.mb)+' MB</span></li>'; }
@@ -770,6 +771,7 @@ P.publicaciones=function(arg){ var es=lang==="es";
   function pinta(){ document.getElementById("pub").innerHTML='<div class="fg-tabs pub-tabs" role="tablist">'+G.map(function(g){ var n=g[0]==="interlab"?0:g[0]==="tesis"?(window.TESIS||[]).length:items(g[0]).length; return '<button role="tab" aria-selected="'+(g[0]===est)+'" data-pt="'+g[0]+'">'+g[1]+(n>1?' <small class="pub-n">'+n+'</small>':'')+'</button>'; }).join("")+'</div><div role="tabpanel">'+cuerpo()+'</div>'; }
   main.innerHTML=cabezaPagina(navS("publicaciones"),U("pubE"),migaSEA())+'<div class="envoltorio pagina-cuerpo"><div id="pub"></div></div>';
   pinta();
+  if(qTes){ var bq=document.querySelector(".tesis-buscar"); if(bq){ bq.value=qTes; setTimeout(function(){ bq.dispatchEvent(new Event("input",{bubbles:true})); },0); } }
   document.getElementById("pub").addEventListener("input",function(e){ if(!e.target.classList.contains("tesis-buscar")) return; var q=sinAcentos(e.target.value.trim()), box=document.getElementById("pub"), vis=0;
     box.querySelectorAll(".tesis-dec").forEach(function(sec){ var n=0; sec.querySelectorAll(".tesis-ficha").forEach(function(f){ var ok=!q||sinAcentos(f.dataset.q).indexOf(q)>=0; f.hidden=!ok; if(ok) n++; }); sec.hidden=!n; vis+=n; var c=box.querySelector('a[data-dec="'+sec.id.slice(6)+'"]'); if(c){ c.hidden=!n; c.querySelector("small").textContent=n; } });
     box.querySelector(".tesis-nada").hidden=!!vis; });
@@ -777,7 +779,7 @@ P.publicaciones=function(arg){ var es=lang==="es";
 };
 var gloLetra="", gloQ="";
 function sinAcentos(s){ return s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase(); }
-P.glosario=function(){
+P.glosario=function(arg){ if(arg) gloQ=decodeURIComponent(arg);
   var G=window.GLOSARIO||[], pdf=SEA.publicaciones.filter(function(p){return p.g==="glosario";})[0];
   var enlace='<a href="'+docURL(pdf.f)+'" target="_blank" rel="noopener">'+U("gloPdf")+'</a>';
   if(!G.length){ main.innerHTML=cabezaPagina(navS("glosario"),U("gloE"),migaSEA())+'<div class="envoltorio pagina-cuerpo"><p>'+U("gloPend")+'</p><p>'+enlace+'</p></div>'; return; }
@@ -891,12 +893,12 @@ function indiceBusqueda(){ var es=lang==="es", I=[];
   U("nav.arcillas").concat(U("nav.sociedad")).forEach(function(x){ I.push({t:x[1],u:"#"+x[0],x:"",k:es?"Páginas":"Pages"}); });
   (window.MINERALES||[]).forEach(function(m){ var di=((window.DATOS_INTERES||{})[m.id]||{})[lang]||[];
     I.push({t:L(m).n,u:"#mineral/"+m.id,x:L(m).t+" "+di.map(function(d){ return d[0]+" "+d[1]; }).join(" "),k:es?"Minerales":"Minerals"}); });
-  (window.GLOSARIO||[]).forEach(function(g){ I.push({t:g.t,u:"#glosario",x:g.d,k:es?"Glosario":"Glossary",d:g.d}); });
+  (window.GLOSARIO||[]).forEach(function(g){ I.push({t:g.t,u:"#glosario/"+encodeURIComponent(g.t),x:g.d,k:es?"Glosario":"Glossary",d:g.d}); });
   (window.NOTICIAS||[]).forEach(function(n){ var t=L(n); I.push({t:t.n,u:"#noticias"+(t.l?"/"+idNoticia(n):""),x:t.t+" "+(t.l||""),k:es?"Noticias":"News"}); });
   (window.FOTOS_SEA||[]).forEach(function(f){ I.push({t:f[lang].slice(0,90),u:"#fotos",x:f[lang],k:es?"Fotos":"Photos"}); });
   /* Personas y obra: tesis, trabajos citados, publicaciones recientes, juntas, premios, publicaciones y semblanzas */
   var K={tes:es?"Tesis doctorales":"Doctoral theses",tra:es?"Trabajos pioneros y otros altamente citados":"Pioneering and highly cited papers",rec:es?"Publicaciones recientes de socios":"Recent publications by members",jun:es?"Juntas directivas":"Boards",pre:es?"Premios y distinciones":"Awards and honours",pub:es?"Publicaciones de la SEA":"SEA publications",sem:es?"Semblanzas":"Profiles"};
-  (window.TESIS||[]).forEach(function(t){ I.push({t:t[2],u:t[5]||"#publicaciones/tesis",x:t[1]+" ("+t[0]+"). "+t[3]+(t[4]?". "+(es?"Dirección: ":"Supervision: ")+t[4]:""),k:K.tes}); });
+  (window.TESIS||[]).forEach(function(t){ I.push({t:t[2],u:t[5]||"#publicaciones/tesis/"+encodeURIComponent(t[1]),x:t[1]+" ("+t[0]+"). "+t[3]+(t[4]?". "+(es?"Dirección: ":"Supervision: ")+t[4]:""),k:K.tes}); });
   [["aplicaciones",window.APORTES||{}],["geologia",window.GEO_REFS||{}]].forEach(function(F){ Object.keys(F[1]).forEach(function(sec){ (F[1][sec]||[]).forEach(function(z){ I.push({t:z.t,u:z.doi?"https://doi.org/"+z.doi:(z.url||"#"+F[0]+"/"+sec),x:nomAutor(z.a)+" ("+z.y+"). "+(z.r||""),k:K.tra}); }); }); });
   Object.keys(window.DESTACADOS||{}).forEach(function(sec){ var pag=(window.GEO_REFS||{}).hasOwnProperty(sec)?"geologia":"aplicaciones"; window.DESTACADOS[sec].forEach(function(z){ I.push({t:L(z).t,u:z.doi?"https://doi.org/"+z.doi:"#"+pag+"/"+sec,x:z.a+" ("+z.y+"). "+z.r+". "+L(z).x,k:K.tra}); }); });
   ((window.PUBLICACIONES_SOCIOS||{}).obras||[]).forEach(function(o){ I.push({t:o.t,u:o.doi||"#pubsocios",x:(o.a||[]).join(", ")+" ("+o.y+"). "+(o.r||""),k:K.rec}); });
@@ -905,7 +907,7 @@ function indiceBusqueda(){ var es=lang==="es", I=[];
   (window.PALMARES||[]).forEach(function(g){ (g.l||[]).forEach(function(e){ I.push({t:e[1],u:"#premios",x:(es?g.es:g.en)+" ("+e[0]+")",k:K.pre}); }); });
   (SEA.honor||[]).forEach(function(h){ I.push({t:h[1],u:"#premios",x:(es?"Socio de honor":"Honorary member")+" ("+h[0]+")",k:K.pre}); });
   (SEA.distinciones||[]).forEach(function(d){ I.push({t:d.n,u:"#premios",x:d.p+" ("+d.a+")",k:K.pre}); });
-  (SEA.publicaciones||[]).forEach(function(p){ I.push({t:L(p),u:"#publicaciones/"+p.g,x:String(p.a||""),k:K.pub}); });
+  (SEA.publicaciones||[]).forEach(function(p){ I.push({t:L(p),u:p.f?docURL(p.f):"#publicaciones/"+p.g,x:String(p.a||""),k:K.pub}); });
   (((window.SEA_TEXTOS||{}).semblanzas)||[]).forEach(function(m){ var t=L(m)||{}; I.push({t:t.n||"",u:"#semblanza/"+m.id,x:String(t.t||"").replace(/<[^>]+>/g," "),k:K.sem}); });
   [["clay2027","CLAY 2027"],["aprende",es?"Aprende con arcillas":"Learn with clays"],["cuestionario",es?"Cuestionario":"Quiz"],["legal",es?"Aviso legal y privacidad":"Legal notice and privacy"]].forEach(function(x){ I.push({t:x[1],u:"#"+x[0],x:"",k:es?"Páginas":"Pages"}); });
   return I; }
@@ -918,7 +920,7 @@ P.buscar=function(arg){ var es=lang==="es", q=decodeURIComponent(arg||"");
     var ORD=es?["Páginas","Tesis doctorales","Trabajos pioneros y otros altamente citados","Publicaciones recientes de socios","Publicaciones de la SEA","Juntas directivas","Premios y distinciones","Semblanzas","Noticias","Minerales","Glosario","Fotos"]:["Pages","Doctoral theses","Pioneering and highly cited papers","Recent publications by members","SEA publications","Boards","Awards and honours","Profiles","News","Minerals","Glossary","Photos"];
     grupos.sort(function(a,b){ return (ORD.indexOf(a)+99)%99-(ORD.indexOf(b)+99)%99; });
     function li(r){ var e=r.e, frag=e.d||e.x; var i=sinAcentos(frag).indexOf(p[0]); frag=!frag?"":frag.length<=260?frag:((i>60?"…":"")+frag.slice(Math.max(0,i-60),Math.max(0,i-60)+220)+"…");
-      return '<li><a href="'+esc(e.u)+'"'+(/^https?:/.test(e.u)?' target="_blank" rel="noopener"':'')+'>'+esc(e.t)+'</a>'+(frag?'<p>'+esc(frag)+'</p>':'')+'</li>'; }
+      return '<li><a href="'+esc(e.u)+'"'+(/^https?:|\.pdf$/i.test(e.u)?' target="_blank" rel="noopener"':'')+'>'+esc(e.t)+'</a>'+(frag?'<p>'+esc(frag)+'</p>':'')+'</li>'; }
     R.innerHTML=res.length?'<p class="pequeno">'+res.length+(es?" resultados":" results")+'</p>'+grupos.map(function(k){ var L2=porK[k]; return '<section class="res-grupo"><h2 class="h4">'+esc(k)+' <small>'+L2.length+'</small></h2><ul class="resultados">'+L2.slice(0,8).map(li).join("")+'</ul>'+(L2.length>8?'<details class="res-mas"><summary>'+(es?"Ver ":"Show ")+(L2.length-8)+(es?" más":" more")+'</summary><ul class="resultados">'+L2.slice(8).map(li).join("")+'</ul></details>':'')+'</section>'; }).join(""):'<p>'+(es?"No hay resultados. Prueba con otra palabra o en inglés.":"No results. Try another word.")+'</p>'; }
   $("#fbuscar").onsubmit=function(e){ e.preventDefault(); var v=$("#qbuscar").value; history.replaceState(null,"","#buscar/"+encodeURIComponent(v)); busca(v); };
   $("#qbuscar").oninput=function(){ busca(this.value); };
@@ -996,7 +998,7 @@ function pie(){
   $("#pie").innerHTML='<div class="estratos sobre-oscuro"></div><div class="envoltorio"><div><img src="1-FIJO/programa/logo-sea-negativo.png" alt="" width="72" height="72" style="margin-bottom:1rem"><h2 class="pie-h">'+U("sea")+'</h2><p>'+U("sobreSEA")+'</p><p>'+esc(SEA.sede)+'<br><a href="mailto:'+SEA.correo+'">'+SEA.correo+'</a></p><p class="pequeno" style="color:#8f897f">'+U("creditos")+'. '+U("credT")+'</p><p class="pequeno"><a href="#legal" style="color:#8f897f">'+(lang==="es"?"Aviso legal y privacidad":"Legal notice and privacy")+'</a> · <a href="#clay2027" style="color:#8f897f">CLAY 2027</a></p></div><div><h2 class="pie-h">'+U("sociedad")+'</h2><ul>'+U("nav.sociedad").map(function(x){ return '<li><a href="#'+x[0]+'">'+x[1]+'</a></li>'; }).join("")+'<li><a href="#socio">'+U("hazte")+'</a></li></ul></div><div><h2 class="pie-h">'+U("arcillas")+'</h2><ul>'+U("nav.arcillas").map(function(x){ return '<li><a href="#'+x[0]+'">'+x[1]+'</a></li>'; }).join("")+'</ul><p class="pequeno" style="margin-top:1rem;color:#8f897f">'+U("pie")+'</p></div></div>';
 }
 function ir(){
-  var h=(location.hash||"#inicio").slice(1).split("?")[0], partes=h.split("/"), id=partes[0], arg=partes[1];
+  var h=(location.hash||"#inicio").slice(1).split("?")[0], partes=h.split("/"), id=partes[0], arg=(id==="publicaciones"||id==="buscar")?partes.slice(1).join("/"):partes[1];
   if(!P[id]) id="inicio";
   clearInterval(heroeTimer); limpiar3D();
   if(visor&&visor.open) visor.close();
