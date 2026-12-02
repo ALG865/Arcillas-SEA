@@ -567,3 +567,4 @@ dialog figure img{cursor:zoom-out}
 .pub-anios a{display:block;text-align:center;padding:.6rem 0;border:1px solid var(--linea,#d8d2c4);border-radius:.4rem;text-decoration:none;font-variant-numeric:tabular-nums}
 .pub-anios a:hover,.pub-anios a:focus-visible{border-color:currentColor}
 @media (max-width:600px){.pub-lista li{grid-template-columns:3.4rem 1fr}.pub-lista li .pequeno{grid-column:2}}
+.tesis-lista li{grid-template-columns:4.2rem 1fr}.tesis-lista li .pequeno{white-space:normal;opacity:.75}
