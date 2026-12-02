@@ -1,5 +1,5 @@
 /* Tesis doctorales sobre arcillas de socios de la SEA o dirigidas por socios.
-   [año, autor, título (original), universidad, director/es, enlace al repositorio]. Campos vacíos: dato no confirmado. */
+   [año, autor, título (original), universidad, director/es, enlace al repositorio]. Campos vacíos: dato no confirmado. Fuentes: repositorios, Dialnet, TESEO (exportación por director) y lista de tesis de Geología de la UGR. */
 window.TESIS=[
 [
 "1966",
@@ -147,6 +147,14 @@ window.TESIS=[
 ],
 [
 "1996",
+"César Viseras Iborra",
+"Caracterización de distintos materiales de origen mineral para su empleo en la elaboración de medicamentos: esmectitas, paligorskitas, sepiolitas",
+"Universidad de Granada",
+"Alberto López Galindo",
+""
+],
+[
+"1996",
 "M.ª Cruz Zuluaga Ibargallartu",
 "Estudio diagenético y sedimentario de la formación de Gordexola (flanco sur del anticlinorio de Bilbao, Vizcaya)",
 "",
@@ -178,6 +186,14 @@ window.TESIS=[
 "https://dialnet.unirioja.es/servlet/tesis?codigo=113889"
 ],
 [
+"1998",
+"Aziza Ben Aboud",
+"Depósitos terciarios de paligorskitas en cuencas circum-mediterráneas (Marruecos, España, Túnez). Mineralogía, geoquímica y génesis",
+"Universidad de Granada",
+"Alberto López Galindo",
+""
+],
+[
 "2000",
 "Francisco Ignacio Franco Duro",
 "Comportamiento térmico de los complejos de intercalación de minerales del grupo del caolín con acetato potásico, hidracina y dimetil sulfóxido",
@@ -192,6 +208,14 @@ window.TESIS=[
 "",
 "",
 "https://dialnet.unirioja.es/servlet/tesis?codigo=261664"
+],
+[
+"2000",
+"África Yebra Rodríguez",
+"Influencia de la mineralogía, quimismo y textura en las aplicaciones básicas industriales de la sepiolita",
+"Universidad de Granada",
+"Alberto López Galindo",
+""
 ],
 [
 "2001",
@@ -224,6 +248,14 @@ window.TESIS=[
 "Universidad de Granada",
 "Emilia Caballero Mesa y Concepción Jiménez de Cisneros",
 "https://dialnet.unirioja.es/servlet/tesis?codigo=143048"
+],
+[
+"2003",
+"María Pilar Cerezo González",
+"Mecanismos y cinéticas de adsorción-liberación de fármacos en soporte arcilloso. Contribución al estudio de complejos timolol maleato con esmectitas, paligorskitas y sepiolitas",
+"Universidad de Granada",
+"Antonio Cerezo Galán y Alberto López Galindo",
+""
 ],
 [
 "2003",
@@ -344,6 +376,14 @@ window.TESIS=[
 "Universidad de Granada",
 "",
 "http://hdl.handle.net/10481/30831"
+],
+[
+"2014",
+"Rita María Sánchez Espejo",
+"Sistemas dispersos de arcillas especiales en aguas mineromedicinales para su empleo en terapéutica balnearia",
+"Universidad de Granada",
+"Alberto López Galindo, César Viseras Iborra y María Pilar Cerezo González",
+""
 ],
 [
 "2015",
