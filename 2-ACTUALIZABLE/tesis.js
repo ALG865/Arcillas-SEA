@@ -151,7 +151,7 @@ window.TESIS=[
 "Caracterización de distintos materiales de origen mineral para su empleo en la elaboración de medicamentos: esmectitas, paligorskitas, sepiolitas",
 "Universidad de Granada",
 "Alberto López Galindo",
-""
+"https://dialnet.unirioja.es/servlet/tesis?codigo=126786"
 ],
 [
 "1996",
@@ -191,7 +191,7 @@ window.TESIS=[
 "Depósitos terciarios de paligorskitas en cuencas circum-mediterráneas (Marruecos, España, Túnez). Mineralogía, geoquímica y génesis",
 "Universidad de Granada",
 "Alberto López Galindo",
-""
+"https://dialnet.unirioja.es/servlet/tesis?codigo=140240"
 ],
 [
 "2000",
@@ -383,7 +383,7 @@ window.TESIS=[
 "Sistemas dispersos de arcillas especiales en aguas mineromedicinales para su empleo en terapéutica balnearia",
 "Universidad de Granada",
 "Alberto López Galindo, César Viseras Iborra y María Pilar Cerezo González",
-""
+"http://hdl.handle.net/10481/39555"
 ],
 [
 "2015",
