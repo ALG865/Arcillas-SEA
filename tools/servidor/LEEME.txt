@@ -1,6 +1,6 @@
-PROGRAMA DE ACTUALIZACIÓN TRIMESTRAL DE LA WEB DE LA SEA  /  AGGIORNAMENTO TRIMESTRALE DEL SITO SEA
+PROGRAMA DE ACTUALIZACIÓN MENSUAL DE LA WEB DE LA SEA  /  AGGIORNAMENTO MENSILE DEL SITO SEA
 Ver instrucciones en «Cómo actualizar la web de la SEA.docx», apartado 3.C.
-Vedere le istruzioni in «Cómo actualizar la web de la SEA.docx», sezione 5.
+Vedere le istruzioni in «Istruzioni di installazione - sito SEA.docx».
 
 Contenido / Contenuto:
   actualizar.php                 programa / programma
