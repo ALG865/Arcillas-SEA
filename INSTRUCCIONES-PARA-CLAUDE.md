@@ -113,6 +113,14 @@ Cada mes, un programa del servidor (`actualizar.php`) pone al día los rankings 
 4. Si un trabajo ya publicado está en un apartado equivocado, añádelo a `mover`; si no debe estar, a `ocultar`.
 5. No borres comentarios existentes ni toques `3-AUTOMATICO/`. Mete `destacados.js` y `ajustes-rankings.js` en el zip de cambios si los has tocado.
 
+## 6 bis. Si te pegan un «aviso de enlaces rotos»
+
+Cada mes, el servidor revisa todos los enlaces de la web. Si alguno falla **dos meses seguidos**, envía un correo a secretaria@sea-arcillas.es con el asunto «Web de la SEA: N enlaces que no funcionan (aviso mensual, no urgente)». No es una avería: la web sigue funcionando.
+
+- **[normal]**: enlace a otra web (universidad, revista, congreso…) que ha cambiado de dirección o ha desaparecido. No es grave. Busca la dirección nueva en la propia web de esa institución; si la encuentras, sustitúyela; si no, quita el enlace y deja el texto. No inventes direcciones.
+- **[IMPORTANTE]**: falta un documento propio de la SEA (PDF de bases, libro de resúmenes, formulario…) en `2-ACTUALIZABLE/documentos/`. Pide a la persona que lo suba de nuevo y mételo en el zip de cambios.
+- Cada línea dice en qué página aparece el enlace. Corrígelo en el archivo de datos que corresponda (`centros.js`, `tecnicas-nuevas.js`, `sea.js`, `noticias.js`…) y dilo en el resumen.
+
 ## 7. Reglas de contenido de la SEA (obligatorias)
 
 - **Cambia solo lo que te pidan.** No modifiques por tu cuenta fechas, cargos, nombres ni textos ya publicados, aunque encuentres otra fuente que diga algo distinto: propón el cambio, explica de dónde sale y espera a que te lo confirmen.

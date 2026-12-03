@@ -166,6 +166,72 @@ function rss_noticias($WEB) {
     registro('RSS: noticias.xml actualizado');
 }
 
+
+// ---------------------------------------------------------------------------
+// Revisión mensual de enlaces. Solo avisa por correo de los enlaces que fallan
+// dos meses seguidos (un fallo aislado suele ser una caída pasajera de otra web).
+function comprobar_url($u) {
+    $c = curl_init($u);
+    curl_setopt_array($c, [CURLOPT_NOBODY => false, CURLOPT_RANGE => '0-1023', CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_FOLLOWLOCATION => true, CURLOPT_MAXREDIRS => 8, CURLOPT_TIMEOUT => 25, CURLOPT_CONNECTTIMEOUT => 15,
+        CURLOPT_SSL_VERIFYPEER => false, CURLOPT_USERAGENT => 'Mozilla/5.0 (revision de enlaces de la web de la SEA)']);
+    curl_exec($c); $code = curl_getinfo($c, CURLINFO_HTTP_CODE); $err = curl_errno($c); curl_close($c);
+    if ($err === 6) return 'roto';                       // el dominio ya no existe
+    if (in_array($code, [404, 410])) return 'roto';      // la página ya no existe
+    if ($code >= 200 && $code < 400) return 'ok';
+    return 'dudoso';                                     // 401, 403, 429, 5xx, tiempo agotado: no se avisa
+}
+function revisar_enlaces($WEB) {
+    global $DIR, $AVISOS;
+    $PAGINA = ['centros.js' => 'Dónde se investiga', 'tecnicas-nuevas.js' => 'Cómo se estudian (Dónde hacer estos análisis)',
+        'sea.js' => 'La Sociedad (Quiénes somos, Premios, Reuniones, Publicaciones)', 'sea-textos.js' => 'Semblanzas y textos de la Sociedad',
+        'noticias.js' => 'Noticias y convocatorias', 'tesis.js' => 'Publicaciones › Tesis doctorales', 'fotos.js' => 'Galería de fotos',
+        'evolucion.js' => 'Historia de las arcillas', 'afines.js' => 'Arcillas modificadas y materiales afines', 'glosario.js' => 'Glosario',
+        'app.js' => 'Texto fijo de la web (varias páginas)', 'index.html' => 'Portada'];
+    $archivos = array_merge(glob("$WEB/2-ACTUALIZABLE/*.js") ?: [], ["$WEB/1-FIJO/programa/app.js", "$WEB/index.html"]);
+    $enlaces = []; $propios = [];
+    foreach ($archivos as $a) {
+        $t = @file_get_contents($a); if ($t === false) continue; $b = basename($a);
+        preg_match_all('~https?://[^\s"\'<>()\\\\]+~', str_replace('\/', '/', $t), $m);
+        foreach ($m[0] as $u) {
+            $u = rtrim($u, '.,;:»');
+            if (preg_match('~doi\.org/|openalex\.org|alg865\.github\.io|schema\.org|w3\.org|fonts\.(googleapis|gstatic)\.com|cdn\.|unpkg\.com~', $u)) continue;
+            $enlaces[$u][$b] = 1;
+        }
+        preg_match_all('~2-ACTUALIZABLE/documentos/[^"\'\s)]+~', $t, $m2);
+        foreach ($m2[0] as $p) $propios[$p][$b] = 1;
+        preg_match_all('~"([^"/\\\\]+\\.(?:pdf|docx|zip))"~i', $t, $m3);   // nombres de documento sin carpeta (sea.js)
+        foreach ($m3[1] as $n) {
+            $p = file_exists("$WEB/1-FIJO/archivo-historico/$n") ? "1-FIJO/archivo-historico/$n" : "2-ACTUALIZABLE/documentos/$n";
+            $propios[$p][$b] = 1;
+        }
+    }
+    $prev = leer_json("$DIR/enlaces-estado.json", []); $ahora = []; $avisos = [];
+    foreach ($propios as $p => $bs) {
+        if (!file_exists("$WEB/" . rawurldecode($p))) { $ahora[$p] = 'roto'; if (($prev[$p] ?? '') === 'roto') $avisos[] = ['IMPORTANTE', $p, array_keys($bs)]; }
+    }
+    foreach ($enlaces as $u => $bs) {
+        $r = comprobar_url($u); $ahora[$u] = $r; usleep(300000);
+        if ($r === 'roto' && ($prev[$u] ?? '') === 'roto') $avisos[] = ['normal', $u, array_keys($bs)];
+    }
+    guardar_json("$DIR/enlaces-estado.json", $ahora);
+    $nr = count(array_filter($ahora, fn($x) => $x === 'roto'));
+    registro('Enlaces: ' . count($enlaces) . ' externos y ' . count($propios) . " documentos propios revisados; $nr fallan este mes; " . count($avisos) . ' fallan dos meses seguidos');
+    if (!$avisos || empty($AVISOS)) return;
+    $txt = "Aviso automático de la web de la SEA (sea-arcillas.es)\n\n"
+      . "Este correo lo envía cada mes, de forma automática, el programa que mantiene la web. Solo se envía cuando algún enlace lleva al menos dos meses sin funcionar. No es una avería de la web: la web sigue funcionando con normalidad.\n\n"
+      . "Qué significa:\n"
+      . "- «normal»: un enlace a otra web (una universidad, una revista, un congreso...) que ha cambiado de dirección o ha desaparecido. Es lo habitual con los años y no es grave: la página de la SEA se ve bien; solo ese enlace no lleva a ningún sitio. Se puede corregir con calma en la próxima actualización de la web, o dejarlo.\n"
+      . "- «IMPORTANTE»: falta un documento propio de la SEA (un PDF de bases, libro de resúmenes, formulario...). Conviene volver a subirlo en la próxima actualización.\n\n"
+      . "Qué hacer: en la próxima actualización de la web con Claude, pegue este correo y pídale que corrija o quite estos enlaces. No hace falta hacer nada urgente.\n\n"
+      . "Enlaces que fallan:\n\n";
+    usort($avisos, fn($a, $b) => strcmp($a[0], $b[0]));
+    foreach ($avisos as [$tipo, $u, $bs]) $txt .= "[$tipo] $u\n    Aparece en: " . implode('; ', array_map(fn($b) => $PAGINA[$b] ?? $b, $bs)) . "\n";
+    file_put_contents("$DIR/enlaces-ultimo-aviso.txt", $txt);
+    @mail($AVISOS, 'Web de la SEA: ' . count($avisos) . ' enlaces que no funcionan (aviso mensual, no urgente)', $txt,
+        "From: Web de la SEA <$AVISOS>\r\nContent-Type: text/plain; charset=UTF-8");
+    registro('Enlaces: aviso enviado a ' . $AVISOS);
+}
 // ---------------------------------------------------------------------------
 rss_noticias($WEB);   // cada noche, aunque no toque la actualización completa
 $estado = leer_json("$DIR/estado.json", []);
@@ -403,6 +469,7 @@ try {
     $estado = ['ultima_completa' => date('Y-m-d'), 'fase' => null];
     guardar_json("$DIR/estado.json", $estado);
     registro('Fin: actualización completa');
+    try { revisar_enlaces($WEB); } catch (Throwable $e) { registro('Enlaces: error ' . $e->getMessage()); }
 } catch (Limite $e) {
     registro('Pausa: ' . $e->getMessage() . '. Se seguirá mañana.');
 } catch (Throwable $e) {

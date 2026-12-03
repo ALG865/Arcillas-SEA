@@ -11,3 +11,14 @@ Contenido / Contenuto:
   ya-revisados.json, pubs-excluidas.json, pubs-incluidas.json, socios-honor-excluidos.json  listas de control
 Se crean solos / Si creano da soli: estado.json, registro.log
 ESTA CARPETA NO DEBE ESTAR DENTRO DE public_html.  QUESTA CARTELLA NON DEVE STARE DENTRO public_html.
+
+AVISO MENSUAL DE ENLACES ROTOS
+Una vez al mes el programa revisa todos los enlaces de la web. Si alguno lleva DOS MESES SEGUIDOS sin
+funcionar, envía un correo a la dirección de $AVISOS en config.php (secretaria@sea-arcillas.es) con el
+asunto «Web de la SEA: N enlaces que no funcionan (aviso mensual, no urgente)».
+- No es una avería: la web sigue funcionando con normalidad.
+- [normal] = un enlace a otra web que ha cambiado o desaparecido. No es grave; se corrige con calma.
+- [IMPORTANTE] = falta un documento propio de la SEA (PDF). Conviene volver a subirlo.
+- Qué hacer: en la próxima actualización de la web con Claude, pegarle el correo y pedirle que lo corrija.
+- Si no hay enlaces rotos, no llega ningún correo. Copia del último aviso: enlaces-ultimo-aviso.txt.
+
