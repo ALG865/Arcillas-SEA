@@ -2,7 +2,7 @@
 
 Lee este documento entero antes de hacer nada.
 
-Quien te escribe no es informático. Necesita que hagas el cambio, que le devuelvas dos archivos zip y que le digas en dos líneas qué hacer con ellos. No le pidas que edite código ni que ejecute nada.
+Quien te escribe no es informático. Necesita que hagas el cambio, que le devuelvas los archivos cambiados y que le digas en dos líneas qué hacer con ellos. No le pidas que edite código ni que ejecute nada.
 
 ## 1. Cómo está organizada la web
 
@@ -18,19 +18,18 @@ En la raíz están `index.html`, `sw.js`, `404.html`, `.htaccess` (redirecciones
 
 ## 2. Qué recibes
 
-- `web-SEA-datos.zip`: los archivos de texto de `2-ACTUALIZABLE/` (los `.js` y `lista-imagenes.json`). No lleva imágenes ni documentos, que ya están en el servidor.
 - Este documento.
+- El archivo o archivos de `2-ACTUALIZABLE/` que hay que cambiar (por ejemplo `noticias.js` o `sea.js`), tomados de la copia completa de la web que la persona guarda en su ordenador. Si te falta alguno, pídeselo por su nombre exacto (sección 4).
 - Lo nuevo que haya que poner: un texto, fotos, un PDF, un nombre…
 
 ## 3. Qué tienes que devolver SIEMPRE
 
-1. **`web-SEA-datos.zip` actualizado:** el mismo zip con tus cambios, misma estructura y mismo nombre. La persona lo guarda para la próxima vez.
-2. **`CAMBIOS-para-el-servidor.zip`:** solo los archivos nuevos o modificados, con las rutas relativas a `2-ACTUALIZABLE/` (por ejemplo `noticias.js`, `imagenes/fotos/2027-asamblea.webp`, `documentos/bases-2028.pdf`). El técnico lo descomprime **dentro de la carpeta `2-ACTUALIZABLE`** del servidor, sustituyendo lo que haya.
+1. **Los archivos nuevos o modificados**, con su nombre exacto. Si son varios, en un solo `CAMBIOS-para-el-servidor.zip`, con las rutas relativas a `2-ACTUALIZABLE/` (por ejemplo `noticias.js`, `imagenes/fotos/2027-asamblea.webp`, `documentos/bases-2028.pdf`).
+2. **Si no puedes crear archivos** (por ejemplo, en la versión gratuita), escribe el contenido completo del archivo modificado, o el bloque exacto que hay que pegar y en qué línea, para que la persona lo pegue con el Bloc de notas.
 3. **Un resumen breve:**
    - si algo no lo has podido hacer o te falta un dato, dilo al principio;
    - qué has cambiado, en una o dos frases;
-   - «Guarda el nuevo web-SEA-datos.zip (sustituye al anterior)»;
-   - «Envía CAMBIOS-para-el-servidor.zip al técnico: lo descomprime dentro de 2-ACTUALIZABLE».
+   - «Guarda estos archivos en tu carpeta web-SEA/2-ACTUALIZABLE, sustituyendo los anteriores, y súbelos por FTP a la carpeta 2-ACTUALIZABLE del servidor, en la misma subcarpeta».
 
 ## 4. Mapa de archivos de `2-ACTUALIZABLE/`
 
@@ -55,7 +54,7 @@ En la raíz están `index.html`, `sw.js`, `404.html`, `.htaccess` (redirecciones
 
 **Noticia, convocatoria o evento**
 1. Añade un objeto al principio de `noticias.js`, con todos los campos en español y en inglés.
-   Después ejecuta `python3 tools/rss.py`, que regenera el canal RSS `2-ACTUALIZABLE/noticias.xml` (inclúyelo también en `CAMBIOS-para-el-servidor.zip`). En el servidor, `actualizar.php` lo regenera además cada noche si `noticias.js` es más reciente.
+   No hace falta tocar `noticias.xml` (canal RSS): el servidor lo regenera cada noche a partir de `noticias.js`.
 2. El `id` se forma con la fecha y unas palabras del título, sin tildes y unidas por guiones: `2027-01-10-asamblea-general`.
 3. Si hay un documento, ponlo en `documentos/` con un nombre sin espacios ni tildes y escribe en `doc` la ruta `2-ACTUALIZABLE/documentos/nombre.pdf`.
 4. Las convocatorias salen como abiertas hasta su `plazo` y después pasan solas a «cerrada».
@@ -79,7 +78,8 @@ En la raíz están `index.html`, `sw.js`, `404.html`, `.htaccess` (redirecciones
 2. NOMBRE: sin espacios ni tildes, unido por guiones (`2026-asamblea-madrid`). Aplica la rotación EXIF.
 3. Añade la entrada en su archivo: `fotos.js` (galería), `sea.js` (Junta, foto `AAAA-MM-INICIALES.webp`, 450 × 520 px), `datos.js` (SEM/TEM, mano y micro de cada mineral). Copia el formato de las entradas vecinas.
 4. Añade las rutas nuevas (`2-ACTUALIZABLE/imagenes/…`) a `lista-imagenes.json`, en orden alfabético.
-5. Fotos de la SEA o de colecciones propias: sin crédito de colección. Fotos de terceros (por ejemplo, Wikimedia Commons): autor y licencia en el pie, siempre. Usa solo imágenes con licencia libre o propias.
+5. Si no puedes convertir imágenes, en la galería (`fotos.js`) vale la foto JPG tal cual: se guarda en `imagenes/fotos/` y en `f` se pone el nombre con su extensión (`"f": "2027-asamblea.jpg"`). No hace falta miniatura.
+6. Fotos de la SEA o de colecciones propias: sin crédito de colección. Fotos de terceros (por ejemplo, Wikimedia Commons): autor y licencia en el pie, siempre. Usa solo imágenes con licencia libre o propias.
 
 **Junta Directiva**
 - En `sea.js`, en `junta`: cargo (es y en), nombre, centro, correo y foto.
@@ -89,9 +89,9 @@ En la raíz están `index.html`, `sw.js`, `404.html`, `.htaccess` (redirecciones
 - Se actualizan solas cada mes en el servidor (`3-AUTOMATICO/`). No las toques.
 - NUNCA pidas ni guardes la lista de socios: tiene datos personales.
 
-## 6. Tarea fija en CADA actualización: rankings de los más citados
+## 6. Rankings de los más citados
 
-Hazla siempre, además de lo que te pidan, y menciónala en el resumen. Si en esta conversación no puedes consultar internet, dilo y sáltala: se hará la próxima vez. El criterio es estricto: **ante la menor duda, no se añade**. En la web no puede salir un trabajo que no sea de un socio, que no trate de arcillas o atribuido por confusión de nombres.
+Haz esta revisión solo si te la piden y te adjuntan `destacados.js` y los archivos de `3-AUTOMATICO/`; si no, no la menciones. Si en esta conversación no puedes consultar internet, dilo y sáltala: se hará la próxima vez. El criterio es estricto: **ante la menor duda, no se añade**. En la web no puede salir un trabajo que no sea de un socio, que no trate de arcillas o atribuido por confusión de nombres.
 
 Cada mes, un programa del servidor (`actualizar.php`) pone al día los rankings **de forma automática**, sin revisión manual:
 - **Trabajos de socios** (`aportaciones.js`, `geo-refs.js`): actualiza las citas y añade solo los trabajos nuevos que cumplen todo: socio identificado por OpenAlex, por nombre y por su centro; artículo o revisión en revista; un término de arcillas en el título; el título trata el tema del apartado; y al menos tantas citas como el menos citado del apartado.

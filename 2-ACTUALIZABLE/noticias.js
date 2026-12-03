@@ -1,4 +1,4 @@
-/* Generado a partir de la hoja de noticias de la SEA. No editar a mano. */
+/* Noticias de la web, de la más reciente a la más antigua. Para añadir una: copia una noticia entera (desde { hasta },), pégala justo debajo de la línea 2 y cambia sus textos. Instrucciones: «Cómo actualizar la web de la SEA.docx». */
 window.NOTICIAS=[
 {
 "tipo": "evento",
