@@ -1,8 +1,8 @@
 # Instrucciones para Claude: actualizar la web de la Sociedad Española de Arcillas (SEA)
 
-Lee este documento entero antes de hacer nada.
+Si te han adjuntado `web-SEA-para-Claude.zip`, sigue estas instrucciones aunque no te lo digan: quien te escribe solo te dirá qué quiere cambiar. Lee este documento entero antes de hacer nada.
 
-Quien te escribe no es informático. Necesita que hagas el cambio, que le devuelvas los archivos cambiados y que le digas en dos líneas qué hacer con ellos. No le pidas que edite código ni que ejecute nada.
+Quien te escribe no es informático. Necesita que hagas el cambio, que le devuelvas DOS archivos zip (sección 3) y que le digas en dos líneas qué hacer con ellos. No le pidas que edite código ni que ejecute nada.
 
 ## 1. Cómo está organizada la web
 
@@ -18,19 +18,18 @@ En la raíz están `index.html`, `sw.js`, `404.html`, `.htaccess` (redirecciones
 
 ## 2. Qué recibes
 
-- Este documento.
-- Normalmente, `Claude-web-SEA.zip`: este documento y todos los archivos de texto de `2-ACTUALIZABLE/` (los `.js` y `lista-imagenes.json`), sin imágenes ni PDF, que ya están en el servidor. Si además te adjuntan sueltos algunos de esos archivos, **usa los sueltos**: son la versión más reciente.
-- O bien solo el archivo o archivos de `2-ACTUALIZABLE/` que hay que cambiar (por ejemplo `noticias.js` o `sea.js`), tomados de la copia completa de la web que la persona guarda en su ordenador. Si te falta alguno, pídeselo por su nombre exacto (sección 4).
+- `web-SEA-para-Claude.zip`: este documento y todos los archivos de texto de `2-ACTUALIZABLE/` (los `.js` y `lista-imagenes.json`). No lleva imágenes ni PDF, que ya están en el servidor.
 - Lo nuevo que haya que poner: un texto, fotos, un PDF, un nombre…
 
 ## 3. Qué tienes que devolver SIEMPRE
 
-1. **Los archivos nuevos o modificados**, con su nombre exacto. Si son varios, en un solo `CAMBIOS-para-el-servidor.zip`, con las rutas relativas a `2-ACTUALIZABLE/` (por ejemplo `noticias.js`, `imagenes/fotos/2027-asamblea.webp`, `documentos/bases-2028.pdf`).
-2. **Si no puedes crear archivos** (por ejemplo, en la versión gratuita), escribe el contenido completo del archivo modificado, o el bloque exacto que hay que pegar y en qué línea, para que la persona lo pegue con el Bloc de notas.
+1. **`SUBIR-AL-SERVIDOR.zip`:** solo los archivos nuevos o modificados, dentro de una carpeta `2-ACTUALIZABLE/` con sus subcarpetas (por ejemplo `2-ACTUALIZABLE/noticias.js`, `2-ACTUALIZABLE/imagenes/fotos/2027-asamblea.webp`, `2-ACTUALIZABLE/documentos/bases-2028.pdf`). Nada más.
+2. **`web-SEA-para-Claude.zip` actualizado:** el mismo zip que recibiste, con el mismo nombre y la misma estructura, con tus cambios en los archivos de texto (sin imágenes ni PDF). Es el que se usará la próxima vez.
 3. **Un resumen breve:**
    - si algo no lo has podido hacer o te falta un dato, dilo al principio;
    - qué has cambiado, en una o dos frases;
-   - «Guarda estos archivos en tu carpeta web-SEA/2-ACTUALIZABLE, sustituyendo los anteriores, y súbelos por FTP a la carpeta 2-ACTUALIZABLE del servidor, en la misma subcarpeta».
+   - «Sube por FTP la carpeta 2-ACTUALIZABLE de SUBIR-AL-SERVIDOR.zip a public_html del servidor, sobrescribiendo»;
+   - «Guarda el nuevo web-SEA-para-Claude.zip en lugar del anterior».
 
 ## 4. Mapa de archivos de `2-ACTUALIZABLE/`
 
@@ -112,14 +111,14 @@ Cada mes, un programa del servidor (`actualizar.php`) pone al día los rankings 
 2. Aplica `ajustes-rankings.js`. En cada apartado, toma los **3 trabajos más citados** (campo `c`).
 3. Los que no estén en `destacados.js` (compara por `doi`, en minúsculas) necesitan comentario. Añádelo con el mismo formato que los demás: `doi`, `a`, `y`, `r`, `c` y `es:{t,x}`, `en:{t,x}`. `t` es un título breve y claro para el público general; `x`, de 3 a 5 frases sobre qué aportó y por qué se cita tanto, escritas con tus palabras a partir del resumen (no lo copies) y sin nada que no esté en el artículo.
 4. Si un trabajo ya publicado está en un apartado equivocado, añádelo a `mover`; si no debe estar, a `ocultar`.
-5. No borres comentarios existentes ni toques `3-AUTOMATICO/`. Mete `destacados.js` y `ajustes-rankings.js` en el zip de cambios si los has tocado.
+5. No borres comentarios existentes ni toques `3-AUTOMATICO/`. Mete `destacados.js` y `ajustes-rankings.js` en los dos zip si los has tocado.
 
 ## 6 bis. Si te pegan un «aviso de enlaces rotos»
 
 Cada mes, el servidor revisa todos los enlaces de la web. Si alguno falla **dos meses seguidos**, envía un correo a secretaria@sea-arcillas.es con el asunto «Web de la SEA: N enlaces que no funcionan (aviso mensual, no urgente)». No es una avería: la web sigue funcionando.
 
 - **[normal]**: enlace a otra web (universidad, revista, congreso…) que ha cambiado de dirección o ha desaparecido. No es grave. Busca la dirección nueva en la propia web de esa institución; si la encuentras, sustitúyela; si no, quita el enlace y deja el texto. No inventes direcciones.
-- **[IMPORTANTE]**: falta un documento propio de la SEA (PDF de bases, libro de resúmenes, formulario…) en `2-ACTUALIZABLE/documentos/`. Pide a la persona que lo suba de nuevo y mételo en el zip de cambios.
+- **[IMPORTANTE]**: falta un documento propio de la SEA (PDF de bases, libro de resúmenes, formulario…) en `2-ACTUALIZABLE/documentos/`. Pide a la persona que te lo adjunte de nuevo y mételo en `SUBIR-AL-SERVIDOR.zip`.
 - Cada línea dice en qué página aparece el enlace. Corrígelo en el archivo de datos que corresponda (`centros.js`, `tecnicas-nuevas.js`, `sea.js`, `noticias.js`…) y dilo en el resumen.
 
 ## 6 ter. Contador de visitas
@@ -146,6 +145,6 @@ Cada mes, el servidor revisa todos los enlaces de la web. Si alguno falla **dos 
 - Comprueba que cada `.js` que hayas tocado sigue siendo válido. Si puedes ejecutar código, usa `node --check archivo.js` o lee su contenido con un analizador.
 - No borres ni reordenes nada que no te hayan pedido cambiar.
 - No hace falta tocar `sw.js`: los textos nuevos llegan solos a los navegadores.
-- Nada fuera de `2-ACTUALIZABLE/` en el zip de cambios.
+- En `SUBIR-AL-SERVIDOR.zip`, todo dentro de la carpeta `2-ACTUALIZABLE/`; nada fuera de ella.
 - Fechas siempre en formato AAAA-MM-DD.
-- Revisa que el zip de cambios lleva todos los archivos nuevos y modificados, cada uno en su carpeta.
+- Revisa que `SUBIR-AL-SERVIDOR.zip` lleva todos los archivos nuevos y modificados, cada uno en su carpeta, y que `web-SEA-para-Claude.zip` lleva los textos actualizados.

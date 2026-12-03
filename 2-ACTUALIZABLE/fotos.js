@@ -1,4 +1,4 @@
-/* Galería fotográfica de la SEA: personas, reuniones y congresos. Fuentes: informes anuales «Activities of the SEA» (ECGA) y libros de resúmenes de la SEA. Para añadir una foto: ver «Cómo actualizar la web de la SEA.docx». */
+/* Galería fotográfica de la SEA: personas, reuniones y congresos. Fuentes: informes anuales «Activities of the SEA» (ECGA) y libros de resúmenes de la SEA. */
 window.FOTOS_SEA=[
 {
 "f": "1996-granada-hispano-italiana",
