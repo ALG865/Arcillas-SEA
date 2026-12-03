@@ -121,6 +121,10 @@ Cada mes, el servidor revisa todos los enlaces de la web. Si alguno falla **dos 
 - **[IMPORTANTE]**: falta un documento propio de la SEA (PDF de bases, libro de resúmenes, formulario…) en `2-ACTUALIZABLE/documentos/`. Pide a la persona que lo suba de nuevo y mételo en el zip de cambios.
 - Cada línea dice en qué página aparece el enlace. Corrígelo en el archivo de datos que corresponda (`centros.js`, `tecnicas-nuevas.js`, `sea.js`, `noticias.js`…) y dilo en el resumen.
 
+## 6 ter. Contador de visitas
+
+`index.html` carga GoatCounter (https://sea-arcillas.goatcounter.com), un contador sin cookies; `window.seaContar()` en `app.js` cuenta cada página. No lo quites salvo que te lo pidan; si lo quitan, borra también su párrafo del aviso legal (`P.legal`). Las estadísticas las ve quien tenga la cuenta (Secretaría).
+
 ## 7. Reglas de contenido de la SEA (obligatorias)
 
 - **Cambia solo lo que te pidan.** No modifiques por tu cuenta fechas, cargos, nombres ni textos ya publicados, aunque encuentres otra fuente que diga algo distinto: propón el cambio, explica de dónde sale y espera a que te lo confirmen.
