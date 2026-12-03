@@ -19,7 +19,8 @@ En la raíz están `index.html`, `sw.js`, `404.html`, `.htaccess` (redirecciones
 ## 2. Qué recibes
 
 - Este documento.
-- El archivo o archivos de `2-ACTUALIZABLE/` que hay que cambiar (por ejemplo `noticias.js` o `sea.js`), tomados de la copia completa de la web que la persona guarda en su ordenador. Si te falta alguno, pídeselo por su nombre exacto (sección 4).
+- Normalmente, `Claude-web-SEA.zip`: este documento y todos los archivos de texto de `2-ACTUALIZABLE/` (los `.js` y `lista-imagenes.json`), sin imágenes ni PDF, que ya están en el servidor. Si además te adjuntan sueltos algunos de esos archivos, **usa los sueltos**: son la versión más reciente.
+- O bien solo el archivo o archivos de `2-ACTUALIZABLE/` que hay que cambiar (por ejemplo `noticias.js` o `sea.js`), tomados de la copia completa de la web que la persona guarda en su ordenador. Si te falta alguno, pídeselo por su nombre exacto (sección 4).
 - Lo nuevo que haya que poner: un texto, fotos, un PDF, un nombre…
 
 ## 3. Qué tienes que devolver SIEMPRE
