@@ -12,7 +12,7 @@ La web es estática (HTML + JavaScript), en español y en inglés, y está en ht
 |---|---|---|
 | `1-FIJO/` | El programa (`programa/`: `app.js`, `estilo.css`, tipos de letra, logotipos) y el archivo histórico de PDF (`archivo-historico/`). | **No.** Solo si te lo piden expresamente y el cambio lo exige. |
 | `2-ACTUALIZABLE/` | Todo el contenido: textos en `.js`, `imagenes/` (fotos, Junta, SEM/TEM, muestras de mano, microfotografías, logotipos de socios institucionales) y `documentos/` (PDF y Word nuevos). | **Sí.** Aquí van todos tus cambios. |
-| `3-AUTOMATICO/` | Publicaciones de los socios y trabajos destacados. Los escribe un programa del servidor cada 3 meses. | **Nunca.** Cualquier cambio se perdería en la siguiente ejecución. |
+| `3-AUTOMATICO/` | Publicaciones de los socios y trabajos destacados. Los escribe un programa del servidor cada mes. | **Nunca.** Cualquier cambio se perdería en la siguiente ejecución. |
 
 En la raíz están `index.html`, `sw.js`, `404.html`, `.htaccess` (redirecciones de las direcciones de la web antigua) y otros archivos del servidor: no los toques.
 
@@ -86,14 +86,14 @@ En la raíz están `index.html`, `sw.js`, `404.html`, `.htaccess` (redirecciones
 - Si cambia la Junta entera, añádela también a `juntas.js`.
 
 **Publicaciones de los socios**
-- Se actualizan solas cada 3 meses en el servidor (`3-AUTOMATICO/`). No las toques.
+- Se actualizan solas cada mes en el servidor (`3-AUTOMATICO/`). No las toques.
 - NUNCA pidas ni guardes la lista de socios: tiene datos personales.
 
 ## 6. Tarea fija en CADA actualización: rankings de los más citados
 
 Hazla siempre, además de lo que te pidan, y menciónala en el resumen. Si en esta conversación no puedes consultar internet, dilo y sáltala: se hará la próxima vez. El criterio es estricto: **ante la menor duda, no se añade**. En la web no puede salir un trabajo que no sea de un socio, que no trate de arcillas o atribuido por confusión de nombres.
 
-Cada 3 meses, un programa del servidor (`actualizar.php`) pone al día los rankings **de forma automática**, sin revisión manual:
+Cada mes, un programa del servidor (`actualizar.php`) pone al día los rankings **de forma automática**, sin revisión manual:
 - **Trabajos de socios** (`aportaciones.js`, `geo-refs.js`): actualiza las citas y añade solo los trabajos nuevos que cumplen todo: socio identificado por OpenAlex, por nombre y por su centro; artículo o revisión en revista; un término de arcillas en el título; el título trata el tema del apartado; y al menos tantas citas como el menos citado del apartado.
 - **Otras contribuciones españolas** (`otras.js`): la rehace entera con reglas estrictas: más de 200 citas; arcilla y tema del apartado en el título; primer o último autor en un centro español (en el artículo y en su centro actual); ningún autor es ni ha sido socio (por identificador y por nombre, con la lista privada `nombres-sea.json` del servidor). Máximo 5 por apartado.
 - Lo que no cumpla todas las reglas no entra. No hay cola de candidatos que revisar.

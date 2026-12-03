@@ -14,7 +14,7 @@
  * Datos: OpenAlex (https://openalex.org), gratuito.
  *
  * Se programa en el cron A DIARIO (por ejemplo a las 4:00). El propio programa decide:
- *   - si han pasado 90 días desde la última actualización completa, la hace;
+ *   - si han pasado 30 días desde la última actualización completa, la hace;
  *   - si OpenAlex corta por límite diario, guarda por dónde iba y sigue al día siguiente;
  *   - el resto de los días no hace nada y termina en un segundo.
  * Para forzar una actualización ahora:  php actualizar.php --forzar
@@ -30,7 +30,7 @@ require $DIR . '/config.php';            // define $WEB (ruta a public_html), $C
 date_default_timezone_set('Europe/Madrid');
 $FORZAR = in_array('--forzar', $argv ?? []);
 $AUTO = rtrim($WEB, '/') . '/3-AUTOMATICO';
-$DIAS = 90;
+$DIAS = 30;
 
 function registro($t) { global $DIR; file_put_contents("$DIR/registro.log", date('Y-m-d H:i:s') . "  $t\n", FILE_APPEND); echo "$t\n"; }
 function leer_json($f, $def) { return is_file($f) ? (json_decode(file_get_contents($f), true) ?? $def) : $def; }
