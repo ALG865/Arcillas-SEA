@@ -45,7 +45,7 @@ En la raíz están `index.html`, `sw.js`, `404.html`, `.htaccess` (redirecciones
 | `centros.js` | «Dónde se investiga»: SOLO centros, nunca nombres de personas. |
 | `datos.js`, `datos-interes.js`, `datos-mapa.js`, `datos-mundo.js` | Fichas de minerales, sus imágenes SEM/TEM, muestras de mano, microfotografías y datos de interés. |
 | `destacados.js` | Comentarios de los trabajos más citados de cada apartado (ver tarea fija, sección 6). |
-| `ajustes-rankings.js` | Altas y correcciones de los rankings automáticos: candidatos aprobados (`anadir`) y rechazados (`rechazar`), trabajos movidos de apartado (`mover`) u ocultos (`ocultar`). |
+| `ajustes-rankings.js` | Correcciones a mano de los rankings automáticos: añadidos (`anadir`, `libros`), vetados (`rechazar`), movidos de apartado (`mover`) u ocultos (`ocultar`). Debe ser JSON válido. |
 | `afines.js` | Sociedades afines. |
 | `glosario.js`, `evolucion.js`, `tecnicas-nuevas.js`, `geologia.js` | Contenidos de divulgación. |
 | `docs.js` | Lista de documentos descargables. |
@@ -93,22 +93,22 @@ En la raíz están `index.html`, `sw.js`, `404.html`, `.htaccess` (redirecciones
 
 Hazla siempre, además de lo que te pidan, y menciónala en el resumen. Si en esta conversación no puedes consultar internet, dilo y sáltala: se hará la próxima vez. El criterio es estricto: **ante la menor duda, no se añade**. En la web no puede salir un trabajo que no sea de un socio, que no trate de arcillas o atribuido por confusión de nombres.
 
-Cada 3 meses, un programa del servidor pone al día las citas de los rankings y deja en `3-AUTOMATICO/candidatos.js` los trabajos de socios con más de 50 citas que aún no están. **La web no muestra los candidatos hasta que tú los apruebas.**
+Cada 3 meses, un programa del servidor (`actualizar.php`) pone al día los rankings **de forma automática**, sin revisión manual:
+- **Trabajos de socios** (`aportaciones.js`, `geo-refs.js`): actualiza las citas y añade solo los trabajos nuevos que cumplen todo: socio identificado por OpenAlex, por nombre y por su centro; artículo o revisión en revista; un término de arcillas en el título; el título trata el tema del apartado; y al menos tantas citas como el menos citado del apartado.
+- **Otras contribuciones españolas** (`otras.js`): la rehace entera con reglas estrictas: más de 200 citas; arcilla y tema del apartado en el título; primer o último autor en un centro español (en el artículo y en su centro actual); ningún autor es ni ha sido socio (por identificador y por nombre, con la lista privada `nombres-sea.json` del servidor). Máximo 5 por apartado.
+- Lo que no cumpla todas las reglas no entra. No hay cola de candidatos que revisar.
 
-**A. Revisar los candidatos**
-1. Descarga https://sea-arcillas.es/3-AUTOMATICO/candidatos.js (si no responde, https://alg865.github.io/Arcillas-SEA/3-AUTOMATICO/candidatos.js). Cada candidato trae `doi`, `k` (aportaciones o geologia), `sec` (apartado propuesto), autores, revista, citas y `socios` (quién firma).
-2. Para cada uno, busca el trabajo por su DOI (https://api.openalex.org/works/doi:DOI da autores, centros y resumen) y comprueba las cuatro cosas:
-   - el socio de `socios` figura como autor con su nombre y apellido, y con un centro en el que ha trabajado (no un homónimo);
-   - es un artículo de investigación o de revisión en una revista;
-   - trata de arcillas, minerales de la arcilla o materiales hechos con ellos (no basta con una mención de pasada);
-   - el apartado es el correcto. Si no, elige el bueno entre los que ya existen en los rankings.
-3. Si cumple todo, añádelo en `ajustes-rankings.js`, en `anadir`: `"doi": "apartado"`. Si no, añade el DOI a `rechazar` para que no se vuelva a proponer. Si dudas, recházalo.
+**A. Correcciones a mano (solo si alguien detecta un error)**
+- Para quitar un trabajo y que no vuelva a entrar: su DOI en `rechazar` (o en `ocultar`) de `ajustes-rankings.js`.
+- Para añadir uno que las reglas dejan fuera: `anadir` (`"doi": "apartado"`). Para un libro sin DOI: `libros`.
+- Para cambiarlo de apartado: `mover`.
+- `ajustes-rankings.js` debe ser JSON válido (sin comas finales): el servidor lo lee y, si no puede, ignora todos los ajustes.
 
 **B. Comentarios de los más citados**
 1. Descarga los rankings publicados:
    - https://sea-arcillas.es/3-AUTOMATICO/aportaciones.js (`window.APORTES`)
    - https://sea-arcillas.es/3-AUTOMATICO/geo-refs.js (`window.GEO_REFS`)
-2. Aplica `ajustes-rankings.js` (incluidos los que acabas de aprobar). En cada apartado, toma los **3 trabajos más citados** (campo `c`).
+2. Aplica `ajustes-rankings.js`. En cada apartado, toma los **3 trabajos más citados** (campo `c`).
 3. Los que no estén en `destacados.js` (compara por `doi`, en minúsculas) necesitan comentario. Añádelo con el mismo formato que los demás: `doi`, `a`, `y`, `r`, `c` y `es:{t,x}`, `en:{t,x}`. `t` es un título breve y claro para el público general; `x`, de 3 a 5 frases sobre qué aportó y por qué se cita tanto, escritas con tus palabras a partir del resumen (no lo copies) y sin nada que no esté en el artículo.
 4. Si un trabajo ya publicado está en un apartado equivocado, añádelo a `mover`; si no debe estar, a `ocultar`.
 5. No borres comentarios existentes ni toques `3-AUTOMATICO/`. Mete `destacados.js` y `ajustes-rankings.js` en el zip de cambios si los has tocado.
