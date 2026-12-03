@@ -608,3 +608,8 @@ details.aport .destacados{margin:.6rem 0 .4rem;font-size:var(--f-s)}
 
 .rss-url{word-break:break-all;background:rgba(0,0,0,.05);padding:.1rem .35rem;border-radius:3px}
 .rss-copiar{margin-left:.4rem;padding:.15rem .6rem;font-size:.85em}
+
+.caja-suscribir{display:flex;gap:1rem;align-items:center;margin-top:2.25rem;padding:1rem 1.25rem;border:1px solid var(--terracota);border-left-width:5px;border-radius:4px;background:#fbeee6;color:inherit;text-decoration:none}
+.caja-suscribir:hover{background:#f6dfd1}
+.caja-suscribir i{font-style:normal;font-size:1.6rem;color:var(--terracota)}
+.caja-suscribir b{color:var(--terracota)}
