@@ -722,6 +722,8 @@ P.suscribirse=function(){ var es=lang==="es", url=new URL("2-ACTUALIZABLE/notici
   var b=main.querySelector(".rss-copiar"); if(b) b.onclick=function(){ try{ navigator.clipboard.writeText(url); b.textContent=es?"Copiada":"Copied"; }catch(e){} };
 };
 
+/* Contador de visitas (GoatCounter, sin cookies): cuenta cada página de la web, no solo la portada */
+window.seaContar=function(){ try{ if(!window.goatcounter||!window.goatcounter.count) return; var p=location.hash.replace(/^#\/?/,"")||"inicio"; window.goatcounter.count({path:"/"+p.split("/").slice(0,2).join("/"),title:document.title}); }catch(e){} };
 /* ---------------- LA SOCIEDAD ---------------- */
 P.sociedad=function(){
   var hf=SEA.historiaFotos;
@@ -969,14 +971,14 @@ P.legal=function(){ var es=lang==="es";
    ["Qué datos tratamos y para qué","Los datos de los socios (nombre, centro y datos de contacto) se usan solo para gestionar la pertenencia a la Sociedad, las cuotas y la comunicación con los socios. Los correos que se envían a la SEA se usan para responderlos. En la web se publican el nombre y el centro de los miembros de la Junta Directiva y de los socios distinguidos, y las publicaciones científicas de los socios, que son información pública obtenida de la base de datos OpenAlex."],
    ["Base legal y conservación","La relación de socio y el consentimiento de quien escribe. Los datos se conservan mientras dure esa relación y, después, el tiempo exigido por la ley."],
    ["Tus derechos","Puedes pedir el acceso, la rectificación o la supresión de tus datos, la limitación u oposición a su uso y su portabilidad escribiendo a "+SEA.correo+". Si no quedas satisfecho, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es)."],
-   ["Cookies","Esta web no usa cookies de publicidad ni de análisis. Solo guarda en tu navegador el idioma elegido y una copia de la web para que funcione sin conexión. El acceso de la Junta Directiva usa una cookie técnica de sesión."]]:[
+   ["Cookies","Esta web no usa cookies de publicidad ni de análisis. Solo guarda en tu navegador el idioma elegido y una copia de la web para que funcione sin conexión. El acceso de la Junta Directiva usa una cookie técnica de sesión. Para saber cuántas personas visitan cada página se usa GoatCounter, un contador sin cookies que no recoge datos personales ni sigue a nadie entre webs."]]:[
    ["Website owner","Spanish Clay Society (Sociedad Española de Arcillas, SEA). Tax ID (NIF): G18388165 (EU VAT: ESG18388165). Address: IACT, Avda. de las Palmeras, 4, 18100 Armilla (Granada), Spain. Email: "+SEA.correo+"."],
    ["Use of the website","Access is free. The SEA’s own texts may be quoted with the source. Images belong to their authors or to the institutions indicated and may not be reused without permission. Links to external websites are provided for information; the SEA is not responsible for their content."],
    ["Data controller","The Spanish Clay Society, with the contact details above."],
    ["What data we process and why","Members’ data (name, institution and contact details) are used only to manage membership, fees and communication with members. Emails sent to the SEA are used to reply to them. The website shows the names and institutions of Board members and distinguished members, and members’ scientific publications, which are public information from the OpenAlex database."],
    ["Legal basis and retention","The membership relationship and the consent of those who write to us. Data are kept for as long as that relationship lasts and then for the period required by law."],
    ["Your rights","You can request access to, rectification or erasure of your data, restriction of or objection to its use, and portability by writing to "+SEA.correo+". You may also complain to the Spanish Data Protection Agency (aepd.es)."],
-   ["Cookies","This website uses no advertising or analytics cookies. It only stores the chosen language and a copy of the site in your browser so that it works offline. The Board access uses a technical session cookie."]];
+   ["Cookies","This website uses no advertising or analytics cookies. It only stores the chosen language and a copy of the site in your browser so that it works offline. The Board access uses a technical session cookie. Page visits are counted with GoatCounter, a cookie-free counter that collects no personal data and does not track anyone across websites."]];
   main.innerHTML=cabezaPagina(es?"Aviso legal y privacidad":"Legal notice and privacy","",migaSEA())+'<div class="envoltorio pagina-cuerpo lectura">'+t.map(function(x,i){ return (i===2?'<h2 style="margin-top:2.5rem">'+(es?"Política de privacidad":"Privacy policy")+'</h2>':'')+'<h2 class="h3">'+x[0]+'</h2><p>'+esc(x[1])+'</p>'; }).join("")+'<p class="pequeno">'+(es?"Última actualización: noviembre de 2026.":"Last updated: November 2026.")+'</p></div>';
 };
 
@@ -1050,7 +1052,7 @@ function ir(){
   if(md){ var dtxt=(id!=="inicio"&&ent)?ent.textContent:(lang==="es"?"Sociedad Española de Arcillas (SEA): el mundo de las arcillas para todos, y la sociedad científica que las estudia en España.":"Spanish Clay Society (SEA): the world of clays for everyone, and the scientific society that studies them in Spain."); md.setAttribute("content",dtxt.length>160?dtxt.slice(0,157).replace(/\s+\S*$/,"")+"…":dtxt); }
 }
 document.addEventListener("DOMContentLoaded",function(){
-  main=$("main"); cabecera(); pie(); window.addEventListener("hashchange",ir); ir();
+  main=$("main"); cabecera(); pie(); window.addEventListener("hashchange",ir); window.addEventListener("hashchange",function(){ window.seaContar(); }); ir();
   if("serviceWorker" in navigator&&location.protocol==="https:") navigator.serviceWorker.register("sw.js").catch(function(){});
 });
 })();
