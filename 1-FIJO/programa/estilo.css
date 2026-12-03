@@ -613,3 +613,8 @@ details.aport .destacados{margin:.6rem 0 .4rem;font-size:var(--f-s)}
 .caja-suscribir:hover{background:#f6dfd1}
 .caja-suscribir i{font-style:normal;font-size:1.6rem;color:var(--terracota)}
 .caja-suscribir b{color:var(--terracota)}
+
+.dia-portada{gap:1.5rem;align-items:stretch}
+.dia-caja{border:1px solid var(--linea,#e3d9cc);border-top:4px solid var(--terracota);border-radius:4px;padding:1.1rem 1.3rem;background:#fff}
+.dia-caja h3{margin:.2rem 0 .5rem}
+.dia-caja p{margin:0 0 .7rem}
