@@ -1,6 +1,38 @@
 /* Galería fotográfica de la SEA: personas, reuniones y congresos. Fuentes: informes anuales «Activities of the SEA» (ECGA) y libros de resúmenes de la SEA. */
 window.FOTOS_SEA=[
 {
+"f": "1970-madrid-hispano-belga",
+"g": "historia",
+"y": 1970,
+"es": "Participantes en la Reunión científica hispano-belga sobre minerales de la arcilla, organizada por José María Serratosa en la sede central del CSIC (Madrid, 1970).",
+"en": "Participants in the Spanish-Belgian Scientific Meeting on Clay Minerals, organised by José María Serratosa at the CSIC headquarters (Madrid, 1970).",
+"src": "Archivo de Eduardo Ruiz-Hitzky"
+},
+{
+"f": "1970-madrid-fripiat",
+"g": "historia",
+"y": 1970,
+"es": "José J. Fripiat pronuncia una conferencia en la reunión hispano-belga de arcillas (Madrid, 1970). José María Serratosa, sentado en el centro; a su derecha, Enrique Gutiérrez Ríos y Antonio Hidalgo; detrás de él, George W. Brindley y Juan Luis Martín Vivaldi.",
+"en": "José J. Fripiat gives a lecture at the Spanish-Belgian clay meeting (Madrid, 1970). José María Serratosa is seated in the centre; to his right, Enrique Gutiérrez Ríos and Antonio Hidalgo; behind him, George W. Brindley and Juan Luis Martín Vivaldi.",
+"src": "Archivo de Eduardo Ruiz-Hitzky (publicada en CIC Network, n.º 13, 2013)"
+},
+{
+"f": "1972-madrid-icc-principe",
+"g": "historia",
+"y": 1972,
+"es": "El entonces príncipe Juan Carlos saluda a José María Serratosa, en presencia de Juan Luis Martín Vivaldi, en una recepción con motivo de la 4th International Clay Conference (Madrid, 1972).",
+"en": "The then Prince Juan Carlos greets José María Serratosa, in the presence of Juan Luis Martín Vivaldi, at a reception held for the 4th International Clay Conference (Madrid, 1972).",
+"src": "Archivo de Eduardo Ruiz-Hitzky (publicada en CIC Network, n.º 13, 2013)"
+},
+{
+"f": "1995-rehovot-peace-campus",
+"g": "historia",
+"y": 1995,
+"es": "Participantes en una reunión del programa Peace Campus («Paz a través de la Ciencia») de la Unión Europea, liderado por José María Serratosa y Eduardo Ruiz-Hitzky, sobre estrategias ecológicas en el uso de plaguicidas. Reunió a investigadores de Israel, Palestina (Gaza), Egipto, Jordania, Alemania y España (Universidad Hebrea de Jerusalén, Rehovot, Israel, 1995).",
+"en": "Participants in a meeting of the European Union Peace Campus programme («Peace through Science»), led by José María Serratosa and Eduardo Ruiz-Hitzky, on ecological strategies for the use of pesticides. It brought together researchers from Israel, Palestine (Gaza), Egypt, Jordan, Germany and Spain (Hebrew University of Jerusalem, Rehovot, Israel, 1995).",
+"src": "Archivo de Eduardo Ruiz-Hitzky"
+},
+{
 "f": "1996-granada-hispano-italiana",
 "g": "congresos",
 "y": 1996,
