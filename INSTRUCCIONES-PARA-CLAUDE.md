@@ -40,7 +40,7 @@ En la raíz están `index.html`, `sw.js`, `404.html`, `.htaccess` (redirecciones
 | `palmares.js` | Ganadores de cada premio por año (`window.PALMARES`). |
 | `fotos.js` | Galería de fotos (`window.FOTOS_SEA`). Campos: `f` (nombre del archivo sin extensión), `g` (reuniones, premios, congresos, icc2017 o historia), `y` (año), `es`, `en` (pies) y `src` (fuente). |
 | `juntas.js` | Historia de las Juntas Directivas y presidentes. |
-| `sea-textos.js` | Textos largos (historia de la SEA…). |
+| `sea-textos.js` | Textos largos (historia de la SEA…), semblanzas de socios fallecidos y biografías (`biografias`) de socios vivos destacados, enlazadas desde «Historia de su estudio» (campo `bio` en `evolucion.js`). |
 | `centros.js` | «Dónde se investiga»: SOLO centros, nunca nombres de personas. |
 | `datos.js`, `datos-interes.js`, `datos-mapa.js`, `datos-mundo.js` | Fichas de minerales, sus imágenes SEM/TEM, muestras de mano, microfotografías y datos de interés. |
 | `destacados.js` | Comentarios de los trabajos más citados de cada apartado (ver tarea fija, sección 6). |
