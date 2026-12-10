@@ -1,6 +1,6 @@
 PROGRAMA DE ACTUALIZACIÓN MENSUAL DE LA WEB DE LA SEA  /  AGGIORNAMENTO MENSILE DEL SITO SEA
-Ver instrucciones en «Cómo actualizar la web de la SEA.docx», apartado 3.C.
-Vedere le istruzioni in «Istruzioni di installazione - sito SEA.docx».
+Ver instrucciones en «Cómo actualizar la web de la SEA.docx», apartados 6 y 7.
+Vedere le istruzioni in «Istruzioni di installazione - sito SEA (IT).docx».
 
 Contenido / Contenuto:
   actualizar.php                 programa / programma

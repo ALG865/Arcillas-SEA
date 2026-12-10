@@ -4,6 +4,8 @@
 //       En SiteGround suele ser /home/customer/www/sea-arcillas.es/public_html
 $WEB = '/home/customer/www/sea-arcillas.es/public_html';
 // Correo de contacto que se envía a OpenAlex (buena práctica; no recibe nada).
-$CORREO = 'sea@sea-arcillas.es';
+$CORREO = 'secretaria@sea-arcillas.es';
 // Clave gratuita de OpenAlex (opcional). Sin clave funciona; con clave va más holgado.
 $CLAVE_OPENALEX = '';
+// Correo que recibe el aviso mensual de enlaces rotos (solo si alguno falla dos meses seguidos).
+$AVISOS = 'secretaria@sea-arcillas.es';
