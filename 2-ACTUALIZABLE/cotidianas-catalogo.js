@@ -587,6 +587,38 @@ window.COT_CATALOGO = {
    }
   },
   {
+   "s": "ind",
+   "m": [
+    "caolinita",
+    "montmorillonita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Electrodos de soldadura",
+    "t": "El caolín y la bentonita forman parte del revestimiento de los electrodos: lo aglomeran y protegen el metal fundido."
+   },
+   "en": {
+    "n": "Welding electrodes",
+    "t": "Kaolin and bentonite are part of the electrode coating: they bind it and protect the molten metal."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "caolinita",
+    "illita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Esmalte vitrificado sobre acero",
+    "t": "La arcilla mantiene en suspensión el esmalte de bañeras, hornos y cocinas antes de vitrificarlo sobre el metal."
+   },
+   "en": {
+    "n": "Vitreous enamel on steel",
+    "t": "Clay keeps the enamel for bathtubs, ovens and cookers in suspension before it is fused onto the metal."
+   }
+  },
+  {
    "s": "ene",
    "m": [
     "montmorillonita"
@@ -846,6 +878,22 @@ window.COT_CATALOGO = {
    "en": {
     "n": "Rheological additives",
     "t": "Organoclays control the viscosity of paints, inks, cosmetics and industrial fluids."
+   }
+  },
+  {
+   "s": "qui",
+   "m": [
+    "caolinita",
+    "montmorillonita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Soportes y aglomerantes de catalizadores",
+    "t": "Caolín y bentonita dan forma y resistencia a los gránulos y extrudidos de muchos catalizadores industriales."
+   },
+   "en": {
+    "n": "Catalyst supports and binders",
+    "t": "Kaolin and bentonite give shape and strength to the granules and extrudates of many industrial catalysts."
    }
   },
   {
@@ -1360,6 +1408,21 @@ window.COT_CATALOGO = {
    "en": {
     "n": "Hydroponic growing",
     "t": "Expanded clay pellets support roots and hold air and moisture in soilless cultivation."
+   }
+  },
+  {
+   "s": "agr",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Granulado de abonos",
+    "t": "La bentonita actúa como aglomerante para fabricar abonos en gránulos que no se deshacen ni hacen polvo."
+   },
+   "en": {
+    "n": "Fertiliser granulation",
+    "t": "Bentonite acts as a binder to make fertiliser granules that do not crumble or turn to dust."
    }
   },
   {
@@ -1946,6 +2009,22 @@ window.COT_CATALOGO = {
    }
   },
   {
+   "s": "civ",
+   "m": [
+    "montmorillonita",
+    "illita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Caminos rurales estabilizados",
+    "t": "Mezclar arcilla con la grava de los caminos de tierra los compacta y reduce el polvo y los baches."
+   },
+   "en": {
+    "n": "Stabilised rural roads",
+    "t": "Mixing clay into the gravel of dirt roads compacts them and reduces dust and potholes."
+   }
+  },
+  {
    "s": "tec",
    "m": [
     "caolinita"
@@ -2049,6 +2128,21 @@ window.COT_CATALOGO = {
    "en": {
     "n": "Luminescent hybrid materials",
     "t": "Dyes inserted into clays that emit light and resist degradation better (under research)."
+   }
+  },
+  {
+   "s": "tec",
+   "m": [
+    "talco"
+   ],
+   "l": null,
+   "es": {
+    "n": "Cerámica de esteatita",
+    "t": "Pieza cerámica fabricada con talco que aísla muy bien la electricidad; se usa en portalámparas, fusibles y resistencias."
+   },
+   "en": {
+    "n": "Steatite ceramics",
+    "t": "A ceramic made from talc that is an excellent electrical insulator, used in lamp holders, fuses and resistors."
    }
   },
   {
