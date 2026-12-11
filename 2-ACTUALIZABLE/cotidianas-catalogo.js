@@ -1,0 +1,2551 @@
+/* Catálogo de aplicaciones de las arcillas, por sectores. s: sector; m: fichas de minerales; l: lámina y objeto relacionados (escena/objeto) o null; a: apartado de «Aplicaciones» con la investigación de los socios (si lo hay); es/en: n nombre, t explicación.
+   Solo aplicaciones con respaldo científico, técnico o de patentes. Las que están «en investigación» se indican en el texto. */
+window.COT_CATALOGO = {
+ "sectores": [
+  {
+   "id": "cons",
+   "es": "Construcción y cerámica",
+   "en": "Construction and ceramics"
+  },
+  {
+   "id": "ind",
+   "es": "Industria y metalurgia",
+   "en": "Industry and metallurgy"
+  },
+  {
+   "id": "ene",
+   "es": "Energía y recursos",
+   "en": "Energy and resources"
+  },
+  {
+   "id": "qui",
+   "es": "Química y catálisis",
+   "en": "Chemistry and catalysis"
+  },
+  {
+   "id": "mat",
+   "es": "Materiales avanzados",
+   "en": "Advanced materials"
+  },
+  {
+   "id": "pap",
+   "es": "Papel, pinturas y tintas",
+   "en": "Paper, paints and inks"
+  },
+  {
+   "id": "ali",
+   "es": "Alimentación y bebidas",
+   "en": "Food and drink"
+  },
+  {
+   "id": "agr",
+   "es": "Agricultura y ganadería",
+   "en": "Agriculture and livestock"
+  },
+  {
+   "id": "far",
+   "es": "Farmacia y medicina",
+   "en": "Pharmacy and medicine"
+  },
+  {
+   "id": "cos",
+   "es": "Cosmética e higiene",
+   "en": "Cosmetics and hygiene"
+  },
+  {
+   "id": "amb",
+   "es": "Medio ambiente y agua",
+   "en": "Environment and water"
+  },
+  {
+   "id": "civ",
+   "es": "Ingeniería civil",
+   "en": "Civil engineering"
+  },
+  {
+   "id": "tec",
+   "es": "Electrónica y alta tecnología",
+   "en": "Electronics and high technology"
+  },
+  {
+   "id": "hog",
+   "es": "Hogar, deporte y ocio",
+   "en": "Home, sport and leisure"
+  },
+  {
+   "id": "cie",
+   "es": "Ciencia, patrimonio y espacio",
+   "en": "Science, heritage and space"
+  }
+ ],
+ "items": [
+  {
+   "s": "cons",
+   "m": [
+    "illita"
+   ],
+   "l": "ingenieria/ladrillos",
+   "a": "estructural",
+   "es": {
+    "n": "Ladrillos",
+    "t": "Arcilla común moldeada y cocida hacia 900–1000 °C; el material de construcción más usado de la historia."
+   },
+   "en": {
+    "n": "Bricks",
+    "t": "Common clay moulded and fired at about 900–1000 °C; the most widely used building material in history."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "illita"
+   ],
+   "l": "ingenieria/ladrillos",
+   "a": "estructural",
+   "es": {
+    "n": "Tejas",
+    "t": "Arcilla cocida más compacta que el ladrillo, para que no pase el agua ni la rompan las heladas."
+   },
+   "en": {
+    "n": "Roof tiles",
+    "t": "Fired clay more compact than brick, so water does not pass and frost does not crack it."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "illita"
+   ],
+   "l": null,
+   "a": "estructural",
+   "es": {
+    "n": "Ladrillos aligerados térmicos",
+    "t": "Se añaden a la arcilla materiales que arden en la cocción y dejan poros que aíslan del frío y del calor."
+   },
+   "en": {
+    "n": "Lightweight thermal bricks",
+    "t": "Materials that burn out during firing are added to the clay, leaving pores that insulate against cold and heat."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "illita",
+    "caolinita"
+   ],
+   "l": "hogar/baldosas",
+   "a": "azulejos",
+   "es": {
+    "n": "Baldosas y azulejos",
+    "t": "Polvo de arcilla prensado y cocido con un esmalte vidriado; España es uno de los mayores productores del mundo."
+   },
+   "en": {
+    "n": "Floor and wall tiles",
+    "t": "Pressed clay powder fired with a glassy glaze; Spain is one of the world's largest producers."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "caolinita",
+    "illita"
+   ],
+   "l": null,
+   "a": "azulejos",
+   "es": {
+    "n": "Gres porcelánico y fachadas ventiladas",
+    "t": "Placas cerámicas casi sin poros que resisten heladas y manchas, usadas en suelos, encimeras y fachadas."
+   },
+   "en": {
+    "n": "Porcelain stoneware and ventilated façades",
+    "t": "Almost pore-free ceramic slabs that resist frost and stains, used for floors, worktops and façades."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "caolinita",
+    "illita"
+   ],
+   "l": "hogar/porcelana",
+   "a": "ceramica",
+   "es": {
+    "n": "Sanitarios",
+    "t": "Inodoros y lavabos de porcelana vitrificada, moldeados con barbotina de caolín y arcillas de bola."
+   },
+   "en": {
+    "n": "Sanitaryware",
+    "t": "Toilets and washbasins of vitreous china, cast from a slip of kaolin and ball clays."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "caolinita"
+   ],
+   "l": "hogar/porcelana",
+   "a": "ceramica",
+   "es": {
+    "n": "Porcelana y vajilla",
+    "t": "El caolín aporta blancura; cocido por encima de 1200 °C forma mullita, que da resistencia."
+   },
+   "en": {
+    "n": "Porcelain and tableware",
+    "t": "Kaolin gives whiteness; fired above 1200 °C it forms mullite, which gives strength."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "caolinita",
+    "illita"
+   ],
+   "l": null,
+   "a": "ceramica",
+   "es": {
+    "n": "Esmaltes y engobes cerámicos",
+    "t": "El caolín mantiene en suspensión los componentes del esmalte y ayuda a que se adhiera a la pieza."
+   },
+   "en": {
+    "n": "Ceramic glazes and engobes",
+    "t": "Kaolin keeps the glaze components in suspension and helps it stick to the piece."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "illita"
+   ],
+   "l": null,
+   "a": "ceramica",
+   "es": {
+    "n": "Tuberías de gres para saneamiento",
+    "t": "Tubos de arcilla vitrificada, muy resistentes a los ácidos y a la abrasión de las aguas residuales."
+   },
+   "en": {
+    "n": "Vitrified clay sewer pipes",
+    "t": "Vitrified clay pipes, highly resistant to acids and to abrasion by sewage."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "caolinita",
+    "illita"
+   ],
+   "l": "ingenieria/cemento",
+   "a": "cemento",
+   "es": {
+    "n": "Cemento portland",
+    "t": "La arcilla aporta el silicio y el aluminio del clínker, que se obtiene cociendo caliza y arcilla."
+   },
+   "en": {
+    "n": "Portland cement",
+    "t": "Clay provides the silicon and aluminium of clinker, made by firing limestone and clay."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "caolinita"
+   ],
+   "l": "ingenieria/cemento",
+   "a": "cemento",
+   "es": {
+    "n": "Cementos con menos CO₂ y metacaolín",
+    "t": "La arcilla caolinítica calcinada sustituye parte del clínker y reduce las emisiones del cemento."
+   },
+   "en": {
+    "n": "Lower-CO₂ cements and metakaolin",
+    "t": "Calcined kaolinitic clay replaces part of the clinker and cuts cement emissions."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "illita"
+   ],
+   "l": "ingenieria/aislante",
+   "a": "aislamiento",
+   "es": {
+    "n": "Arcilla expandida",
+    "t": "Bolitas cerámicas ligeras y aislantes para rellenos, hormigones ligeros, cubiertas y jardineras."
+   },
+   "en": {
+    "n": "Expanded clay",
+    "t": "Light, insulating ceramic pellets for fills, lightweight concrete, roofs and planters."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "illita",
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Construcción con tierra: adobe, tapial y revocos",
+    "t": "La arcilla une la arena y la grava; es la forma de construir de buena parte de la humanidad y regula la humedad interior."
+   },
+   "en": {
+    "n": "Earth building: adobe, rammed earth and plasters",
+    "t": "Clay binds sand and gravel; it is how much of humanity builds, and it regulates indoor humidity."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "illita"
+   ],
+   "l": null,
+   "a": "ceramica",
+   "es": {
+    "n": "Cazuelas, ollas y vasijas",
+    "t": "Barro cocido que reparte el calor de forma uniforme; la alfarería tiene más de 15 000 años."
+   },
+   "en": {
+    "n": "Casseroles, pots and vessels",
+    "t": "Fired clay that spreads heat evenly; pottery is more than 15,000 years old."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "illita"
+   ],
+   "l": "hogar/botijo",
+   "a": "ceramica",
+   "es": {
+    "n": "Botijos",
+    "t": "Su barro poroso deja rezumar el agua, que al evaporarse enfría el interior sin electricidad."
+   },
+   "en": {
+    "n": "Clay water jugs (botijos)",
+    "t": "Their porous clay lets water seep out; as it evaporates it cools the inside without electricity."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "illita"
+   ],
+   "l": null,
+   "a": "ceramica",
+   "es": {
+    "n": "Macetas de terracota",
+    "t": "Arcilla cocida porosa que deja respirar las raíces y evita el encharcamiento."
+   },
+   "en": {
+    "n": "Terracotta pots",
+    "t": "Porous fired clay that lets roots breathe and prevents waterlogging."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "caolinita",
+    "illita"
+   ],
+   "l": "materiales/aisladores",
+   "a": "ceramica",
+   "es": {
+    "n": "Aisladores eléctricos de porcelana",
+    "t": "Sujetan los cables de las líneas de alta tensión: no conducen y resisten la intemperie durante décadas."
+   },
+   "en": {
+    "n": "Porcelain electrical insulators",
+    "t": "They hold high-voltage power-line cables: they do not conduct and last outdoors for decades."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "a": "ceramica",
+   "es": {
+    "n": "Porcelana técnica y de laboratorio",
+    "t": "Crisoles, cápsulas y tubos de porcelana resistentes al calor y a los reactivos químicos."
+   },
+   "en": {
+    "n": "Technical and laboratory porcelain",
+    "t": "Porcelain crucibles, dishes and tubes resistant to heat and chemicals."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "a": "cemento",
+   "es": {
+    "n": "Geopolímeros",
+    "t": "El metacaolín activado con soluciones alcalinas forma conglomerantes alternativos al cemento, resistentes al fuego y a los ácidos."
+   },
+   "en": {
+    "n": "Geopolymers",
+    "t": "Metakaolin activated with alkaline solutions forms binders alternative to cement, resistant to fire and acids."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "illita"
+   ],
+   "l": null,
+   "a": "estructural",
+   "es": {
+    "n": "Adoquines y pavimentos de klinker",
+    "t": "Arcilla cocida a alta temperatura, muy dura y resistente al tráfico y a las heladas."
+   },
+   "en": {
+    "n": "Clinker pavers",
+    "t": "Clay fired at high temperature, very hard and resistant to traffic and frost."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "industria/fundicion",
+   "a": "fundicion",
+   "es": {
+    "n": "Moldes de fundición (arena verde)",
+    "t": "La bentonita une los granos de arena del molde donde se cuelan bloques de motor y otras piezas de hierro y acero."
+   },
+   "en": {
+    "n": "Foundry moulds (green sand)",
+    "t": "Bentonite binds the sand grains of the mould in which engine blocks and other iron and steel parts are cast."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "industria/pelets",
+   "a": "pelets",
+   "es": {
+    "n": "Peletización del mineral de hierro",
+    "t": "Un 0,5–1 % de bentonita da resistencia a los pélets que alimentan los altos hornos."
+   },
+   "en": {
+    "n": "Iron ore pelletising",
+    "t": "0.5–1 % bentonite gives strength to the pellets that feed blast furnaces."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "caolinita"
+   ],
+   "l": "industria/refractarios",
+   "a": "refractarios",
+   "es": {
+    "n": "Ladrillos refractarios",
+    "t": "Revisten hornos de acero, vidrio y cemento y aguantan más de 1400 °C sin deformarse."
+   },
+   "en": {
+    "n": "Refractory bricks",
+    "t": "They line steel, glass and cement furnaces and withstand more than 1400 °C without deforming."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "a": "refractarios",
+   "es": {
+    "n": "Crisoles de fundición",
+    "t": "Recipientes de arcilla refractaria y grafito en los que se funden metales."
+   },
+   "en": {
+    "n": "Melting crucibles",
+    "t": "Fireclay and graphite vessels in which metals are melted."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "a": "aislamiento",
+   "es": {
+    "n": "Fibras cerámicas aislantes",
+    "t": "El caolín fundido se convierte en fibras de aluminosilicato para aislar hornos a muy alta temperatura."
+   },
+   "en": {
+    "n": "Insulating ceramic fibres",
+    "t": "Molten kaolin is turned into aluminosilicate fibres for insulating very high-temperature furnaces."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "a": "refractarios",
+   "es": {
+    "n": "Chamota y mullita sintética",
+    "t": "Arcilla precocida y molida que se usa como esqueleto estable en refractarios y cerámicas técnicas."
+   },
+   "en": {
+    "n": "Chamotte and synthetic mullite",
+    "t": "Pre-fired, ground clay used as a stable skeleton in refractories and technical ceramics."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "caolinita",
+    "talco"
+   ],
+   "l": "materiales/cordierita",
+   "a": "catalisis",
+   "es": {
+    "n": "Catalizadores de coche (cordierita)",
+    "t": "Panales cerámicos fabricados con caolín y talco que soportan los metales que limpian los gases de escape."
+   },
+   "en": {
+    "n": "Car catalytic converters (cordierite)",
+    "t": "Ceramic honeycombs made from kaolin and talc that carry the metals that clean exhaust gases."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "caolinita"
+   ],
+   "l": "materiales/fibravidrio",
+   "es": {
+    "n": "Fibra de vidrio",
+    "t": "El caolín es un ingrediente principal del vidrio tipo E, que refuerza palas eólicas, barcos y piezas de coche."
+   },
+   "en": {
+    "n": "Glass fibre",
+    "t": "Kaolin is a main ingredient of E-glass, which reinforces wind blades, boats and car parts."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "caolinita",
+    "talco"
+   ],
+   "l": "industria/cargas",
+   "a": "cargas",
+   "es": {
+    "n": "Cargas para caucho",
+    "t": "El caolín refuerza suelas, juntas, mangueras, correas y cubiertas de cables."
+   },
+   "en": {
+    "n": "Fillers for rubber",
+    "t": "Kaolin reinforces soles, seals, hoses, belts and cable sheaths."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "talco"
+   ],
+   "l": "industria/cargas",
+   "a": "cargas",
+   "es": {
+    "n": "Plásticos de automóvil con talco",
+    "t": "El talco hace más rígidos y estables los parachoques, salpicaderos y otras piezas de polipropileno."
+   },
+   "en": {
+    "n": "Talc-filled car plastics",
+    "t": "Talc makes polypropylene bumpers, dashboards and other parts stiffer and more stable."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "caolinita",
+    "hectorita",
+    "montmorillonita"
+   ],
+   "l": null,
+   "a": "cargas",
+   "es": {
+    "n": "Adhesivos y selladores",
+    "t": "El caolín actúa como carga y las arcillas modificadas evitan que el producto se descuelgue al aplicarlo."
+   },
+   "en": {
+    "n": "Adhesives and sealants",
+    "t": "Kaolin acts as a filler, and modified clays stop the product sagging when applied."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "hectorita",
+    "montmorillonita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Grasas lubricantes de alta temperatura",
+    "t": "Las organoarcillas espesan grasas que no se funden y lubrican hornos, cadenas y maquinaria a más de 200 °C."
+   },
+   "en": {
+    "n": "High-temperature lubricating greases",
+    "t": "Organoclays thicken greases that do not melt, lubricating kilns, chains and machinery above 200 °C."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "a": "fundicion",
+   "es": {
+    "n": "Fundición a la cera perdida",
+    "t": "El caolín calcinado forma parte de las cáscaras cerámicas de los moldes de álabes de turbina, piezas médicas y joyas."
+   },
+   "en": {
+    "n": "Investment casting",
+    "t": "Calcined kaolin is part of the ceramic shells used to cast turbine blades, medical parts and jewellery."
+   }
+  },
+  {
+   "s": "ene",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "energia/sondeo",
+   "a": "perforacion",
+   "es": {
+    "n": "Lodos de perforación de petróleo y gas",
+    "t": "El lodo de bentonita enfría la broca, sube los detritos y sostiene las paredes del pozo."
+   },
+   "en": {
+    "n": "Oil and gas drilling muds",
+    "t": "Bentonite mud cools the bit, lifts the cuttings and supports the borehole walls."
+   }
+  },
+  {
+   "s": "ene",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "energia/sondeo",
+   "a": "perforacion",
+   "es": {
+    "n": "Pozos geotérmicos y de agua",
+    "t": "Los mismos lodos permiten perforar los pozos que aprovechan el calor de la Tierra o el agua subterránea."
+   },
+   "en": {
+    "n": "Geothermal and water wells",
+    "t": "The same muds allow drilling of wells that tap the Earth's heat or groundwater."
+   }
+  },
+  {
+   "s": "ene",
+   "m": [
+    "illita",
+    "montmorillonita"
+   ],
+   "l": "energia/sello",
+   "a": "ingenieria",
+   "es": {
+    "n": "Almacenamiento geológico de CO₂",
+    "t": "Las capas arcillosas actúan como tapa que impide que el CO₂ inyectado escape a la superficie."
+   },
+   "en": {
+    "n": "Geological CO₂ storage",
+    "t": "Clay-rich layers act as a lid that stops injected CO₂ escaping to the surface."
+   }
+  },
+  {
+   "s": "ene",
+   "m": [
+    "illita",
+    "montmorillonita"
+   ],
+   "l": "energia/sello",
+   "a": "ingenieria",
+   "es": {
+    "n": "Almacenes subterráneos de gas e hidrógeno",
+    "t": "Las rocas arcillosas sellan los acuíferos y cavidades donde se guardan gas natural y, en el futuro, hidrógeno."
+   },
+   "en": {
+    "n": "Underground gas and hydrogen storage",
+    "t": "Clay rocks seal the aquifers and cavities where natural gas and, in future, hydrogen are stored."
+   }
+  },
+  {
+   "s": "ene",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "ambiente/residuos",
+   "a": "barreras",
+   "es": {
+    "n": "Residuos radiactivos",
+    "t": "La bentonita compactada rodea los contenedores y retiene los elementos radiactivos durante milenios."
+   },
+   "en": {
+    "n": "Radioactive waste",
+    "t": "Compacted bentonite surrounds the canisters and retains radioactive elements for millennia."
+   }
+  },
+  {
+   "s": "ene",
+   "m": [
+    "hectorita",
+    "illita"
+   ],
+   "l": "energia/litio",
+   "a": "litio",
+   "es": {
+    "n": "Litio de arcillas para baterías",
+    "t": "Arcillas volcánicas ricas en litio se desarrollan como nueva fuente de este metal."
+   },
+   "en": {
+    "n": "Lithium from clays for batteries",
+    "t": "Lithium-rich volcanic clays are being developed as a new source of this metal."
+   }
+  },
+  {
+   "s": "ene",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Tierras raras de arcillas iónicas",
+    "t": "Las tierras raras pesadas de imanes de aerogeneradores y coches eléctricos proceden sobre todo de arcillas meteorizadas del sur de China, donde están adsorbidas."
+   },
+   "en": {
+    "n": "Rare earths from ion-adsorption clays",
+    "t": "Heavy rare earths for wind-turbine and electric-car magnets come mainly from weathered clays in southern China, where they are adsorbed."
+   }
+  },
+  {
+   "s": "ene",
+   "m": [
+    "caolinita"
+   ],
+   "l": "energia/fcc",
+   "a": "catalisis",
+   "es": {
+    "n": "Catalizadores de refinería",
+    "t": "Microesferas de caolín con zeolita rompen las moléculas pesadas del petróleo para producir gasolina."
+   },
+   "en": {
+    "n": "Refinery catalysts",
+    "t": "Kaolin microspheres with zeolite crack heavy petroleum molecules to produce petrol."
+   }
+  },
+  {
+   "s": "ene",
+   "m": [
+    "montmorillonita",
+    "palygorskita"
+   ],
+   "l": null,
+   "a": "alimentos",
+   "es": {
+    "n": "Regeneración de aceites usados",
+    "t": "Las arcillas activadas eliminan del aceite de motor usado los compuestos que lo oscurecen y degradan."
+   },
+   "en": {
+    "n": "Re-refining used oils",
+    "t": "Activated clays remove from used engine oil the compounds that darken and degrade it."
+   }
+  },
+  {
+   "s": "ene",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "a": "perforacion",
+   "es": {
+    "n": "Agentes de sostén para fracturación",
+    "t": "Esferas cerámicas fabricadas con caolín y bauxita mantienen abiertas las fracturas de los pozos de gas y petróleo."
+   },
+   "en": {
+    "n": "Ceramic proppants",
+    "t": "Ceramic spheres made from kaolin and bauxite keep fractures open in gas and oil wells."
+   }
+  },
+  {
+   "s": "qui",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "a": "catalisis",
+   "es": {
+    "n": "Catalizadores ácidos para síntesis química",
+    "t": "La montmorillonita activada con ácido acelera muchas reacciones orgánicas y sustituye a ácidos más contaminantes."
+   },
+   "en": {
+    "n": "Acid catalysts for chemical synthesis",
+    "t": "Acid-activated montmorillonite speeds up many organic reactions and replaces more polluting acids."
+   }
+  },
+  {
+   "s": "qui",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "a": "catalisis",
+   "es": {
+    "n": "Arcillas pilareadas",
+    "t": "Arcillas con «pilares» de óxidos entre sus láminas, con poros a medida para catálisis y adsorción."
+   },
+   "en": {
+    "n": "Pillared clays",
+    "t": "Clays with oxide «pillars» between their layers, with tailored pores for catalysis and adsorption."
+   }
+  },
+  {
+   "s": "qui",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "a": "catalisis",
+   "es": {
+    "n": "Zeolitas sintéticas a partir de caolín",
+    "t": "El metacaolín se transforma en zeolitas para detergentes, desecantes y tamices moleculares."
+   },
+   "en": {
+    "n": "Synthetic zeolites from kaolin",
+    "t": "Metakaolin is converted into zeolites for detergents, desiccants and molecular sieves."
+   }
+  },
+  {
+   "s": "qui",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Sulfato de aluminio",
+    "t": "El caolín es una materia prima para obtener sales de aluminio usadas en la depuración del agua y en la industria papelera."
+   },
+   "en": {
+    "n": "Aluminium sulphate",
+    "t": "Kaolin is a raw material for aluminium salts used in water treatment and papermaking."
+   }
+  },
+  {
+   "s": "qui",
+   "m": [
+    "montmorillonita",
+    "palygorskita",
+    "sepiolita"
+   ],
+   "l": "hogar/aceite",
+   "a": "alimentos",
+   "es": {
+    "n": "Tierras decolorantes",
+    "t": "Bentonitas activadas que purifican aceites vegetales, grasas, ceras y parafinas."
+   },
+   "en": {
+    "n": "Bleaching earths",
+    "t": "Activated bentonites that purify vegetable oils, fats, waxes and paraffins."
+   }
+  },
+  {
+   "s": "qui",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "a": "absorbentes",
+   "es": {
+    "n": "Desecantes",
+    "t": "Bolsitas de arcilla que absorben la humedad en envíos de aparatos, medicamentos y alimentos."
+   },
+   "en": {
+    "n": "Desiccants",
+    "t": "Clay sachets that absorb moisture in shipments of equipment, medicines and food."
+   }
+  },
+  {
+   "s": "qui",
+   "m": [
+    "montmorillonita",
+    "hectorita"
+   ],
+   "l": null,
+   "a": "cargas",
+   "es": {
+    "n": "Aditivos reológicos",
+    "t": "Las organoarcillas controlan la viscosidad de pinturas, tintas, cosméticos y fluidos industriales."
+   },
+   "en": {
+    "n": "Rheological additives",
+    "t": "Organoclays control the viscosity of paints, inks, cosmetics and industrial fluids."
+   }
+  },
+  {
+   "s": "mat",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "materiales/nanocompuesto",
+   "a": "nanocompuestos",
+   "es": {
+    "n": "Nanocompuestos polímero-arcilla",
+    "t": "Pocas unidades por ciento de nanoláminas hacen los plásticos más rígidos, ligeros y resistentes al calor."
+   },
+   "en": {
+    "n": "Polymer-clay nanocomposites",
+    "t": "A few per cent of nanoplatelets make plastics stiffer, lighter and more heat-resistant."
+   }
+  },
+  {
+   "s": "mat",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "materiales/barrera",
+   "a": "nanocompuestos",
+   "es": {
+    "n": "Barreras contra gases",
+    "t": "Láminas alineadas alargan el camino de los gases: envases que conservan mejor y pelotas que no pierden aire."
+   },
+   "en": {
+    "n": "Gas barriers",
+    "t": "Aligned platelets lengthen the gas path: packaging that keeps food fresher and balls that keep their air."
+   }
+  },
+  {
+   "s": "mat",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "materiales/ignifugo",
+   "a": "nanocompuestos",
+   "es": {
+    "n": "Plásticos y cables ignífugos",
+    "t": "Al arder forman una costra protectora que frena la llama y el humo."
+   },
+   "en": {
+    "n": "Fire-retardant plastics and cables",
+    "t": "On burning they form a protective crust that slows flames and smoke."
+   }
+  },
+  {
+   "s": "mat",
+   "m": [
+    "sepiolita",
+    "montmorillonita"
+   ],
+   "l": null,
+   "a": "nanocompuestos",
+   "es": {
+    "n": "Bionanocompuestos",
+    "t": "Arcillas combinadas con polímeros naturales (almidón, quitosano, gelatina) para bioplásticos y materiales sostenibles."
+   },
+   "en": {
+    "n": "Bionanocomposites",
+    "t": "Clays combined with natural polymers (starch, chitosan, gelatin) for bioplastics and sustainable materials."
+   }
+  },
+  {
+   "s": "mat",
+   "m": [
+    "montmorillonita",
+    "hectorita"
+   ],
+   "l": null,
+   "a": "aislamiento",
+   "es": {
+    "n": "Aerogeles de arcilla",
+    "t": "Espumas ultraligeras de arcilla y polímero para aislamiento térmico y absorción de vertidos."
+   },
+   "en": {
+    "n": "Clay aerogels",
+    "t": "Ultralight foams of clay and polymer for thermal insulation and spill absorption."
+   }
+  },
+  {
+   "s": "mat",
+   "m": [
+    "halloysita"
+   ],
+   "l": "industria/anticorrosion",
+   "a": "nanocompuestos",
+   "es": {
+    "n": "Recubrimientos anticorrosión inteligentes",
+    "t": "Nanotubos de halloysita liberan inhibidor de corrosión cuando la pintura se raya."
+   },
+   "en": {
+    "n": "Smart anti-corrosion coatings",
+    "t": "Halloysite nanotubes release corrosion inhibitor when the paint is scratched."
+   }
+  },
+  {
+   "s": "mat",
+   "m": [
+    "palygorskita",
+    "sepiolita"
+   ],
+   "l": "ciencia/azulmaya",
+   "a": "azulmaya",
+   "es": {
+    "n": "Pigmentos híbridos tipo azul maya",
+    "t": "Colorantes protegidos dentro de los canales de arcillas fibrosas, muy resistentes a la luz y al calor."
+   },
+   "en": {
+    "n": "Maya blue-type hybrid pigments",
+    "t": "Dyes protected inside the channels of fibrous clays, highly resistant to light and heat."
+   }
+  },
+  {
+   "s": "mat",
+   "m": [
+    "montmorillonita",
+    "sepiolita"
+   ],
+   "l": null,
+   "a": "nanocompuestos",
+   "es": {
+    "n": "Envases activos",
+    "t": "Láminas con arcillas que absorben etileno o liberan antimicrobianos para alargar la vida de frutas y alimentos."
+   },
+   "en": {
+    "n": "Active packaging",
+    "t": "Films containing clays that absorb ethylene or release antimicrobials to extend the shelf life of fruit and food."
+   }
+  },
+  {
+   "s": "mat",
+   "m": [
+    "montmorillonita",
+    "sepiolita"
+   ],
+   "l": null,
+   "a": "catalisis",
+   "es": {
+    "n": "Fotocatalizadores con arcilla",
+    "t": "Arcillas que soportan nanopartículas de óxido de titanio para degradar contaminantes con luz."
+   },
+   "en": {
+    "n": "Clay-supported photocatalysts",
+    "t": "Clays carrying titanium oxide nanoparticles to break down pollutants with light."
+   }
+  },
+  {
+   "s": "pap",
+   "m": [
+    "caolinita"
+   ],
+   "l": "hogar/papel",
+   "a": "papel",
+   "es": {
+    "n": "Papel estucado de revistas y libros",
+    "t": "Una capa de caolín da brillo, blancura y una superficie lisa donde la tinta no se corre."
+   },
+   "en": {
+    "n": "Coated paper for magazines and books",
+    "t": "A kaolin coating gives gloss, whiteness and a smooth surface on which ink does not spread."
+   }
+  },
+  {
+   "s": "pap",
+   "m": [
+    "caolinita",
+    "talco"
+   ],
+   "l": null,
+   "a": "papel",
+   "es": {
+    "n": "Carga del papel",
+    "t": "El caolín y el talco rellenan los huecos entre las fibras, abaratan el papel y mejoran su opacidad."
+   },
+   "en": {
+    "n": "Paper filler",
+    "t": "Kaolin and talc fill the gaps between fibres, lower the cost and improve opacity."
+   }
+  },
+  {
+   "s": "pap",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "a": "papel",
+   "es": {
+    "n": "Papel térmico de tiques",
+    "t": "Una capa de caolín calcinado bajo la capa sensible aísla el calor y mejora la nitidez de la impresión."
+   },
+   "en": {
+    "n": "Thermal paper for receipts",
+    "t": "A calcined kaolin layer under the sensitive layer insulates heat and sharpens the print."
+   }
+  },
+  {
+   "s": "pap",
+   "m": [
+    "montmorillonita",
+    "palygorskita"
+   ],
+   "l": null,
+   "a": "papel",
+   "es": {
+    "n": "Papel autocopiativo",
+    "t": "La arcilla activada con ácido revela el color de las microcápsulas al escribir: copias sin papel carbón."
+   },
+   "en": {
+    "n": "Carbonless copy paper",
+    "t": "Acid-activated clay develops the colour from microcapsules when writing: copies without carbon paper."
+   }
+  },
+  {
+   "s": "pap",
+   "m": [
+    "talco"
+   ],
+   "l": null,
+   "a": "papel",
+   "es": {
+    "n": "Control de resinas en la fabricación de papel",
+    "t": "El talco atrapa las resinas pegajosas de la madera para que no ensucien las máquinas papeleras."
+   },
+   "en": {
+    "n": "Pitch control in papermaking",
+    "t": "Talc traps sticky wood resins so they do not foul the paper machines."
+   }
+  },
+  {
+   "s": "pap",
+   "m": [
+    "caolinita",
+    "palygorskita",
+    "sepiolita",
+    "montmorillonita"
+   ],
+   "l": "industria/pinturas",
+   "a": "cargas",
+   "es": {
+    "n": "Pinturas",
+    "t": "El caolín da blancura y opacidad; las arcillas fibrosas y bentonitas espesan la pintura para que no gotee."
+   },
+   "en": {
+    "n": "Paints",
+    "t": "Kaolin gives whiteness and opacity; fibrous clays and bentonites thicken paint so it does not drip."
+   }
+  },
+  {
+   "s": "pap",
+   "m": [
+    "caolinita",
+    "montmorillonita"
+   ],
+   "l": null,
+   "a": "cargas",
+   "es": {
+    "n": "Tintas de imprenta",
+    "t": "El caolín y las organoarcillas ajustan el cuerpo de la tinta y su secado sobre el papel."
+   },
+   "en": {
+    "n": "Printing inks",
+    "t": "Kaolin and organoclays adjust the body of the ink and how it sets on paper."
+   }
+  },
+  {
+   "s": "pap",
+   "m": [
+    "caolinita",
+    "illita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Minas de lápiz",
+    "t": "La mina de los lápices es grafito mezclado con arcilla; más arcilla, mina más dura."
+   },
+   "en": {
+    "n": "Pencil leads",
+    "t": "Pencil lead is graphite mixed with clay; more clay makes a harder lead."
+   }
+  },
+  {
+   "s": "pap",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "a": "papel",
+   "es": {
+    "n": "Cartón estucado para envases",
+    "t": "Una capa de caolín da a las cajas de cartón una cara blanca y lisa para imprimir."
+   },
+   "en": {
+    "n": "Coated paperboard for packaging",
+    "t": "A kaolin coating gives cardboard boxes a smooth white face for printing."
+   }
+  },
+  {
+   "s": "ali",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "hogar/vino",
+   "a": "alimentos",
+   "es": {
+    "n": "Clarificación del vino",
+    "t": "La bentonita retira las proteínas que enturbiarían el vino y después se separa con los posos."
+   },
+   "en": {
+    "n": "Wine fining",
+    "t": "Bentonite removes the proteins that would cloud the wine and is then separated with the lees."
+   }
+  },
+  {
+   "s": "ali",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "hogar/vino",
+   "a": "alimentos",
+   "es": {
+    "n": "Zumos y otras bebidas",
+    "t": "La bentonita también clarifica y estabiliza zumos de fruta y otras bebidas."
+   },
+   "en": {
+    "n": "Juices and other drinks",
+    "t": "Bentonite also clarifies and stabilises fruit juices and other drinks."
+   }
+  },
+  {
+   "s": "ali",
+   "m": [
+    "montmorillonita",
+    "palygorskita",
+    "sepiolita"
+   ],
+   "l": "hogar/aceite",
+   "a": "alimentos",
+   "es": {
+    "n": "Refinado de aceites comestibles",
+    "t": "Las tierras decolorantes eliminan pigmentos, jabones y metales del aceite de girasol, soja o colza."
+   },
+   "en": {
+    "n": "Edible oil refining",
+    "t": "Bleaching earths remove pigments, soaps and metals from sunflower, soybean or rapeseed oil."
+   }
+  },
+  {
+   "s": "ali",
+   "m": [
+    "illita"
+   ],
+   "l": null,
+   "a": "agua",
+   "es": {
+    "n": "Filtros cerámicos de agua potable",
+    "t": "Vasijas de arcilla cocida con poros finísimos que retienen bacterias y hacen potable el agua."
+   },
+   "en": {
+    "n": "Ceramic drinking-water filters",
+    "t": "Fired clay vessels with very fine pores that retain bacteria and make water drinkable."
+   }
+  },
+  {
+   "s": "ali",
+   "m": [
+    "illita"
+   ],
+   "l": null,
+   "a": "ceramica",
+   "es": {
+    "n": "Tinajas y ánforas para vino y aceite",
+    "t": "Vasijas de barro en las que se fermenta y conserva el vino; una técnica milenaria que hoy recuperan muchas bodegas."
+   },
+   "en": {
+    "n": "Clay jars and amphorae for wine and oil",
+    "t": "Clay vessels in which wine is fermented and stored; an ancient technique now revived by many wineries."
+   }
+  },
+  {
+   "s": "agr",
+   "m": [
+    "montmorillonita",
+    "sepiolita"
+   ],
+   "l": "ambiente/piensos",
+   "a": "pienso",
+   "es": {
+    "n": "Piensos para ganadería",
+    "t": "Aglomeran los gránulos de pienso y retienen micotoxinas de los cereales."
+   },
+   "en": {
+    "n": "Animal feed",
+    "t": "They bind feed pellets and capture mycotoxins from cereals."
+   }
+  },
+  {
+   "s": "agr",
+   "m": [
+    "montmorillonita",
+    "sepiolita"
+   ],
+   "l": "ambiente/piensos",
+   "a": "pienso",
+   "es": {
+    "n": "Captadores de micotoxinas",
+    "t": "Aditivos autorizados que reducen la absorción de toxinas de hongos en el intestino de los animales."
+   },
+   "en": {
+    "n": "Mycotoxin binders",
+    "t": "Authorised additives that reduce the uptake of mould toxins in animals' guts."
+   }
+  },
+  {
+   "s": "agr",
+   "m": [
+    "montmorillonita",
+    "sepiolita"
+   ],
+   "l": "ambiente/liberacion",
+   "a": "agricultura",
+   "es": {
+    "n": "Fitosanitarios de liberación controlada",
+    "t": "El plaguicida fijado en la arcilla se libera poco a poco y contamina menos el agua."
+   },
+   "en": {
+    "n": "Controlled-release agrochemicals",
+    "t": "Pesticide bound to clay is released gradually and pollutes water less."
+   }
+  },
+  {
+   "s": "agr",
+   "m": [
+    "montmorillonita",
+    "caolinita"
+   ],
+   "l": null,
+   "a": "agricultura",
+   "es": {
+    "n": "Fertilizantes de liberación lenta",
+    "t": "Arcillas como soporte o recubrimiento de abonos para que los nutrientes no se pierdan por lavado."
+   },
+   "en": {
+    "n": "Slow-release fertilisers",
+    "t": "Clays as carriers or coatings for fertilisers so nutrients are not washed away."
+   }
+  },
+  {
+   "s": "agr",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "a": "agricultura",
+   "es": {
+    "n": "Protección de frutales con caolín",
+    "t": "Una película blanca de caolín protege manzanas y otros frutos del golpe de sol y repele insectos."
+   },
+   "en": {
+    "n": "Kaolin particle films on fruit trees",
+    "t": "A white kaolin film protects apples and other fruit from sunburn and repels insects."
+   }
+  },
+  {
+   "s": "agr",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "a": "agricultura",
+   "es": {
+    "n": "Mejora de suelos arenosos",
+    "t": "Añadir arcilla a suelos muy arenosos aumenta su capacidad de retener agua y nutrientes."
+   },
+   "en": {
+    "n": "Improving sandy soils",
+    "t": "Adding clay to very sandy soils increases their ability to hold water and nutrients."
+   }
+  },
+  {
+   "s": "agr",
+   "m": [
+    "vermiculita"
+   ],
+   "l": null,
+   "a": "agricultura",
+   "es": {
+    "n": "Sustratos y semilleros",
+    "t": "La vermiculita expandida retiene agua y aire alrededor de las raíces jóvenes."
+   },
+   "en": {
+    "n": "Growing media and seedlings",
+    "t": "Expanded vermiculite holds water and air around young roots."
+   }
+  },
+  {
+   "s": "agr",
+   "m": [
+    "sepiolita",
+    "palygorskita"
+   ],
+   "l": null,
+   "a": "agricultura",
+   "es": {
+    "n": "Higiene de granjas",
+    "t": "Absorbentes de arcilla secan las camas del ganado y reducen olores y amoníaco."
+   },
+   "en": {
+    "n": "Farm hygiene",
+    "t": "Clay absorbents dry livestock bedding and reduce odours and ammonia."
+   }
+  },
+  {
+   "s": "agr",
+   "m": [
+    "glauconita"
+   ],
+   "l": null,
+   "a": "agricultura",
+   "es": {
+    "n": "Fertilizante potásico natural (glauconita)",
+    "t": "La glauconita, arcilla verde rica en potasio, se usa como abono de liberación lenta."
+   },
+   "en": {
+    "n": "Natural potassium fertiliser (glauconite)",
+    "t": "Glauconite, a potassium-rich green clay, is used as a slow-release fertiliser."
+   }
+  },
+  {
+   "s": "agr",
+   "m": [
+    "illita"
+   ],
+   "l": null,
+   "a": "agricultura",
+   "es": {
+    "n": "Cultivo hidropónico",
+    "t": "Las bolitas de arcilla expandida sostienen las raíces y retienen aire y humedad en cultivos sin suelo."
+   },
+   "en": {
+    "n": "Hydroponic growing",
+    "t": "Expanded clay pellets support roots and hold air and moisture in soilless cultivation."
+   }
+  },
+  {
+   "s": "far",
+   "m": [
+    "montmorillonita",
+    "palygorskita",
+    "caolinita"
+   ],
+   "l": "salud/antidiarreico",
+   "a": "farmacia",
+   "es": {
+    "n": "Antidiarreicos",
+    "t": "Las arcillas recubren la mucosa intestinal y retienen agua, toxinas y microorganismos."
+   },
+   "en": {
+    "n": "Antidiarrhoeals",
+    "t": "Clays coat the intestinal lining and hold water, toxins and microorganisms."
+   }
+  },
+  {
+   "s": "far",
+   "m": [
+    "montmorillonita",
+    "caolinita"
+   ],
+   "l": null,
+   "a": "farmacia",
+   "es": {
+    "n": "Protectores de la mucosa gástrica",
+    "t": "Suspensiones de arcilla que forman una capa protectora frente a la acidez."
+   },
+   "en": {
+    "n": "Gastric mucosa protectors",
+    "t": "Clay suspensions that form a protective layer against acidity."
+   }
+  },
+  {
+   "s": "far",
+   "m": [
+    "caolinita"
+   ],
+   "l": "salud/hemostatico",
+   "a": "farmacia",
+   "es": {
+    "n": "Apósitos hemostáticos",
+    "t": "El caolín activa la coagulación y detiene hemorragias graves."
+   },
+   "en": {
+    "n": "Haemostatic dressings",
+    "t": "Kaolin activates coagulation and stops severe bleeding."
+   }
+  },
+  {
+   "s": "far",
+   "m": [
+    "talco",
+    "caolinita"
+   ],
+   "l": "salud/excipientes",
+   "a": "farmacia",
+   "es": {
+    "n": "Excipientes de comprimidos",
+    "t": "El talco y el caolín facilitan la fabricación de pastillas y su disgregación."
+   },
+   "en": {
+    "n": "Tablet excipients",
+    "t": "Talc and kaolin make tablets easier to manufacture and to break up."
+   }
+  },
+  {
+   "s": "far",
+   "m": [
+    "montmorillonita",
+    "hectorita"
+   ],
+   "l": "salud/excipientes",
+   "a": "farmacia",
+   "es": {
+    "n": "Suspensiones, geles y pomadas",
+    "t": "Las esmectitas espesan y estabilizan jarabes, geles y cremas medicinales."
+   },
+   "en": {
+    "n": "Suspensions, gels and ointments",
+    "t": "Smectites thicken and stabilise medicinal syrups, gels and creams."
+   }
+  },
+  {
+   "s": "far",
+   "m": [
+    "halloysita",
+    "montmorillonita"
+   ],
+   "l": "salud/halloysita",
+   "a": "farmacia",
+   "es": {
+    "n": "Liberación controlada de fármacos",
+    "t": "Las arcillas almacenan fármacos entre sus láminas o en nanotubos y los liberan poco a poco."
+   },
+   "en": {
+    "n": "Controlled drug release",
+    "t": "Clays store drugs between their layers or in nanotubes and release them slowly."
+   }
+  },
+  {
+   "s": "far",
+   "m": [
+    "hectorita",
+    "halloysita"
+   ],
+   "l": "salud/biotinta",
+   "a": "farmacia",
+   "es": {
+    "n": "Biotintas e ingeniería de tejidos",
+    "t": "Nanoarcillas que permiten imprimir en 3D andamios para hueso y otros tejidos."
+   },
+   "en": {
+    "n": "Bioinks and tissue engineering",
+    "t": "Nanoclays that make it possible to 3D-print scaffolds for bone and other tissues."
+   }
+  },
+  {
+   "s": "far",
+   "m": [
+    "montmorillonita",
+    "illita"
+   ],
+   "l": "salud/peloide",
+   "a": "farmacia",
+   "es": {
+    "n": "Peloterapia",
+    "t": "Barros termales que retienen el calor y se aplican en balnearios para dolencias musculares y articulares."
+   },
+   "en": {
+    "n": "Pelotherapy",
+    "t": "Thermal muds that hold heat and are applied in spas for muscle and joint complaints."
+   }
+  },
+  {
+   "s": "far",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "a": "farmacia",
+   "es": {
+    "n": "Tratamiento de intoxicaciones",
+    "t": "La bentonita y la tierra de Fuller adsorben algunos tóxicos en el estómago; se han usado frente al herbicida paraquat."
+   },
+   "en": {
+    "n": "Treating poisonings",
+    "t": "Bentonite and Fuller's earth adsorb some poisons in the stomach; they have been used against the herbicide paraquat."
+   }
+  },
+  {
+   "s": "far",
+   "m": [
+    "caolinita",
+    "montmorillonita"
+   ],
+   "l": null,
+   "a": "farmacia",
+   "es": {
+    "n": "Protectores dermatológicos",
+    "t": "Polvos y pastas de arcilla que absorben exudados y protegen la piel irritada."
+   },
+   "en": {
+    "n": "Dermatological protectors",
+    "t": "Clay powders and pastes that absorb exudates and protect irritated skin."
+   }
+  },
+  {
+   "s": "far",
+   "m": [
+    "montmorillonita",
+    "caolinita"
+   ],
+   "l": null,
+   "a": "farmacia",
+   "es": {
+    "n": "Arcillas antibacterianas",
+    "t": "Arcillas cargadas con plata, cobre o antisépticos para apósitos y materiales sanitarios (en investigación)."
+   },
+   "en": {
+    "n": "Antibacterial clays",
+    "t": "Clays loaded with silver, copper or antiseptics for dressings and medical materials (under research)."
+   }
+  },
+  {
+   "s": "cos",
+   "m": [
+    "caolinita",
+    "montmorillonita",
+    "illita"
+   ],
+   "l": "hogar/cosmetica",
+   "a": "farmacia",
+   "es": {
+    "n": "Mascarillas faciales",
+    "t": "Absorben el exceso de grasa y retienen impurezas de la piel."
+   },
+   "en": {
+    "n": "Face masks",
+    "t": "They absorb excess oil and hold skin impurities."
+   }
+  },
+  {
+   "s": "cos",
+   "m": [
+    "talco",
+    "caolinita"
+   ],
+   "l": "hogar/cosmetica",
+   "a": "farmacia",
+   "es": {
+    "n": "Polvos y maquillaje",
+    "t": "El talco da tacto sedoso y el caolín matifica y fija."
+   },
+   "en": {
+    "n": "Powders and make-up",
+    "t": "Talc gives a silky feel and kaolin mattifies and sets."
+   }
+  },
+  {
+   "s": "cos",
+   "m": [
+    "hectorita"
+   ],
+   "l": "hogar/cosmetica",
+   "a": "farmacia",
+   "es": {
+    "n": "Esmalte de uñas",
+    "t": "La hectorita modificada lo mantiene espeso en el frasco y fluido al pintar."
+   },
+   "en": {
+    "n": "Nail polish",
+    "t": "Modified hectorite keeps it thick in the bottle and fluid when applied."
+   }
+  },
+  {
+   "s": "cos",
+   "m": [
+    "montmorillonita",
+    "hectorita",
+    "caolinita"
+   ],
+   "l": null,
+   "a": "farmacia",
+   "es": {
+    "n": "Cremas, lociones y champús",
+    "t": "Las arcillas espesan, estabilizan emulsiones y suavizan la textura."
+   },
+   "en": {
+    "n": "Creams, lotions and shampoos",
+    "t": "Clays thicken, stabilise emulsions and smooth the texture."
+   }
+  },
+  {
+   "s": "cos",
+   "m": [
+    "caolinita",
+    "talco"
+   ],
+   "l": null,
+   "a": "farmacia",
+   "es": {
+    "n": "Polvos corporales",
+    "t": "El caolín y el talco absorben la humedad de la piel."
+   },
+   "en": {
+    "n": "Body powders",
+    "t": "Kaolin and talc absorb moisture from the skin."
+   }
+  },
+  {
+   "s": "cos",
+   "m": [
+    "estevensita"
+   ],
+   "l": null,
+   "a": "farmacia",
+   "es": {
+    "n": "Rhassoul para la piel y el cabello",
+    "t": "Arcilla marroquí rica en estevensita que se usa desde hace siglos para lavar el cabello y la piel."
+   },
+   "en": {
+    "n": "Rhassoul for skin and hair",
+    "t": "A Moroccan clay rich in stevensite, used for centuries to wash hair and skin."
+   }
+  },
+  {
+   "s": "amb",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "ambiente/vertedero",
+   "a": "ingenieria",
+   "es": {
+    "n": "Sellado de vertederos",
+    "t": "Capas de bentonita impiden que los lixiviados lleguen a las aguas subterráneas."
+   },
+   "en": {
+    "n": "Landfill liners",
+    "t": "Bentonite layers stop leachate reaching groundwater."
+   }
+  },
+  {
+   "s": "amb",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "ambiente/vertedero",
+   "a": "ingenieria",
+   "es": {
+    "n": "Láminas geosintéticas de bentonita",
+    "t": "Mantas de bentonita entre geotextiles que impermeabilizan balsas, canales y cubiertas."
+   },
+   "en": {
+    "n": "Geosynthetic clay liners",
+    "t": "Bentonite blankets between geotextiles that waterproof ponds, channels and roofs."
+   }
+  },
+  {
+   "s": "amb",
+   "m": [
+    "montmorillonita",
+    "sepiolita",
+    "palygorskita"
+   ],
+   "l": "ambiente/agua",
+   "a": "agua",
+   "es": {
+    "n": "Depuración de aguas",
+    "t": "Las arcillas ayudan a sedimentar la suciedad y retienen metales pesados y colorantes."
+   },
+   "en": {
+    "n": "Water treatment",
+    "t": "Clays help settle dirt and retain heavy metals and dyes."
+   }
+  },
+  {
+   "s": "amb",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "ambiente/agua",
+   "a": "agua",
+   "es": {
+    "n": "Organoarcillas para contaminantes orgánicos",
+    "t": "Arcillas modificadas que atrapan aceites, disolventes y plaguicidas del agua."
+   },
+   "en": {
+    "n": "Organoclays for organic pollutants",
+    "t": "Modified clays that trap oils, solvents and pesticides from water."
+   }
+  },
+  {
+   "s": "amb",
+   "m": [
+    "sepiolita",
+    "palygorskita"
+   ],
+   "l": "ambiente/derrames",
+   "a": "absorbentes",
+   "es": {
+    "n": "Absorbentes de derrames",
+    "t": "Granulados que recogen aceites, combustibles y productos químicos vertidos."
+   },
+   "en": {
+    "n": "Spill absorbents",
+    "t": "Granules that soak up spilled oils, fuels and chemicals."
+   }
+  },
+  {
+   "s": "amb",
+   "m": [
+    "montmorillonita",
+    "caolinita"
+   ],
+   "l": null,
+   "a": "agua",
+   "es": {
+    "n": "Estabilización de suelos contaminados",
+    "t": "Las arcillas inmovilizan metales pesados en suelos y residuos mineros."
+   },
+   "en": {
+    "n": "Stabilising contaminated soils",
+    "t": "Clays immobilise heavy metals in soils and mine waste."
+   }
+  },
+  {
+   "s": "amb",
+   "m": [
+    "montmorillonita",
+    "sepiolita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Captura de CO₂ con arcillas modificadas",
+    "t": "Arcillas con aminas que adsorben CO₂ de gases industriales (en investigación)."
+   },
+   "en": {
+    "n": "CO₂ capture with modified clays",
+    "t": "Amine-modified clays that adsorb CO₂ from industrial gases (under research)."
+   }
+  },
+  {
+   "s": "amb",
+   "m": [
+    "montmorillonita",
+    "sepiolita"
+   ],
+   "l": null,
+   "a": "agua",
+   "es": {
+    "n": "Eliminación de fármacos y contaminantes emergentes",
+    "t": "Arcillas adsorbentes que retiran antibióticos y otros residuos farmacéuticos del agua (en investigación)."
+   },
+   "en": {
+    "n": "Removing pharmaceuticals and emerging pollutants",
+    "t": "Adsorbent clays that remove antibiotics and other drug residues from water (under research)."
+   }
+  },
+  {
+   "s": "amb",
+   "m": [
+    "sepiolita",
+    "palygorskita"
+   ],
+   "l": null,
+   "a": "absorbentes",
+   "es": {
+    "n": "Control de olores",
+    "t": "Las arcillas fibrosas retienen amoníaco y otros gases malolientes."
+   },
+   "en": {
+    "n": "Odour control",
+    "t": "Fibrous clays retain ammonia and other foul-smelling gases."
+   }
+  },
+  {
+   "s": "amb",
+   "m": [
+    "illita",
+    "montmorillonita"
+   ],
+   "l": null,
+   "a": "ingenieria",
+   "es": {
+    "n": "Cubiertas de escombreras mineras",
+    "t": "Capas de arcilla compactada limitan la entrada de oxígeno y agua y evitan el drenaje ácido de las minas."
+   },
+   "en": {
+    "n": "Covers for mine tailings",
+    "t": "Layers of compacted clay limit the entry of oxygen and water and prevent acid mine drainage."
+   }
+  },
+  {
+   "s": "amb",
+   "m": [
+    "illita",
+    "vermiculita"
+   ],
+   "l": null,
+   "a": "barreras",
+   "es": {
+    "n": "Retención del cesio radiactivo",
+    "t": "La illita y la vermiculita del suelo fijan con fuerza el cesio y frenan su dispersión tras accidentes nucleares."
+   },
+   "en": {
+    "n": "Retaining radioactive caesium",
+    "t": "Illite and vermiculite in soil bind caesium strongly and slow its spread after nuclear accidents."
+   }
+  },
+  {
+   "s": "civ",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "ingenieria/tuneladora",
+   "a": "ingenieria",
+   "es": {
+    "n": "Tuneladoras de lodo",
+    "t": "La bentonita sostiene el frente de excavación bajo ciudades y ríos y transporta el terreno."
+   },
+   "en": {
+    "n": "Slurry tunnel boring machines",
+    "t": "Bentonite supports the excavation face under cities and rivers and carries the spoil."
+   }
+  },
+  {
+   "s": "civ",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "ingenieria/pantalla",
+   "a": "ingenieria",
+   "es": {
+    "n": "Pantallas de cimentación",
+    "t": "Zanjas llenas de lodo de bentonita permiten construir muros enterrados para sótanos y aparcamientos."
+   },
+   "en": {
+    "n": "Diaphragm walls",
+    "t": "Trenches filled with bentonite slurry allow buried walls to be built for basements and car parks."
+   }
+  },
+  {
+   "s": "civ",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "ingenieria/pantalla",
+   "a": "ingenieria",
+   "es": {
+    "n": "Pilotes perforados",
+    "t": "El lodo de bentonita mantiene abierta la perforación hasta que se hormigona el pilote."
+   },
+   "en": {
+    "n": "Bored piles",
+    "t": "Bentonite slurry keeps the borehole open until the pile is concreted."
+   }
+  },
+  {
+   "s": "civ",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "a": "perforacion",
+   "es": {
+    "n": "Perforación horizontal dirigida",
+    "t": "Lodos de bentonita permiten pasar tuberías y cables bajo carreteras y ríos sin abrir zanjas."
+   },
+   "en": {
+    "n": "Horizontal directional drilling",
+    "t": "Bentonite muds allow pipes and cables to pass under roads and rivers without trenches."
+   }
+  },
+  {
+   "s": "civ",
+   "m": [
+    "illita",
+    "montmorillonita",
+    "caolinita"
+   ],
+   "l": null,
+   "a": "ingenieria",
+   "es": {
+    "n": "Núcleos de arcilla de presas",
+    "t": "Las presas de materiales sueltos tienen un núcleo de arcilla compactada que impide el paso del agua."
+   },
+   "en": {
+    "n": "Clay cores of dams",
+    "t": "Embankment dams have a core of compacted clay that stops water passing through."
+   }
+  },
+  {
+   "s": "civ",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "a": "ingenieria",
+   "es": {
+    "n": "Balsas, canales y estanques",
+    "t": "La bentonita impermeabiliza balsas de riego, depósitos y lagos artificiales."
+   },
+   "en": {
+    "n": "Ponds, canals and reservoirs",
+    "t": "Bentonite waterproofs irrigation ponds, tanks and artificial lakes."
+   }
+  },
+  {
+   "s": "civ",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "a": "ingenieria",
+   "es": {
+    "n": "Sellado de sondeos",
+    "t": "Pastillas de bentonita sellan pozos abandonados para que no comuniquen acuíferos."
+   },
+   "en": {
+    "n": "Sealing boreholes",
+    "t": "Bentonite pellets seal abandoned wells so they do not connect aquifers."
+   }
+  },
+  {
+   "s": "civ",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "a": "ingenieria",
+   "es": {
+    "n": "Barreras de contención de contaminantes",
+    "t": "Pantallas de suelo y bentonita rodean terrenos contaminados e impiden que la contaminación se extienda."
+   },
+   "en": {
+    "n": "Contaminant cut-off walls",
+    "t": "Soil-bentonite walls surround contaminated ground and stop pollution spreading."
+   }
+  },
+  {
+   "s": "civ",
+   "m": [
+    "montmorillonita",
+    "illita"
+   ],
+   "l": null,
+   "a": "ingenieria",
+   "es": {
+    "n": "Impermeabilización de cimientos y túneles",
+    "t": "Paneles y mantas de bentonita que se hinchan al mojarse y sellan las juntas de estructuras enterradas."
+   },
+   "en": {
+    "n": "Waterproofing foundations and tunnels",
+    "t": "Bentonite panels and blankets that swell when wet and seal the joints of buried structures."
+   }
+  },
+  {
+   "s": "tec",
+   "m": [
+    "caolinita"
+   ],
+   "l": "materiales/fibravidrio",
+   "es": {
+    "n": "Placas de circuito impreso",
+    "t": "Su base es tejido de fibra de vidrio, fabricado con caolín, impregnado de resina."
+   },
+   "en": {
+    "n": "Printed circuit boards",
+    "t": "Their base is glass-fibre fabric, made with kaolin, impregnated with resin."
+   }
+  },
+  {
+   "s": "tec",
+   "m": [
+    "caolinita"
+   ],
+   "l": "materiales/fibravidrio",
+   "es": {
+    "n": "Palas de aerogeneradores",
+    "t": "Grandes piezas de resina reforzada con fibra de vidrio."
+   },
+   "en": {
+    "n": "Wind-turbine blades",
+    "t": "Large parts of glass-fibre-reinforced resin."
+   }
+  },
+  {
+   "s": "tec",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Imanes de tierras raras",
+    "t": "Los motores de coches eléctricos y aerogeneradores usan tierras raras pesadas extraídas de arcillas iónicas."
+   },
+   "en": {
+    "n": "Rare-earth magnets",
+    "t": "Electric-car motors and wind turbines use heavy rare earths extracted from ion-adsorption clays."
+   }
+  },
+  {
+   "s": "tec",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Aislamiento de cables eléctricos",
+    "t": "El caolín calcinado mejora la resistencia eléctrica de las cubiertas de PVC."
+   },
+   "en": {
+    "n": "Electrical cable insulation",
+    "t": "Calcined kaolin improves the electrical resistance of PVC sheaths."
+   }
+  },
+  {
+   "s": "tec",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Sensores y electrodos modificados",
+    "t": "Electrodos recubiertos de arcilla para detectar contaminantes y biomoléculas (en investigación)."
+   },
+   "en": {
+    "n": "Clay-modified sensors and electrodes",
+    "t": "Clay-coated electrodes for detecting pollutants and biomolecules (under research)."
+   }
+  },
+  {
+   "s": "tec",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Electrolitos y separadores de baterías",
+    "t": "Arcillas que mejoran la conducción de iones y la seguridad de baterías de litio (en investigación)."
+   },
+   "en": {
+    "n": "Battery electrolytes and separators",
+    "t": "Clays that improve ion conduction and safety in lithium batteries (under research)."
+   }
+  },
+  {
+   "s": "tec",
+   "m": [
+    "montmorillonita",
+    "sepiolita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Materiales luminiscentes híbridos",
+    "t": "Colorantes insertados en arcillas que emiten luz y resisten mejor la degradación (en investigación)."
+   },
+   "en": {
+    "n": "Luminescent hybrid materials",
+    "t": "Dyes inserted into clays that emit light and resist degradation better (under research)."
+   }
+  },
+  {
+   "s": "hog",
+   "m": [
+    "montmorillonita",
+    "sepiolita",
+    "palygorskita"
+   ],
+   "l": "hogar/arena",
+   "a": "absorbentes",
+   "es": {
+    "n": "Arena para gatos",
+    "t": "La bentonita forma terrones al mojarse; la sepiolita y la palygorskita absorben líquidos y olores."
+   },
+   "en": {
+    "n": "Cat litter",
+    "t": "Bentonite forms clumps when wet; sepiolite and palygorskite absorb liquids and odours."
+   }
+  },
+  {
+   "s": "hog",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Detergentes con suavizante",
+    "t": "La bentonita de algunos detergentes se deposita sobre las fibras y suaviza la ropa al lavarla."
+   },
+   "en": {
+    "n": "Softening detergents",
+    "t": "Bentonite in some detergents deposits on the fibres and softens clothes during washing."
+   }
+  },
+  {
+   "s": "hog",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Detergentes sin fosfatos",
+    "t": "Las zeolitas que ablandan el agua en los detergentes pueden fabricarse a partir de caolín."
+   },
+   "en": {
+    "n": "Phosphate-free detergents",
+    "t": "The zeolites that soften water in detergents can be made from kaolin."
+   }
+  },
+  {
+   "s": "hog",
+   "m": [],
+   "l": "materiales/barrera",
+   "es": {
+    "n": "Pelotas de tenis de larga duración",
+    "t": "Un recubrimiento de nanoarcilla en el núcleo retiene el aire durante más tiempo."
+   },
+   "en": {
+    "n": "Long-life tennis balls",
+    "t": "A nanoclay coating on the core keeps the air in for longer."
+   }
+  },
+  {
+   "s": "hog",
+   "m": [
+    "illita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Pistas de tierra batida",
+    "t": "La superficie roja de las pistas de tenis de tierra batida es ladrillo triturado."
+   },
+   "en": {
+    "n": "Clay tennis courts",
+    "t": "The red surface of clay tennis courts is crushed brick."
+   }
+  },
+  {
+   "s": "hog",
+   "m": [
+    "illita",
+    "caolinita"
+   ],
+   "l": null,
+   "a": "ceramica",
+   "es": {
+    "n": "Cerámica artística y modelado",
+    "t": "Arcilla para alfarería, escultura y talleres educativos."
+   },
+   "en": {
+    "n": "Art ceramics and modelling",
+    "t": "Clay for pottery, sculpture and educational workshops."
+   }
+  },
+  {
+   "s": "hog",
+   "m": [
+    "sepiolita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Pipas de espuma de mar",
+    "t": "La sepiolita compacta se talla desde el siglo XVIII para fabricar pipas."
+   },
+   "en": {
+    "n": "Meerschaum pipes",
+    "t": "Compact sepiolite has been carved into pipes since the 18th century."
+   }
+  },
+  {
+   "s": "hog",
+   "m": [
+    "vermiculita"
+   ],
+   "l": null,
+   "a": "aislamiento",
+   "es": {
+    "n": "Protección contra el fuego",
+    "t": "Placas y morteros de vermiculita protegen estructuras y cajas fuertes del fuego."
+   },
+   "en": {
+    "n": "Fire protection",
+    "t": "Vermiculite boards and mortars protect structures and safes from fire."
+   }
+  },
+  {
+   "s": "hog",
+   "m": [
+    "illita"
+   ],
+   "l": null,
+   "a": "ceramica",
+   "es": {
+    "n": "Neveras de barro",
+    "t": "Dos vasijas de barro separadas por arena húmeda enfrían alimentos por evaporación, sin electricidad."
+   },
+   "en": {
+    "n": "Clay pot coolers",
+    "t": "Two clay pots separated by wet sand cool food by evaporation, without electricity."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "saponita",
+    "montmorillonita"
+   ],
+   "l": "ciencia/marte",
+   "es": {
+    "n": "Exploración de Marte",
+    "t": "Las arcillas marcianas revelan que hubo agua líquida y son objetivo en la búsqueda de vida."
+   },
+   "en": {
+    "n": "Exploring Mars",
+    "t": "Martian clays reveal that liquid water existed and are targets in the search for life."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "saponita",
+    "lizardita"
+   ],
+   "l": "ciencia/ryugu",
+   "es": {
+    "n": "Asteroides y meteoritos",
+    "t": "Las muestras de Ryugu y Bennu son ricas en arcillas formadas por agua en el inicio del sistema solar."
+   },
+   "en": {
+    "n": "Asteroids and meteorites",
+    "t": "Samples from Ryugu and Bennu are rich in clays formed by water early in the Solar System."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": "ciencia/origenvida",
+   "es": {
+    "n": "El origen de la vida",
+    "t": "La montmorillonita cataliza la formación de cadenas de ARN de hasta unos 50 eslabones."
+   },
+   "en": {
+    "n": "The origin of life",
+    "t": "Montmorillonite catalyses the formation of RNA chains of up to about 50 units."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "palygorskita"
+   ],
+   "l": "ciencia/azulmaya",
+   "a": "azulmaya",
+   "es": {
+    "n": "Azul maya",
+    "t": "Pigmento de palygorskita e índigo que ha resistido más de mil años."
+   },
+   "en": {
+    "n": "Maya blue",
+    "t": "Palygorskite and indigo pigment that has lasted more than a thousand years."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "caolinita",
+    "illita",
+    "clorita",
+    "montmorillonita"
+   ],
+   "l": "ciencia/paleoclima",
+   "es": {
+    "n": "Reconstrucción del clima del pasado",
+    "t": "Las arcillas de los sedimentos registran si el clima era cálido y húmedo o frío y seco."
+   },
+   "en": {
+    "n": "Reconstructing past climate",
+    "t": "Clays in sediments record whether the climate was warm and humid or cold and dry."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "illita"
+   ],
+   "l": "ciencia/fallas",
+   "es": {
+    "n": "Datación de fallas",
+    "t": "La illita formada al moverse una falla permite fechar terremotos antiguos."
+   },
+   "en": {
+    "n": "Dating faults",
+    "t": "Illite formed when a fault moves allows ancient earthquakes to be dated."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "illita",
+    "clorita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Exploración de petróleo y gas",
+    "t": "El paso de esmectita a illita y la cristalinidad de la illita indican la temperatura máxima alcanzada por las rocas."
+   },
+   "en": {
+    "n": "Oil and gas exploration",
+    "t": "The smectite-to-illite transition and illite crystallinity indicate the maximum temperature reached by rocks."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "caolinita",
+    "illita",
+    "montmorillonita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Prospección de yacimientos metálicos",
+    "t": "Los halos de alteración arcillosa guían la búsqueda de cobre, oro y otros metales."
+   },
+   "en": {
+    "n": "Prospecting for metal ores",
+    "t": "Clay alteration halos guide the search for copper, gold and other metals."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "illita",
+    "caolinita"
+   ],
+   "l": null,
+   "a": "ceramica",
+   "es": {
+    "n": "Arqueometría de la cerámica",
+    "t": "La composición de la arcilla revela de dónde procede una vasija y a qué temperatura se coció."
+   },
+   "en": {
+    "n": "Ceramic archaeometry",
+    "t": "The clay's composition reveals where a vessel came from and at what temperature it was fired."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "sepiolita",
+    "montmorillonita"
+   ],
+   "l": null,
+   "a": "azulmaya",
+   "es": {
+    "n": "Restauración del patrimonio",
+    "t": "Apósitos de sepiolita o bentonita extraen las sales que deterioran la piedra de los monumentos."
+   },
+   "en": {
+    "n": "Heritage conservation",
+    "t": "Sepiolite or bentonite poultices draw out the salts that damage monument stone."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "illita",
+    "caolinita",
+    "montmorillonita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Geología forense",
+    "t": "La mineralogía de las arcillas de un suelo puede vincular a una persona u objeto con un lugar."
+   },
+   "en": {
+    "n": "Forensic geology",
+    "t": "The clay mineralogy of a soil can link a person or object to a place."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Materiales de referencia",
+    "t": "Caolinitas y montmorillonitas patrón permiten comparar resultados de laboratorios de todo el mundo."
+   },
+   "en": {
+    "n": "Reference materials",
+    "t": "Standard kaolinites and montmorillonites allow results from laboratories worldwide to be compared."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "caolinita",
+    "illita"
+   ],
+   "l": null,
+   "a": "ceramica",
+   "es": {
+    "n": "Datación de cerámicas arqueológicas",
+    "t": "La termoluminiscencia de los minerales de la arcilla cocida indica cuándo se coció la pieza."
+   },
+   "en": {
+    "n": "Dating archaeological ceramics",
+    "t": "The thermoluminescence of minerals in fired clay shows when the piece was fired."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "caolinita",
+    "illita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Formación de nubes",
+    "t": "Partículas de arcilla del polvo atmosférico actúan como núcleos sobre los que se forman cristales de hielo."
+   },
+   "en": {
+    "n": "Cloud formation",
+    "t": "Clay particles in atmospheric dust act as nuclei on which ice crystals form."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Terremotos y tsunamis",
+    "t": "Capas muy finas de esmectita, débiles y resbaladizas, favorecieron el gran deslizamiento del terremoto de Japón de 2011."
+   },
+   "en": {
+    "n": "Earthquakes and tsunamis",
+    "t": "Very thin, weak and slippery smectite layers favoured the huge slip of the 2011 Japan earthquake."
+   }
+  }
+ ]
+};
