@@ -25,8 +25,8 @@ window.PRODUCCION_ES = {
     prov: [["Toledo", 166196], ["Teruel", 14321], ["Zaragoza", 12579], ["Almería", 4310]],
     destino: { anio: 2020, es: [["Industria alimentaria", 46.5], ["Absorbentes y filtrantes", 37.6], ["Exportación", 14.7], ["Cemento", 1.2]], en: [["Food industry", 46.5], ["Absorbents and filters", 37.6], ["Exports", 14.7], ["Cement", 1.2]] },
     empresas: {
-     es: ["BENESA (Bentonitas Especiales): Cuevas de Almanzora y Níjar (Almería); Illescas-Yuncos y Yunclillos-Cabañas de la Sagra (Toledo); Marisa VI, en Torrejón de Velasco (Madrid).", "Süd-Chemie España: Níjar (Almería) y Yuncos (Toledo).", "MYTA: bentonita de la zona de Zamora, del orden de 6–8 kt al año."],
-     en: ["BENESA (Bentonitas Especiales): Cuevas de Almanzora and Níjar (Almería); Illescas-Yuncos and Yunclillos-Cabañas de la Sagra (Toledo); Marisa VI at Torrejón de Velasco (Madrid).", "Süd-Chemie España: Níjar (Almería) and Yuncos (Toledo).", "MYTA: bentonite from the Zamora area, about 6–8 kt a year."] },
+     es: ["BENESA (Bentonitas Especiales): Cuevas de Almanzora y Níjar (Almería); Illescas-Yuncos y Yunclillos-Cabañas de la Sagra (Toledo); Marisa VI, en Torrejón de Velasco (Madrid).", "Süd-Chemie España: Níjar (Almería) y Yuncos (Toledo).", "MYTA: bentonita de la zona de Zamora, del orden de 6–8 kt al año; sin producción en la estadística de 2024."],
+     en: ["BENESA (Bentonitas Especiales): Cuevas de Almanzora and Níjar (Almería); Illescas-Yuncos and Yunclillos-Cabañas de la Sagra (Toledo); Marisa VI at Torrejón de Velasco (Madrid).", "Süd-Chemie España: Níjar (Almería) and Yuncos (Toledo).", "MYTA: bentonite from the Zamora area, about 6–8 kt a year; no output in the 2024 statistics."] },
     reservas: { es: "Unos 15 Mt seguras y 3 Mt probables, sobre todo en Almería.", en: "About 15 Mt proven and 3 Mt probable, mostly in Almería." } },
   { id: "attapulgita", m: "palygorskita", anio: 2024, total: 45597,
     es: { n: "Attapulgita (palygorskita)", nota: "Toda la producción se destina a productos absorbentes y filtrantes." },
@@ -35,8 +35,8 @@ window.PRODUCCION_ES = {
     prov: [["Segovia", 45597]],
     destino: { anio: 2020, es: [["Absorbentes y filtrantes", 100]], en: [["Absorbents and filters", 100]] },
     empresas: {
-     es: ["MYTA (grupo SAMCA): cantera Río Riaza, en Bercimuel (Segovia), unas 20–25 kt al año; planta de tratamiento en Maderuelo, con capacidad para 40 kt al año.", "MITOSA (grupo TOLSA): Torrejón el Rubio (Cáceres)."],
-     en: ["MYTA (SAMCA group): Río Riaza quarry at Bercimuel (Segovia), about 20–25 kt a year; processing plant at Maderuelo with a capacity of 40 kt a year.", "MITOSA (TOLSA group): Torrejón el Rubio (Cáceres)."] },
+     es: ["MYTA (grupo SAMCA): cantera Río Riaza, en Bercimuel (Segovia), unas 20–25 kt al año; planta de tratamiento en Maderuelo, con capacidad para 40 kt al año.", "MITOSA (grupo TOLSA): Torrejón el Rubio (Cáceres); sin producción en la estadística de 2024."],
+     en: ["MYTA (SAMCA group): Río Riaza quarry at Bercimuel (Segovia), about 20–25 kt a year; processing plant at Maderuelo with a capacity of 40 kt a year.", "MITOSA (TOLSA group): Torrejón el Rubio (Cáceres); no output in the 2024 statistics."] },
     reservas: { es: "Más de 30 Mt, de ellas 4,5 Mt probadas; MYTA declara unos 20 Mt en Segovia.", en: "More than 30 Mt, 4.5 Mt of them proven; MYTA reports about 20 Mt in Segovia." } },
   { id: "caolin", m: "caolinita", anio: 2024, total: 510668,
     es: { n: "Caolín lavado", nota: "Además se extrajeron 298 899 t de caolín bruto: Castilla-La Mancha 162 750 t (Toledo 80 650, Cuenca 60 100 y Albacete 22 000), Comunidad Valenciana 120 049 t y Lugo 16 100 t. En Asturias se extrae caolín pétreo (flint clay), que se usa para chamotas cerámicas." },
