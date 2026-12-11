@@ -387,6 +387,67 @@ window.COT_CATALOGO = {
    }
   },
   {
+   "s": "cons",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Gránulos para tejados y láminas asfálticas",
+    "t": "El caolín calcinado se usa en los gránulos que protegen las tejas y láminas asfálticas del sol y la intemperie."
+   },
+   "en": {
+    "n": "Roofing granules and asphalt sheets",
+    "t": "Calcined kaolin is used in the granules that protect asphalt shingles and roofing sheets from sun and weather."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Placas de yeso",
+    "t": "El caolín se usa como carga en productos de yeso, como las placas de yeso laminado de tabiques y techos."
+   },
+   "en": {
+    "n": "Plasterboard",
+    "t": "Kaolin is used as a filler in gypsum products such as the plasterboard used for partitions and ceilings."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "caolinita",
+    "talco"
+   ],
+   "l": null,
+   "es": {
+    "n": "Suelos vinílicos y de linóleo",
+    "t": "El caolín y el talco son cargas de las losetas y suelos plásticos de casas, hospitales y oficinas."
+   },
+   "en": {
+    "n": "Vinyl and linoleum floors",
+    "t": "Kaolin and talc are fillers in the plastic floor tiles used in homes, hospitals and offices."
+   }
+  },
+  {
+   "s": "cons",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Cemento blanco",
+    "t": "Para el cemento blanco se usa caolín, casi sin hierro, en lugar de arcilla común; así no toma color gris."
+   },
+   "en": {
+    "n": "White cement",
+    "t": "White cement uses almost iron-free kaolin instead of common clay, so it does not turn grey."
+   }
+  },
+  {
    "s": "ind",
    "m": [
     "montmorillonita"
@@ -616,6 +677,36 @@ window.COT_CATALOGO = {
    "en": {
     "n": "Vitreous enamel on steel",
     "t": "Clay keeps the enamel for bathtubs, ovens and cookers in suspension before it is fused onto the metal."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Mobiliario de horno y morteros refractarios",
+    "t": "Placas, soportes y morteros de arcilla refractaria sostienen y unen las piezas dentro de los hornos cerámicos."
+   },
+   "en": {
+    "n": "Kiln furniture and refractory mortars",
+    "t": "Fireclay plates, props and mortars hold and join the pieces inside ceramic kilns."
+   }
+  },
+  {
+   "s": "ind",
+   "m": [
+    "talco"
+   ],
+   "l": null,
+   "es": {
+    "n": "Pinturas para moldes de fundición",
+    "t": "Recubrimientos con talco en los moldes y machos para que el metal salga con una superficie lisa."
+   },
+   "en": {
+    "n": "Foundry mould coatings",
+    "t": "Talc-based coatings on moulds and cores so the metal comes out with a smooth surface."
    }
   },
   {
@@ -1037,6 +1128,22 @@ window.COT_CATALOGO = {
    }
   },
   {
+   "s": "mat",
+   "m": [
+    "talco",
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Películas de plástico que no se pegan",
+    "t": "Un poco de talco o caolín en las bolsas y películas de envasado evita que las capas se adhieran entre sí."
+   },
+   "en": {
+    "n": "Plastic films that do not stick",
+    "t": "A little talc or kaolin in bags and packaging films stops the layers sticking to each other."
+   }
+  },
+  {
    "s": "pap",
    "m": [
     "caolinita"
@@ -1179,6 +1286,21 @@ window.COT_CATALOGO = {
    }
   },
   {
+   "s": "pap",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Retención y control de impurezas en papeleras",
+    "t": "La bentonita ayuda a retener las fibras y cargas en la máquina y atrapa las sustancias pegajosas del papel reciclado."
+   },
+   "en": {
+    "n": "Retention and contaminant control in paper mills",
+    "t": "Bentonite helps retain fibres and fillers on the machine and traps the sticky substances in recycled paper."
+   }
+  },
+  {
    "s": "ali",
    "m": [
     "montmorillonita"
@@ -1253,6 +1375,37 @@ window.COT_CATALOGO = {
    "en": {
     "n": "Clay jars and amphorae for wine and oil",
     "t": "Clay vessels in which wine is fermented and stored; an ancient technique now revived by many wineries."
+   }
+  },
+  {
+   "s": "ali",
+   "m": [
+    "montmorillonita",
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Aditivos alimentarios E558 y E559",
+    "t": "La bentonita y el caolín figuran como aditivos con los códigos E558 y E559, sobre todo como clarificantes y antiapelmazantes."
+   },
+   "en": {
+    "n": "Food additives E558 and E559",
+    "t": "Bentonite and kaolin are listed as additives under the codes E558 and E559, mainly as fining and anti-caking agents."
+   }
+  },
+  {
+   "s": "ali",
+   "m": [
+    "talco"
+   ],
+   "l": null,
+   "es": {
+    "n": "Pulido del arroz",
+    "t": "El talco se ha usado para pulir y dar brillo al grano de arroz blanco."
+   },
+   "en": {
+    "n": "Rice polishing",
+    "t": "Talc has been used to polish white rice and give it shine."
    }
   },
   {
@@ -1423,6 +1576,41 @@ window.COT_CATALOGO = {
    "en": {
     "n": "Fertiliser granulation",
     "t": "Bentonite acts as a binder to make fertiliser granules that do not crumble or turn to dust."
+   }
+  },
+  {
+   "s": "agr",
+   "m": [
+    "caolinita",
+    "palygorskita",
+    "montmorillonita",
+    "talco"
+   ],
+   "l": null,
+   "es": {
+    "n": "Polvos y soportes de insecticidas",
+    "t": "Caolín, talco y tierras de Fuller sirven de soporte y diluyente para repartir bien los plaguicidas en polvo."
+   },
+   "en": {
+    "n": "Insecticide dusts and carriers",
+    "t": "Kaolin, talc and Fuller's earth act as carriers and diluents so that dusting pesticides spread evenly."
+   }
+  },
+  {
+   "s": "agr",
+   "m": [
+    "palygorskita",
+    "sepiolita",
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Antiapelmazantes de abonos y piensos",
+    "t": "Una fina capa de arcilla evita que los gránulos de abono o pienso se peguen y formen terrones."
+   },
+   "en": {
+    "n": "Anti-caking agents for fertilisers and feed",
+    "t": "A thin clay coating keeps fertiliser or feed granules from sticking together and forming lumps."
    }
   },
   {
@@ -2279,6 +2467,22 @@ window.COT_CATALOGO = {
    "en": {
     "n": "Clay pot coolers",
     "t": "Two clay pots separated by wet sand cool food by evaporation, without electricity."
+   }
+  },
+  {
+   "s": "hog",
+   "m": [
+    "talco",
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Ceras de colores",
+    "t": "El talco y el caolín son cargas de las ceras escolares y de muchas tizas y lápices de colores."
+   },
+   "en": {
+    "n": "Wax crayons",
+    "t": "Talc and kaolin are fillers in school crayons and in many coloured chalks and pencils."
    }
   },
   {
