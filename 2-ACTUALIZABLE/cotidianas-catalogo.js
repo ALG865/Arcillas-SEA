@@ -1471,21 +1471,6 @@ window.COT_CATALOGO = {
    }
   },
   {
-   "s": "ali",
-   "m": [
-    "talco"
-   ],
-   "l": null,
-   "es": {
-    "n": "Pulido del arroz",
-    "t": "El talco se ha usado para pulir y dar brillo al grano de arroz blanco."
-   },
-   "en": {
-    "n": "Rice polishing",
-    "t": "Talc has been used to polish white rice and give it shine."
-   }
-  },
-  {
    "s": "agr",
    "m": [
     "montmorillonita",

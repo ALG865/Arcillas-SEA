@@ -721,3 +721,6 @@ details.aport .destacados{margin:.6rem 0 .4rem;font-size:var(--f-s)}
 .refs-auto{margin-top:2.5rem;margin-bottom:2.5rem;padding-top:1.2rem;border-top:1px solid var(--sepiolita2);font-size:var(--f-s);color:var(--tinta2)}
 .refs-auto h2{margin:0 0 .6rem;color:var(--tinta)}
 .refs-auto ul{list-style:none;padding:0;margin:0}.refs-auto li{margin:0 0 .5rem;padding-left:1.4rem;text-indent:-1.4rem;overflow-wrap:anywhere}
+
+.cot-mas-min{border-color:var(--terracota)}.cot-mas-min h2{display:flex;align-items:baseline;gap:.4rem}.cot-cerrar{margin-left:auto;border:0;background:none;font-size:1.6rem;line-height:1;cursor:pointer;color:var(--tinta2);padding:0 .3rem}
+@media (max-width:640px){.cot-otras-lista{columns:1}}
