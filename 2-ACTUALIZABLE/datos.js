@@ -102,7 +102,7 @@ window.MINERALES = [
    t:"Lámina 1:1 formada por una capa tetraédrica y una capa octaédrica dioctaédrica de aluminio. Las láminas se unen entre sí por enlaces de hidrógeno, sin cationes ni agua en la interlámina: por eso no hincha y su carga es prácticamente nula. Al microscopio forma placas hexagonales apiladas en «librillos». Se forma por meteorización o por alteración hidrotermal de feldespatos y otros aluminosilicatos. Es polimorfa de la dickita y la nacrita."},
   en:{n:"Kaolinite",r:"The white clay of porcelain and paper.",
    t:"A 1:1 layer made of one tetrahedral sheet and one dioctahedral aluminium octahedral sheet. Layers are held together by hydrogen bonds, with no cations or water in the interlayer, so it does not swell and its charge is practically zero. Under the microscope it forms hexagonal plates stacked in “booklets”. It forms by weathering or by hydrothermal alteration of feldspars and other aluminosilicates. It is polymorphous with dickite and nacrite."},
-  espana:["vimianzo","burela","poveda","arguisuelas","arino","tamame"]},
+  espana:["vimianzo","burela","pedroso","poveda","arguisuelas","arino","villar","alpuente","tamame"]},
  {id:"dickita",grupo:"1:1",lam:{t:"TO",oct:"di"},formula:"Al₂Si₂O₅(OH)₄",d:"7,2 Å",hinch:0,
   es:{n:"Dickita",r:"La caolinita de las rocas más calientes.",
    t:"Tiene la misma lámina 1:1 y la misma composición que la caolinita, pero las láminas se apilan de otra manera: la posición vacante de la capa octaédrica alterna de una lámina a la siguiente, y la celda unidad contiene dos láminas. Se forma a temperaturas más altas que la caolinita, en la diagénesis de enterramiento profundo de areniscas y en la alteración hidrotermal, y suele dar cristales más gruesos y bien formados."},
