@@ -21,6 +21,8 @@ const P=[
  ["kerala","caolin",76.95,8.6,"Caolín: Kerala (India)","Kaolin: Kerala (India)"],
  ["belitung","caolin",107.9,-2.8,"Caolín: islas de Belitung y Bangka (Indonesia)","Kaolin: Belitung and Bangka islands (Indonesia)"],
  ["weipa","caolin",141.9,-12.6,"Caolín: Weipa, Queensland (Australia)","Kaolin: Weipa, Queensland (Australia)"],
+ ["zhuravlinyi","caolin",60.9,54.4,"Caolín: Zhuravlinyi Log, Cheliábinsk (Rusia)","Kaolin: Zhuravlinyi Log, Chelyabinsk (Russia)"],
+ ["glukhovets","caolin",28.75,49.73,"Caolín: Glukhovets, Vínnytsia (Ucrania)","Kaolin: Glukhovets, Vinnytsia (Ukraine)"],
  ["wyoming","bentonita",-108.0,44.5,"Bentonita sódica: Wyoming (EE. UU.)","Sodium bentonite: Wyoming (USA)"],
  ["milos","bentonita",24.4,36.7,"Bentonita: Milos (Grecia)","Bentonite: Milos (Greece)"],
  ["cerdena","bentonita",8.7,40.5,"Bentonita: Cerdeña (Italia)","Bentonite: Sardinia (Italy)"],
@@ -31,6 +33,11 @@ const P=[
  ["boavista","bentonita",-36.24,-7.26,"Bentonita: Boa Vista, Paraíba (Brasil)","Bentonite: Boa Vista, Paraíba (Brazil)"],
  ["heishan","bentonita",122.1,41.7,"Bentonita sódica: Heishan, Liaoning (China)","Sodium bentonite: Heishan, Liaoning (China)"],
  ["tsukinuno","bentonita",140.3,38.4,"Bentonita sódica: Tsukinuno, Yamagata (Japón)","Sodium bentonite: Tsukinuno, Yamagata (Japan)"],
+ ["pellegrini","bentonita",-68.03,-38.82,"Bentonita sódica: lago Pellegrini, Cinco Saltos, Río Negro (Argentina)","Sodium bentonite: Lake Pellegrini, Cinco Saltos, Río Negro (Argentina)"],
+ ["kremnicka","bentonita",18.88,48.63,"Bentonita: Stará Kremnička-Jelšový Potok (Eslovaquia)","Bentonite: Stará Kremnička-Jelšový Potok (Slovakia)"],
+ ["maghnia","bentonita",-1.65,34.9,"Bentonita: Hammam Boughrara, Maghnia (Argelia)","Bentonite: Hammam Boughrara, Maghnia (Algeria)"],
+ ["koppies","bentonita",27.58,-27.24,"Bentonita cálcica: Koppies, Estado Libre (Sudáfrica)","Calcium bentonite: Koppies, Free State (South Africa)"],
+ ["miles","bentonita",150.18,-26.66,"Bentonita: Miles, Queensland (Australia)","Bentonite: Miles, Queensland (Australia)"],
  ["madrid","fibrosa",-3.6,40.4,"Sepiolita: cuenca de Madrid (España), el mayor yacimiento del mundo","Sepiolite: Madrid Basin (Spain), the world’s largest deposit"],
  ["eskisehir","fibrosa",30.5,39.8,"Sepiolita: Eskişehir (Turquía), la «espuma de mar»","Sepiolite: Eskişehir (Turkey), the “meerschaum”"],
  ["amboseli","fibrosa",37.3,-2.7,"Sepiolita: Amboseli (Kenia y Tanzania)","Sepiolite: Amboseli (Kenya and Tanzania)"],
@@ -40,6 +47,9 @@ const P=[
  ["xuyi","fibrosa",118.5,33.0,"Palygorskita: Xuyi, Jiangsu y Anhui (China)","Palygorskite: Xuyi, Jiangsu and Anhui (China)"],
  ["amargosa","fibrosa",-116.4,36.4,"Sepiolita: Amargosa Valley, Nevada (EE. UU.)","Sepiolite: Amargosa Valley, Nevada (USA)"],
  ["ventzia","fibrosa",21.6,40.1,"Palygorskita: cuenca de Ventzia, Grevena (Grecia), la mayor de Europa","Palygorskite: Ventzia Basin, Grevena (Greece), Europe’s largest"],
+ ["elbur","fibrosa",46.6,4.7,"Sepiolita: El Bur (Somalia)","Sepiolite: El Bur (Somalia)"],
+ ["nerramyne","fibrosa",115.5,-28.4,"Palygorskita: lago Nerramyne, Australia Occidental","Palygorskite: Lake Nerramyne, Western Australia"],
+ ["yucatan","fibrosa",-89.55,20.45,"Palygorskita: Ticul y Sacalum, Yucatán (México), la del azul maya","Palygorskite: Ticul and Sacalum, Yucatán (Mexico), used in Maya Blue"],
  ["dragon","halloysita",-112.1,39.95,"Halloysita: Dragon Mine, Utah (EE. UU.)","Halloysite: Dragon Mine, Utah (USA)"],
  ["matauri","halloysita",173.9,-35.0,"Halloysita: Matauri Bay (Nueva Zelanda)","Halloysite: Matauri Bay (New Zealand)"],
  ["dunino","halloysita",16.3,51.2,"Halloysita: Dunino (Polonia)","Halloysite: Dunino (Poland)"],
@@ -48,7 +58,10 @@ const P=[
  ["libby","otros",-115.55,48.4,"Vermiculita: Libby, Montana (EE. UU.), cerrada","Vermiculite: Libby, Montana (USA), closed"],
  ["hector","otros",-116.4,34.8,"Hectorita: Hector, California (EE. UU.)","Hectorite: Hector, California (USA)"],
  ["trimouns","otros",1.8,42.8,"Talco: Trimouns, Pirineos (Francia)","Talc: Trimouns, Pyrenees (France)"],
- ["thacker","otros",-118.0,41.7,"Arcillas con litio: Thacker Pass, Nevada (EE. UU.)","Lithium clays: Thacker Pass, Nevada (USA)"]
+ ["thacker","otros",-118.0,41.7,"Arcillas con litio: Thacker Pass, Nevada (EE. UU.)","Lithium clays: Thacker Pass, Nevada (USA)"],
+ ["namekara","otros",34.17,0.98,"Vermiculita: Namekara (Uganda)","Vermiculite: Namekara (Uganda)"],
+ ["yuli","otros",86.26,41.35,"Vermiculita: Yuli, Xinjiang (China)","Vermiculite: Yuli, Xinjiang (China)"],
+ ["sonora","otros",-109.1,29.8,"Arcillas con litio: Bacadéhuachi, Sonora (México)","Lithium clays: Bacadéhuachi, Sonora (Mexico)"]
 ];
 const pts=P.map(p=>{const [x,y]=proj([p[2],p[3]]);return {id:p[0],t:p[1],xy:[+x.toFixed(1),+y.toFixed(1)],es:p[4],en:p[5]};});
 const esf=path({type:"Sphere"});
