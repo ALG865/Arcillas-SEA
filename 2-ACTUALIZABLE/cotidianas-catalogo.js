@@ -1,4 +1,4 @@
-/* Catálogo de aplicaciones de las arcillas, por sectores. s: sector; m: fichas de minerales; l: lámina y objeto relacionados (escena/objeto) o null; a: apartado de «Aplicaciones» con la investigación de los socios (si lo hay); es/en: n nombre, t explicación.
+/* Catálogo de aplicaciones de las arcillas, por sectores. s: sector; m: fichas de minerales; l: lámina y objeto relacionados (escena/objeto) o null; es/en: n nombre, t explicación.
    Solo aplicaciones con respaldo científico, técnico o de patentes. Las que están «en investigación» se indican en el texto. */
 window.COT_CATALOGO = {
  "sectores": [
@@ -85,7 +85,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": "ingenieria/ladrillos",
-   "a": "estructural",
    "es": {
     "n": "Ladrillos",
     "t": "Arcilla común moldeada y cocida hacia 900–1000 °C; el material de construcción más usado de la historia."
@@ -101,7 +100,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": "ingenieria/ladrillos",
-   "a": "estructural",
    "es": {
     "n": "Tejas",
     "t": "Arcilla cocida más compacta que el ladrillo, para que no pase el agua ni la rompan las heladas."
@@ -117,7 +115,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": null,
-   "a": "estructural",
    "es": {
     "n": "Ladrillos aligerados térmicos",
     "t": "Se añaden a la arcilla materiales que arden en la cocción y dejan poros que aíslan del frío y del calor."
@@ -134,7 +131,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": "hogar/baldosas",
-   "a": "azulejos",
    "es": {
     "n": "Baldosas y azulejos",
     "t": "Polvo de arcilla prensado y cocido con un esmalte vidriado; España es uno de los mayores productores del mundo."
@@ -151,7 +147,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": null,
-   "a": "azulejos",
    "es": {
     "n": "Gres porcelánico y fachadas ventiladas",
     "t": "Placas cerámicas casi sin poros que resisten heladas y manchas, usadas en suelos, encimeras y fachadas."
@@ -168,7 +163,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": "hogar/porcelana",
-   "a": "ceramica",
    "es": {
     "n": "Sanitarios",
     "t": "Inodoros y lavabos de porcelana vitrificada, moldeados con barbotina de caolín y arcillas de bola."
@@ -184,7 +178,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": "hogar/porcelana",
-   "a": "ceramica",
    "es": {
     "n": "Porcelana y vajilla",
     "t": "El caolín aporta blancura; cocido por encima de 1200 °C forma mullita, que da resistencia."
@@ -201,7 +194,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": null,
-   "a": "ceramica",
    "es": {
     "n": "Esmaltes y engobes cerámicos",
     "t": "El caolín mantiene en suspensión los componentes del esmalte y ayuda a que se adhiera a la pieza."
@@ -217,7 +209,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": null,
-   "a": "ceramica",
    "es": {
     "n": "Tuberías de gres para saneamiento",
     "t": "Tubos de arcilla vitrificada, muy resistentes a los ácidos y a la abrasión de las aguas residuales."
@@ -234,7 +225,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": "ingenieria/cemento",
-   "a": "cemento",
    "es": {
     "n": "Cemento portland",
     "t": "La arcilla aporta el silicio y el aluminio del clínker, que se obtiene cociendo caliza y arcilla."
@@ -250,7 +240,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": "ingenieria/cemento",
-   "a": "cemento",
    "es": {
     "n": "Cementos con menos CO₂ y metacaolín",
     "t": "La arcilla caolinítica calcinada sustituye parte del clínker y reduce las emisiones del cemento."
@@ -266,7 +255,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": "ingenieria/aislante",
-   "a": "aislamiento",
    "es": {
     "n": "Arcilla expandida",
     "t": "Bolitas cerámicas ligeras y aislantes para rellenos, hormigones ligeros, cubiertas y jardineras."
@@ -298,7 +286,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": null,
-   "a": "ceramica",
    "es": {
     "n": "Cazuelas, ollas y vasijas",
     "t": "Barro cocido que reparte el calor de forma uniforme; la alfarería tiene más de 15 000 años."
@@ -314,7 +301,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": "hogar/botijo",
-   "a": "ceramica",
    "es": {
     "n": "Botijos",
     "t": "Su barro poroso deja rezumar el agua, que al evaporarse enfría el interior sin electricidad."
@@ -330,7 +316,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": null,
-   "a": "ceramica",
    "es": {
     "n": "Macetas de terracota",
     "t": "Arcilla cocida porosa que deja respirar las raíces y evita el encharcamiento."
@@ -347,7 +332,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": "materiales/aisladores",
-   "a": "ceramica",
    "es": {
     "n": "Aisladores eléctricos de porcelana",
     "t": "Sujetan los cables de las líneas de alta tensión: no conducen y resisten la intemperie durante décadas."
@@ -363,7 +347,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "ceramica",
    "es": {
     "n": "Porcelana técnica y de laboratorio",
     "t": "Crisoles, cápsulas y tubos de porcelana resistentes al calor y a los reactivos químicos."
@@ -379,7 +362,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "cemento",
    "es": {
     "n": "Geopolímeros",
     "t": "El metacaolín activado con soluciones alcalinas forma conglomerantes alternativos al cemento, resistentes al fuego y a los ácidos."
@@ -395,7 +377,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": null,
-   "a": "estructural",
    "es": {
     "n": "Adoquines y pavimentos de klinker",
     "t": "Arcilla cocida a alta temperatura, muy dura y resistente al tráfico y a las heladas."
@@ -411,7 +392,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "industria/fundicion",
-   "a": "fundicion",
    "es": {
     "n": "Moldes de fundición (arena verde)",
     "t": "La bentonita une los granos de arena del molde donde se cuelan bloques de motor y otras piezas de hierro y acero."
@@ -427,7 +407,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "industria/pelets",
-   "a": "pelets",
    "es": {
     "n": "Peletización del mineral de hierro",
     "t": "Un 0,5–1 % de bentonita da resistencia a los pélets que alimentan los altos hornos."
@@ -443,7 +422,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": "industria/refractarios",
-   "a": "refractarios",
    "es": {
     "n": "Ladrillos refractarios",
     "t": "Revisten hornos de acero, vidrio y cemento y aguantan más de 1400 °C sin deformarse."
@@ -459,7 +437,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "refractarios",
    "es": {
     "n": "Crisoles de fundición",
     "t": "Recipientes de arcilla refractaria y grafito en los que se funden metales."
@@ -475,7 +452,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "aislamiento",
    "es": {
     "n": "Fibras cerámicas aislantes",
     "t": "El caolín fundido se convierte en fibras de aluminosilicato para aislar hornos a muy alta temperatura."
@@ -491,7 +467,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "refractarios",
    "es": {
     "n": "Chamota y mullita sintética",
     "t": "Arcilla precocida y molida que se usa como esqueleto estable en refractarios y cerámicas técnicas."
@@ -508,7 +483,6 @@ window.COT_CATALOGO = {
     "talco"
    ],
    "l": "materiales/cordierita",
-   "a": "catalisis",
    "es": {
     "n": "Catalizadores de coche (cordierita)",
     "t": "Panales cerámicos fabricados con caolín y talco que soportan los metales que limpian los gases de escape."
@@ -540,7 +514,6 @@ window.COT_CATALOGO = {
     "talco"
    ],
    "l": "industria/cargas",
-   "a": "cargas",
    "es": {
     "n": "Cargas para caucho",
     "t": "El caolín refuerza suelas, juntas, mangueras, correas y cubiertas de cables."
@@ -556,7 +529,6 @@ window.COT_CATALOGO = {
     "talco"
    ],
    "l": "industria/cargas",
-   "a": "cargas",
    "es": {
     "n": "Plásticos de automóvil con talco",
     "t": "El talco hace más rígidos y estables los parachoques, salpicaderos y otras piezas de polipropileno."
@@ -574,7 +546,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": null,
-   "a": "cargas",
    "es": {
     "n": "Adhesivos y selladores",
     "t": "El caolín actúa como carga y las arcillas modificadas evitan que el producto se descuelgue al aplicarlo."
@@ -606,7 +577,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "fundicion",
    "es": {
     "n": "Fundición a la cera perdida",
     "t": "El caolín calcinado forma parte de las cáscaras cerámicas de los moldes de álabes de turbina, piezas médicas y joyas."
@@ -622,7 +592,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "energia/sondeo",
-   "a": "perforacion",
    "es": {
     "n": "Lodos de perforación de petróleo y gas",
     "t": "El lodo de bentonita enfría la broca, sube los detritos y sostiene las paredes del pozo."
@@ -638,7 +607,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "energia/sondeo",
-   "a": "perforacion",
    "es": {
     "n": "Pozos geotérmicos y de agua",
     "t": "Los mismos lodos permiten perforar los pozos que aprovechan el calor de la Tierra o el agua subterránea."
@@ -655,7 +623,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "energia/sello",
-   "a": "ingenieria",
    "es": {
     "n": "Almacenamiento geológico de CO₂",
     "t": "Las capas arcillosas actúan como tapa que impide que el CO₂ inyectado escape a la superficie."
@@ -672,7 +639,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "energia/sello",
-   "a": "ingenieria",
    "es": {
     "n": "Almacenes subterráneos de gas e hidrógeno",
     "t": "Las rocas arcillosas sellan los acuíferos y cavidades donde se guardan gas natural y, en el futuro, hidrógeno."
@@ -688,7 +654,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "ambiente/residuos",
-   "a": "barreras",
    "es": {
     "n": "Residuos radiactivos",
     "t": "La bentonita compactada rodea los contenedores y retiene los elementos radiactivos durante milenios."
@@ -705,7 +670,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": "energia/litio",
-   "a": "litio",
    "es": {
     "n": "Litio de arcillas para baterías",
     "t": "Arcillas volcánicas ricas en litio se desarrollan como nueva fuente de este metal."
@@ -736,7 +700,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": "energia/fcc",
-   "a": "catalisis",
    "es": {
     "n": "Catalizadores de refinería",
     "t": "Microesferas de caolín con zeolita rompen las moléculas pesadas del petróleo para producir gasolina."
@@ -753,7 +716,6 @@ window.COT_CATALOGO = {
     "palygorskita"
    ],
    "l": null,
-   "a": "alimentos",
    "es": {
     "n": "Regeneración de aceites usados",
     "t": "Las arcillas activadas eliminan del aceite de motor usado los compuestos que lo oscurecen y degradan."
@@ -769,7 +731,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "perforacion",
    "es": {
     "n": "Agentes de sostén para fracturación",
     "t": "Esferas cerámicas fabricadas con caolín y bauxita mantienen abiertas las fracturas de los pozos de gas y petróleo."
@@ -785,7 +746,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": null,
-   "a": "catalisis",
    "es": {
     "n": "Catalizadores ácidos para síntesis química",
     "t": "La montmorillonita activada con ácido acelera muchas reacciones orgánicas y sustituye a ácidos más contaminantes."
@@ -801,7 +761,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": null,
-   "a": "catalisis",
    "es": {
     "n": "Arcillas pilareadas",
     "t": "Arcillas con «pilares» de óxidos entre sus láminas, con poros a medida para catálisis y adsorción."
@@ -817,7 +776,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "catalisis",
    "es": {
     "n": "Zeolitas sintéticas a partir de caolín",
     "t": "El metacaolín se transforma en zeolitas para detergentes, desecantes y tamices moleculares."
@@ -850,7 +808,6 @@ window.COT_CATALOGO = {
     "sepiolita"
    ],
    "l": "hogar/aceite",
-   "a": "alimentos",
    "es": {
     "n": "Tierras decolorantes",
     "t": "Bentonitas activadas que purifican aceites vegetales, grasas, ceras y parafinas."
@@ -866,7 +823,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": null,
-   "a": "absorbentes",
    "es": {
     "n": "Desecantes",
     "t": "Bolsitas de arcilla que absorben la humedad en envíos de aparatos, medicamentos y alimentos."
@@ -883,7 +839,6 @@ window.COT_CATALOGO = {
     "hectorita"
    ],
    "l": null,
-   "a": "cargas",
    "es": {
     "n": "Aditivos reológicos",
     "t": "Las organoarcillas controlan la viscosidad de pinturas, tintas, cosméticos y fluidos industriales."
@@ -899,7 +854,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "materiales/nanocompuesto",
-   "a": "nanocompuestos",
    "es": {
     "n": "Nanocompuestos polímero-arcilla",
     "t": "Pocas unidades por ciento de nanoláminas hacen los plásticos más rígidos, ligeros y resistentes al calor."
@@ -915,7 +869,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "materiales/barrera",
-   "a": "nanocompuestos",
    "es": {
     "n": "Barreras contra gases",
     "t": "Láminas alineadas alargan el camino de los gases: envases que conservan mejor y pelotas que no pierden aire."
@@ -931,7 +884,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "materiales/ignifugo",
-   "a": "nanocompuestos",
    "es": {
     "n": "Plásticos y cables ignífugos",
     "t": "Al arder forman una costra protectora que frena la llama y el humo."
@@ -948,7 +900,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": null,
-   "a": "nanocompuestos",
    "es": {
     "n": "Bionanocompuestos",
     "t": "Arcillas combinadas con polímeros naturales (almidón, quitosano, gelatina) para bioplásticos y materiales sostenibles."
@@ -965,7 +916,6 @@ window.COT_CATALOGO = {
     "hectorita"
    ],
    "l": null,
-   "a": "aislamiento",
    "es": {
     "n": "Aerogeles de arcilla",
     "t": "Espumas ultraligeras de arcilla y polímero para aislamiento térmico y absorción de vertidos."
@@ -981,7 +931,6 @@ window.COT_CATALOGO = {
     "halloysita"
    ],
    "l": "industria/anticorrosion",
-   "a": "nanocompuestos",
    "es": {
     "n": "Recubrimientos anticorrosión inteligentes",
     "t": "Nanotubos de halloysita liberan inhibidor de corrosión cuando la pintura se raya."
@@ -998,7 +947,6 @@ window.COT_CATALOGO = {
     "sepiolita"
    ],
    "l": "ciencia/azulmaya",
-   "a": "azulmaya",
    "es": {
     "n": "Pigmentos híbridos tipo azul maya",
     "t": "Colorantes protegidos dentro de los canales de arcillas fibrosas, muy resistentes a la luz y al calor."
@@ -1015,7 +963,6 @@ window.COT_CATALOGO = {
     "sepiolita"
    ],
    "l": null,
-   "a": "nanocompuestos",
    "es": {
     "n": "Envases activos",
     "t": "Láminas con arcillas que absorben etileno o liberan antimicrobianos para alargar la vida de frutas y alimentos."
@@ -1032,7 +979,6 @@ window.COT_CATALOGO = {
     "sepiolita"
    ],
    "l": null,
-   "a": "catalisis",
    "es": {
     "n": "Fotocatalizadores con arcilla",
     "t": "Arcillas que soportan nanopartículas de óxido de titanio para degradar contaminantes con luz."
@@ -1048,7 +994,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": "hogar/papel",
-   "a": "papel",
    "es": {
     "n": "Papel estucado de revistas y libros",
     "t": "Una capa de caolín da brillo, blancura y una superficie lisa donde la tinta no se corre."
@@ -1065,7 +1010,6 @@ window.COT_CATALOGO = {
     "talco"
    ],
    "l": null,
-   "a": "papel",
    "es": {
     "n": "Carga del papel",
     "t": "El caolín y el talco rellenan los huecos entre las fibras, abaratan el papel y mejoran su opacidad."
@@ -1081,7 +1025,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "papel",
    "es": {
     "n": "Papel térmico de tiques",
     "t": "Una capa de caolín calcinado bajo la capa sensible aísla el calor y mejora la nitidez de la impresión."
@@ -1098,7 +1041,6 @@ window.COT_CATALOGO = {
     "palygorskita"
    ],
    "l": null,
-   "a": "papel",
    "es": {
     "n": "Papel autocopiativo",
     "t": "La arcilla activada con ácido revela el color de las microcápsulas al escribir: copias sin papel carbón."
@@ -1114,7 +1056,6 @@ window.COT_CATALOGO = {
     "talco"
    ],
    "l": null,
-   "a": "papel",
    "es": {
     "n": "Control de resinas en la fabricación de papel",
     "t": "El talco atrapa las resinas pegajosas de la madera para que no ensucien las máquinas papeleras."
@@ -1133,7 +1074,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "industria/pinturas",
-   "a": "cargas",
    "es": {
     "n": "Pinturas",
     "t": "El caolín da blancura y opacidad; las arcillas fibrosas y bentonitas espesan la pintura para que no gotee."
@@ -1150,7 +1090,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": null,
-   "a": "cargas",
    "es": {
     "n": "Tintas de imprenta",
     "t": "El caolín y las organoarcillas ajustan el cuerpo de la tinta y su secado sobre el papel."
@@ -1182,7 +1121,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "papel",
    "es": {
     "n": "Cartón estucado para envases",
     "t": "Una capa de caolín da a las cajas de cartón una cara blanca y lisa para imprimir."
@@ -1198,7 +1136,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "hogar/vino",
-   "a": "alimentos",
    "es": {
     "n": "Clarificación del vino",
     "t": "La bentonita retira las proteínas que enturbiarían el vino y después se separa con los posos."
@@ -1214,7 +1151,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "hogar/vino",
-   "a": "alimentos",
    "es": {
     "n": "Zumos y otras bebidas",
     "t": "La bentonita también clarifica y estabiliza zumos de fruta y otras bebidas."
@@ -1232,7 +1168,6 @@ window.COT_CATALOGO = {
     "sepiolita"
    ],
    "l": "hogar/aceite",
-   "a": "alimentos",
    "es": {
     "n": "Refinado de aceites comestibles",
     "t": "Las tierras decolorantes eliminan pigmentos, jabones y metales del aceite de girasol, soja o colza."
@@ -1248,7 +1183,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": null,
-   "a": "agua",
    "es": {
     "n": "Filtros cerámicos de agua potable",
     "t": "Vasijas de arcilla cocida con poros finísimos que retienen bacterias y hacen potable el agua."
@@ -1264,7 +1198,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": null,
-   "a": "ceramica",
    "es": {
     "n": "Tinajas y ánforas para vino y aceite",
     "t": "Vasijas de barro en las que se fermenta y conserva el vino; una técnica milenaria que hoy recuperan muchas bodegas."
@@ -1281,7 +1214,6 @@ window.COT_CATALOGO = {
     "sepiolita"
    ],
    "l": "ambiente/piensos",
-   "a": "pienso",
    "es": {
     "n": "Piensos para ganadería",
     "t": "Aglomeran los gránulos de pienso y retienen micotoxinas de los cereales."
@@ -1298,7 +1230,6 @@ window.COT_CATALOGO = {
     "sepiolita"
    ],
    "l": "ambiente/piensos",
-   "a": "pienso",
    "es": {
     "n": "Captadores de micotoxinas",
     "t": "Aditivos autorizados que reducen la absorción de toxinas de hongos en el intestino de los animales."
@@ -1315,7 +1246,6 @@ window.COT_CATALOGO = {
     "sepiolita"
    ],
    "l": "ambiente/liberacion",
-   "a": "agricultura",
    "es": {
     "n": "Fitosanitarios de liberación controlada",
     "t": "El plaguicida fijado en la arcilla se libera poco a poco y contamina menos el agua."
@@ -1332,7 +1262,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "agricultura",
    "es": {
     "n": "Fertilizantes de liberación lenta",
     "t": "Arcillas como soporte o recubrimiento de abonos para que los nutrientes no se pierdan por lavado."
@@ -1348,7 +1277,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "agricultura",
    "es": {
     "n": "Protección de frutales con caolín",
     "t": "Una película blanca de caolín protege manzanas y otros frutos del golpe de sol y repele insectos."
@@ -1364,7 +1292,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": null,
-   "a": "agricultura",
    "es": {
     "n": "Mejora de suelos arenosos",
     "t": "Añadir arcilla a suelos muy arenosos aumenta su capacidad de retener agua y nutrientes."
@@ -1380,7 +1307,6 @@ window.COT_CATALOGO = {
     "vermiculita"
    ],
    "l": null,
-   "a": "agricultura",
    "es": {
     "n": "Sustratos y semilleros",
     "t": "La vermiculita expandida retiene agua y aire alrededor de las raíces jóvenes."
@@ -1397,7 +1323,6 @@ window.COT_CATALOGO = {
     "palygorskita"
    ],
    "l": null,
-   "a": "agricultura",
    "es": {
     "n": "Higiene de granjas",
     "t": "Absorbentes de arcilla secan las camas del ganado y reducen olores y amoníaco."
@@ -1413,7 +1338,6 @@ window.COT_CATALOGO = {
     "glauconita"
    ],
    "l": null,
-   "a": "agricultura",
    "es": {
     "n": "Fertilizante potásico natural (glauconita)",
     "t": "La glauconita, arcilla verde rica en potasio, se usa como abono de liberación lenta."
@@ -1429,7 +1353,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": null,
-   "a": "agricultura",
    "es": {
     "n": "Cultivo hidropónico",
     "t": "Las bolitas de arcilla expandida sostienen las raíces y retienen aire y humedad en cultivos sin suelo."
@@ -1447,7 +1370,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": "salud/antidiarreico",
-   "a": "farmacia",
    "es": {
     "n": "Antidiarreicos",
     "t": "Las arcillas recubren la mucosa intestinal y retienen agua, toxinas y microorganismos."
@@ -1464,7 +1386,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "farmacia",
    "es": {
     "n": "Protectores de la mucosa gástrica",
     "t": "Suspensiones de arcilla que forman una capa protectora frente a la acidez."
@@ -1480,7 +1401,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": "salud/hemostatico",
-   "a": "farmacia",
    "es": {
     "n": "Apósitos hemostáticos",
     "t": "El caolín activa la coagulación y detiene hemorragias graves."
@@ -1497,7 +1417,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": "salud/excipientes",
-   "a": "farmacia",
    "es": {
     "n": "Excipientes de comprimidos",
     "t": "El talco y el caolín facilitan la fabricación de pastillas y su disgregación."
@@ -1514,7 +1433,6 @@ window.COT_CATALOGO = {
     "hectorita"
    ],
    "l": "salud/excipientes",
-   "a": "farmacia",
    "es": {
     "n": "Suspensiones, geles y pomadas",
     "t": "Las esmectitas espesan y estabilizan jarabes, geles y cremas medicinales."
@@ -1531,7 +1449,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "salud/halloysita",
-   "a": "farmacia",
    "es": {
     "n": "Liberación controlada de fármacos",
     "t": "Las arcillas almacenan fármacos entre sus láminas o en nanotubos y los liberan poco a poco."
@@ -1548,7 +1465,6 @@ window.COT_CATALOGO = {
     "halloysita"
    ],
    "l": "salud/biotinta",
-   "a": "farmacia",
    "es": {
     "n": "Biotintas e ingeniería de tejidos",
     "t": "Nanoarcillas que permiten imprimir en 3D andamios para hueso y otros tejidos."
@@ -1565,7 +1481,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": "salud/peloide",
-   "a": "farmacia",
    "es": {
     "n": "Peloterapia",
     "t": "Barros termales que retienen el calor y se aplican en balnearios para dolencias musculares y articulares."
@@ -1581,7 +1496,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": null,
-   "a": "farmacia",
    "es": {
     "n": "Tratamiento de intoxicaciones",
     "t": "La bentonita y la tierra de Fuller adsorben algunos tóxicos en el estómago; se han usado frente al herbicida paraquat."
@@ -1598,7 +1512,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": null,
-   "a": "farmacia",
    "es": {
     "n": "Protectores dermatológicos",
     "t": "Polvos y pastas de arcilla que absorben exudados y protegen la piel irritada."
@@ -1615,7 +1528,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "farmacia",
    "es": {
     "n": "Arcillas antibacterianas",
     "t": "Arcillas cargadas con plata, cobre o antisépticos para apósitos y materiales sanitarios (en investigación)."
@@ -1633,7 +1545,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": "hogar/cosmetica",
-   "a": "farmacia",
    "es": {
     "n": "Mascarillas faciales",
     "t": "Absorben el exceso de grasa y retienen impurezas de la piel."
@@ -1650,7 +1561,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": "hogar/cosmetica",
-   "a": "farmacia",
    "es": {
     "n": "Polvos y maquillaje",
     "t": "El talco da tacto sedoso y el caolín matifica y fija."
@@ -1666,7 +1576,6 @@ window.COT_CATALOGO = {
     "hectorita"
    ],
    "l": "hogar/cosmetica",
-   "a": "farmacia",
    "es": {
     "n": "Esmalte de uñas",
     "t": "La hectorita modificada lo mantiene espeso en el frasco y fluido al pintar."
@@ -1684,7 +1593,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "farmacia",
    "es": {
     "n": "Cremas, lociones y champús",
     "t": "Las arcillas espesan, estabilizan emulsiones y suavizan la textura."
@@ -1701,7 +1609,6 @@ window.COT_CATALOGO = {
     "talco"
    ],
    "l": null,
-   "a": "farmacia",
    "es": {
     "n": "Polvos corporales",
     "t": "El caolín y el talco absorben la humedad de la piel."
@@ -1717,7 +1624,6 @@ window.COT_CATALOGO = {
     "estevensita"
    ],
    "l": null,
-   "a": "farmacia",
    "es": {
     "n": "Rhassoul para la piel y el cabello",
     "t": "Arcilla marroquí rica en estevensita que se usa desde hace siglos para lavar el cabello y la piel."
@@ -1733,7 +1639,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "ambiente/vertedero",
-   "a": "ingenieria",
    "es": {
     "n": "Sellado de vertederos",
     "t": "Capas de bentonita impiden que los lixiviados lleguen a las aguas subterráneas."
@@ -1749,7 +1654,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "ambiente/vertedero",
-   "a": "ingenieria",
    "es": {
     "n": "Láminas geosintéticas de bentonita",
     "t": "Mantas de bentonita entre geotextiles que impermeabilizan balsas, canales y cubiertas."
@@ -1767,7 +1671,6 @@ window.COT_CATALOGO = {
     "palygorskita"
    ],
    "l": "ambiente/agua",
-   "a": "agua",
    "es": {
     "n": "Depuración de aguas",
     "t": "Las arcillas ayudan a sedimentar la suciedad y retienen metales pesados y colorantes."
@@ -1783,7 +1686,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "ambiente/agua",
-   "a": "agua",
    "es": {
     "n": "Organoarcillas para contaminantes orgánicos",
     "t": "Arcillas modificadas que atrapan aceites, disolventes y plaguicidas del agua."
@@ -1800,7 +1702,6 @@ window.COT_CATALOGO = {
     "palygorskita"
    ],
    "l": "ambiente/derrames",
-   "a": "absorbentes",
    "es": {
     "n": "Absorbentes de derrames",
     "t": "Granulados que recogen aceites, combustibles y productos químicos vertidos."
@@ -1817,7 +1718,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "agua",
    "es": {
     "n": "Estabilización de suelos contaminados",
     "t": "Las arcillas inmovilizan metales pesados en suelos y residuos mineros."
@@ -1850,7 +1750,6 @@ window.COT_CATALOGO = {
     "sepiolita"
    ],
    "l": null,
-   "a": "agua",
    "es": {
     "n": "Eliminación de fármacos y contaminantes emergentes",
     "t": "Arcillas adsorbentes que retiran antibióticos y otros residuos farmacéuticos del agua (en investigación)."
@@ -1867,7 +1766,6 @@ window.COT_CATALOGO = {
     "palygorskita"
    ],
    "l": null,
-   "a": "absorbentes",
    "es": {
     "n": "Control de olores",
     "t": "Las arcillas fibrosas retienen amoníaco y otros gases malolientes."
@@ -1884,7 +1782,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": null,
-   "a": "ingenieria",
    "es": {
     "n": "Cubiertas de escombreras mineras",
     "t": "Capas de arcilla compactada limitan la entrada de oxígeno y agua y evitan el drenaje ácido de las minas."
@@ -1901,7 +1798,6 @@ window.COT_CATALOGO = {
     "vermiculita"
    ],
    "l": null,
-   "a": "barreras",
    "es": {
     "n": "Retención del cesio radiactivo",
     "t": "La illita y la vermiculita del suelo fijan con fuerza el cesio y frenan su dispersión tras accidentes nucleares."
@@ -1917,7 +1813,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "ingenieria/tuneladora",
-   "a": "ingenieria",
    "es": {
     "n": "Tuneladoras de lodo",
     "t": "La bentonita sostiene el frente de excavación bajo ciudades y ríos y transporta el terreno."
@@ -1933,7 +1828,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "ingenieria/pantalla",
-   "a": "ingenieria",
    "es": {
     "n": "Pantallas de cimentación",
     "t": "Zanjas llenas de lodo de bentonita permiten construir muros enterrados para sótanos y aparcamientos."
@@ -1949,7 +1843,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": "ingenieria/pantalla",
-   "a": "ingenieria",
    "es": {
     "n": "Pilotes perforados",
     "t": "El lodo de bentonita mantiene abierta la perforación hasta que se hormigona el pilote."
@@ -1965,7 +1858,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": null,
-   "a": "perforacion",
    "es": {
     "n": "Perforación horizontal dirigida",
     "t": "Lodos de bentonita permiten pasar tuberías y cables bajo carreteras y ríos sin abrir zanjas."
@@ -1983,7 +1875,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "ingenieria",
    "es": {
     "n": "Núcleos de arcilla de presas",
     "t": "Las presas de materiales sueltos tienen un núcleo de arcilla compactada que impide el paso del agua."
@@ -1999,7 +1890,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": null,
-   "a": "ingenieria",
    "es": {
     "n": "Balsas, canales y estanques",
     "t": "La bentonita impermeabiliza balsas de riego, depósitos y lagos artificiales."
@@ -2015,7 +1905,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": null,
-   "a": "ingenieria",
    "es": {
     "n": "Sellado de sondeos",
     "t": "Pastillas de bentonita sellan pozos abandonados para que no comuniquen acuíferos."
@@ -2031,7 +1920,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": null,
-   "a": "ingenieria",
    "es": {
     "n": "Barreras de contención de contaminantes",
     "t": "Pantallas de suelo y bentonita rodean terrenos contaminados e impiden que la contaminación se extienda."
@@ -2048,7 +1936,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": null,
-   "a": "ingenieria",
    "es": {
     "n": "Impermeabilización de cimientos y túneles",
     "t": "Paneles y mantas de bentonita que se hinchan al mojarse y sellan las juntas de estructuras enterradas."
@@ -2172,7 +2059,6 @@ window.COT_CATALOGO = {
     "palygorskita"
    ],
    "l": "hogar/arena",
-   "a": "absorbentes",
    "es": {
     "n": "Arena para gatos",
     "t": "La bentonita forma terrones al mojarse; la sepiolita y la palygorskita absorben líquidos y olores."
@@ -2247,7 +2133,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "ceramica",
    "es": {
     "n": "Cerámica artística y modelado",
     "t": "Arcilla para alfarería, escultura y talleres educativos."
@@ -2278,7 +2163,6 @@ window.COT_CATALOGO = {
     "vermiculita"
    ],
    "l": null,
-   "a": "aislamiento",
    "es": {
     "n": "Protección contra el fuego",
     "t": "Placas y morteros de vermiculita protegen estructuras y cajas fuertes del fuego."
@@ -2294,7 +2178,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": null,
-   "a": "ceramica",
    "es": {
     "n": "Neveras de barro",
     "t": "Dos vasijas de barro separadas por arena húmeda enfrían alimentos por evaporación, sin electricidad."
@@ -2357,7 +2240,6 @@ window.COT_CATALOGO = {
     "palygorskita"
    ],
    "l": "ciencia/azulmaya",
-   "a": "azulmaya",
    "es": {
     "n": "Azul maya",
     "t": "Pigmento de palygorskita e índigo que ha resistido más de mil años."
@@ -2440,7 +2322,6 @@ window.COT_CATALOGO = {
     "caolinita"
    ],
    "l": null,
-   "a": "ceramica",
    "es": {
     "n": "Arqueometría de la cerámica",
     "t": "La composición de la arcilla revela de dónde procede una vasija y a qué temperatura se coció."
@@ -2457,7 +2338,6 @@ window.COT_CATALOGO = {
     "montmorillonita"
    ],
    "l": null,
-   "a": "azulmaya",
    "es": {
     "n": "Restauración del patrimonio",
     "t": "Apósitos de sepiolita o bentonita extraen las sales que deterioran la piedra de los monumentos."
@@ -2506,7 +2386,6 @@ window.COT_CATALOGO = {
     "illita"
    ],
    "l": null,
-   "a": "ceramica",
    "es": {
     "n": "Datación de cerámicas arqueológicas",
     "t": "La termoluminiscencia de los minerales de la arcilla cocida indica cuándo se coció la pieza."
