@@ -955,6 +955,12 @@ P.aprende=function(){ var es=lang==="es";
   '</div>';
 };
 
+function ponerRefs(){ var R=window.REFERENCIAS||[]; if(!main) return; var vieja=main.querySelector(".refs-auto"); if(vieja) vieja.remove();
+  if(/^#glosario/.test(location.hash)) return;   /* el glosario ya tiene su propia lista de referencias */
+  var txt=main.textContent, usadas=R.filter(function(x){ return x.c.some(function(c){ return txt.indexOf(c)>=0; })&&!(x.t&&txt.indexOf(x.t)>=0); }); if(!usadas.length) return;
+  var en=lang==="en", sec=document.createElement("section"); sec.className="refs-auto envoltorio";
+  sec.innerHTML='<h2 class="h4">'+(en?"References":"Referencias")+'</h2><ul>'+usadas.map(function(x){ var r=x.r; if(en) r=r.replace("2.ª ed.","2nd ed.").replace("Ámsterdam","Amsterdam").replace("Londres","London").replace("Nueva York","New York"); return '<li>'+r+(x.d?' <a href="https://doi.org/'+x.d+'" target="_blank" rel="noopener">https://doi.org/'+x.d+'</a>':'')+'</li>'; }).join("")+'</ul>';
+  main.appendChild(sec); }
 function barajar(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)), t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
 function nPreguntas(){ return ((window.PREGUNTAS||{})[lang]||[]).length; }
 P.cuestionario=function(){ var es=lang==="es", B=(window.PREGUNTAS||{})[lang]||[], ok=0, hechas=0;
@@ -1110,6 +1116,8 @@ function ir(){
   if(md){ var dtxt=(id!=="inicio"&&ent)?ent.textContent:(lang==="es"?"Sociedad Española de Arcillas (SEA): el mundo de las arcillas para todos, y la sociedad científica que las estudia en España.":"Spanish Clay Society (SEA): the world of clays for everyone, and the scientific society that studies them in Spain."); md.setAttribute("content",dtxt.length>160?dtxt.slice(0,157).replace(/\s+\S*$/,"")+"…":dtxt); }
 }
 document.addEventListener("DOMContentLoaded",function(){
+  /* Referencias: al final de cada página se añaden las obras de REFERENCIAS citadas en ella */
+  Object.keys(P).forEach(function(k){ var f=P[k]; P[k]=function(){ var r=f.apply(this,arguments); try{ ponerRefs(); }catch(e){} return r; }; });
   main=$("main"); cabecera(); pie(); window.addEventListener("hashchange",ir); window.addEventListener("hashchange",function(){ window.seaContar(); }); ir();
   if("serviceWorker" in navigator&&location.protocol==="https:") navigator.serviceWorker.register("sw.js").catch(function(){});
 });
