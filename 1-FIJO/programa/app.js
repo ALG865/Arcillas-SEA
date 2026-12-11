@@ -84,7 +84,7 @@ es:{
  sembE:"Personas que construyeron la ciencia de las arcillas en España y fuera de ella.",
  socioTit:"Hazte socio", socioE:"Pueden asociarse investigadores, docentes, estudiantes, empresas e instituciones interesados en las arcillas.", socioPasos:["Descarga la ficha de inscripción.","Rellénala y envíala a la secretaría de la SEA.","La junta directiva te dará la bienvenida."], fichaWord:"Ficha en Word", fichaPdf:"Ficha en PDF",
  estatutosE:"Estatutos de la Sociedad Española de Arcillas.",
- pie:"Funciona sin conexión una vez cargada.", creditos:"Créditos",
+ creditos:"Créditos",
  credT:"Imágenes de microscopio: archivo de imágenes de la SEA (cedidas por sus autores) y «Images of Clay» de la Mineralogical Society y The Clay Minerals Society. Muestras de mano: IACT, colecciones privadas y Wikimedia Commons. Tipografía Instrument Sans (SIL Open Font License).",
  otrasHist:"Otras historias", notE:"Noticias de la Sociedad, convocatorias de premios y ayudas y próximas citas.", tipos:{noticia:"Noticia",convocatoria:"Convocatoria",evento:"Cita"}, abiertaHasta:"Abierta hasta el", cerrada:"Cerrada", masInfo:"Más información", accJunta:"Acceso para la Junta Directiva", leerMas:"Leer más", verDoc:"Descargar documento (PDF)", volverNot:"Volver a las noticias", verNoticias:"Ver todas las noticias", proximas:"Abiertas y próximas", anteriores:"Anteriores"
 },
@@ -147,7 +147,7 @@ en:{
  sembE:"People who built clay science in Spain and beyond.",
  socioTit:"Join the SEA", socioE:"Researchers, teachers, students, companies and institutions interested in clays are welcome to join.", socioPasos:["Download the membership form.","Fill it in and send it to the SEA secretary.","The board will welcome you."], fichaWord:"Form (Word)", fichaPdf:"Form (PDF)",
  estatutosE:"Statutes of the Spanish Clay Society (official text, in Spanish).",
- pie:"Works offline once loaded.", creditos:"Credits",
+ creditos:"Credits",
  credT:"Microscope images: SEA image archive (contributed by their authors) and “Images of Clay” of the Mineralogical Society and The Clay Minerals Society. Hand specimens: IACT, private collections and Wikimedia Commons. Typeface Instrument Sans (SIL Open Font License).",
  otrasHist:"More stories", notE:"Society news, calls for awards and grants, and upcoming events.", tipos:{noticia:"News",convocatoria:"Call",evento:"Event"}, abiertaHasta:"Open until", cerrada:"Closed", masInfo:"More information", accJunta:"Board access", leerMas:"Read more", verDoc:"Download document (PDF)", volverNot:"Back to news", verNoticias:"See all news", proximas:"Open and upcoming", anteriores:"Earlier"
 }};
@@ -1111,7 +1111,7 @@ document.addEventListener("click",function(e){
   var v=e.target.closest("[data-ver]"); if(v){ verImagen(v.getAttribute("data-ver"),v.getAttribute("data-cap")); }
 });
 function pie(){
-  $("#pie").innerHTML='<div class="estratos sobre-oscuro"></div><div class="envoltorio"><div><img src="1-FIJO/programa/logo-sea-negativo.png" alt="" width="72" height="72" style="margin-bottom:1rem"><h2 class="pie-h">'+U("sea")+'</h2><p>'+U("sobreSEA")+'</p><p>'+esc(SEA.sede)+'<br><a href="mailto:'+SEA.correo+'">'+SEA.correo+'</a></p><p class="pequeno" style="color:#8f897f">'+U("creditos")+'. '+U("credT")+'</p><p class="pequeno"><a href="#legal" style="color:#8f897f">'+(lang==="es"?"Aviso legal y privacidad":"Legal notice and privacy")+'</a> · <a href="#clay2027" style="color:#8f897f">CLAY 2027</a></p></div><div><h2 class="pie-h">'+U("sociedad")+'</h2><ul>'+U("nav.sociedad").map(function(x){ return '<li><a href="#'+x[0]+'">'+x[1]+'</a></li>'; }).join("")+'<li><a href="#socio">'+U("hazte")+'</a></li></ul></div><div><h2 class="pie-h">'+U("arcillas")+'</h2><ul>'+U("nav.arcillas").map(function(x){ return '<li><a href="#'+x[0]+'">'+x[1]+'</a></li>'; }).join("")+'</ul><p class="pequeno" style="margin-top:1rem;color:#8f897f">'+U("pie")+'</p></div></div>';
+  $("#pie").innerHTML='<div class="estratos sobre-oscuro"></div><div class="envoltorio"><div><img src="1-FIJO/programa/logo-sea-negativo.png" alt="" width="72" height="72" style="margin-bottom:1rem"><h2 class="pie-h">'+U("sea")+'</h2><p>'+U("sobreSEA")+'</p><p>'+esc(SEA.sede)+'<br><a href="mailto:'+SEA.correo+'">'+SEA.correo+'</a></p><p class="pequeno" style="color:#8f897f">'+U("creditos")+'. '+U("credT")+'</p><p class="pequeno"><a href="#legal" style="color:#8f897f">'+(lang==="es"?"Aviso legal y privacidad":"Legal notice and privacy")+'</a> · <a href="#clay2027" style="color:#8f897f">CLAY 2027</a></p></div><div><h2 class="pie-h">'+U("sociedad")+'</h2><ul>'+U("nav.sociedad").map(function(x){ return '<li><a href="#'+x[0]+'">'+x[1]+'</a></li>'; }).join("")+'<li><a href="#socio">'+U("hazte")+'</a></li></ul></div><div><h2 class="pie-h">'+U("arcillas")+'</h2><ul>'+U("nav.arcillas").map(function(x){ return '<li><a href="#'+x[0]+'">'+x[1]+'</a></li>'; }).join("")+'</ul></div></div>';
 }
 function ir(){
   var h=(location.hash||"#inicio").slice(1).split("?")[0], partes=h.split("/"), id=partes[0], arg=(id==="publicaciones"||id==="buscar"||id==="cotidianas")?partes.slice(1).join("/"):partes[1];
