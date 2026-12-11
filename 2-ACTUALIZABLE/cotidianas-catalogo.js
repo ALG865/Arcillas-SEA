@@ -165,7 +165,7 @@ window.COT_CATALOGO = {
    "l": "hogar/porcelana",
    "es": {
     "n": "Sanitarios",
-    "t": "Inodoros y lavabos de porcelana vitrificada, moldeados con barbotina de caolín y arcillas de bola."
+    "t": "Inodoros y lavabos de porcelana vitrificada, moldeados con una pasta líquida de caolín y arcillas plásticas."
    },
    "en": {
     "n": "Sanitaryware",
@@ -180,7 +180,7 @@ window.COT_CATALOGO = {
    "l": "hogar/porcelana",
    "es": {
     "n": "Porcelana y vajilla",
-    "t": "El caolín aporta blancura; cocido por encima de 1200 °C forma mullita, que da resistencia."
+    "t": "El caolín aporta blancura; cocido por encima de 1200 °C forma unos cristales (mullita) que la hacen resistente."
    },
    "en": {
     "n": "Porcelain and tableware",
@@ -195,8 +195,8 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Esmaltes y engobes cerámicos",
-    "t": "El caolín mantiene en suspensión los componentes del esmalte y ayuda a que se adhiera a la pieza."
+    "n": "Esmaltes cerámicos",
+    "t": "El caolín evita que los componentes del esmalte se vayan al fondo y ayuda a que se pegue a la pieza."
    },
    "en": {
     "n": "Ceramic glazes and engobes",
@@ -211,7 +211,7 @@ window.COT_CATALOGO = {
    "l": "ingenieria/gres",
    "es": {
     "n": "Tuberías de gres para saneamiento",
-    "t": "Tubos de arcilla vitrificada, muy resistentes a los ácidos y a la abrasión de las aguas residuales."
+    "t": "Tubos de arcilla cocida a alta temperatura, muy resistentes a los ácidos y al desgaste de las aguas residuales."
    },
    "en": {
     "n": "Vitrified clay sewer pipes",
@@ -227,7 +227,7 @@ window.COT_CATALOGO = {
    "l": "ingenieria/cemento",
    "es": {
     "n": "Cemento portland",
-    "t": "La arcilla aporta el silicio y el aluminio del clínker, que se obtiene cociendo caliza y arcilla."
+    "t": "El cemento se obtiene cociendo caliza y arcilla a unos 1450 °C; la arcilla aporta el silicio y el aluminio."
    },
    "en": {
     "n": "Portland cement",
@@ -241,8 +241,8 @@ window.COT_CATALOGO = {
    ],
    "l": "ingenieria/cemento",
    "es": {
-    "n": "Cementos con menos CO₂ y metacaolín",
-    "t": "La arcilla caolinítica calcinada sustituye parte del clínker y reduce las emisiones del cemento."
+    "n": "Cementos con menos CO₂",
+    "t": "La arcilla caolinítica calcinada sustituye a una parte del cemento cocido, cuya fabricación emite mucho CO₂."
    },
    "en": {
     "n": "Lower-CO₂ cements and metakaolin",
@@ -364,7 +364,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Geopolímeros",
-    "t": "El metacaolín activado con soluciones alcalinas forma conglomerantes alternativos al cemento, resistentes al fuego y a los ácidos."
+    "t": "El caolín calcinado, mezclado con sosa o silicatos, se endurece como el cemento y resiste el fuego y los ácidos."
    },
    "en": {
     "n": "Geopolymers",
@@ -393,8 +393,8 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Gránulos para tejados y láminas asfálticas",
-    "t": "El caolín calcinado se usa en los gránulos que protegen las tejas y láminas asfálticas del sol y la intemperie."
+    "n": "Gránulos de las telas asfálticas",
+    "t": "El caolín calcinado se usa en los gránulos que protegen del sol y de la lluvia las tejas y telas asfálticas de los tejados."
    },
    "en": {
     "n": "Roofing granules and asphalt sheets",
@@ -409,7 +409,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Placas de yeso",
-    "t": "El caolín se usa como carga en productos de yeso, como las placas de yeso laminado de tabiques y techos."
+    "t": "El caolín se añade como relleno a productos de yeso, como las placas de los tabiques y techos."
    },
    "en": {
     "n": "Plasterboard",
@@ -425,7 +425,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Suelos vinílicos y de linóleo",
-    "t": "El caolín y el talco son cargas de las losetas y suelos plásticos de casas, hospitales y oficinas."
+    "t": "El caolín y el talco rellenan las losetas y suelos plásticos de casas, hospitales y oficinas."
    },
    "en": {
     "n": "Vinyl and linoleum floors",
@@ -469,8 +469,8 @@ window.COT_CATALOGO = {
    ],
    "l": "industria/fundicion",
    "es": {
-    "n": "Moldes de fundición (arena verde)",
-    "t": "La bentonita une los granos de arena del molde donde se cuelan bloques de motor y otras piezas de hierro y acero."
+    "n": "Moldes de arena para fundición",
+    "t": "La bentonita une los granos de arena de los moldes en los que se vierte el metal fundido para hacer bloques de motor y otras piezas de hierro y acero."
    },
    "en": {
     "n": "Foundry moulds (green sand)",
@@ -484,8 +484,8 @@ window.COT_CATALOGO = {
    ],
    "l": "industria/pelets",
    "es": {
-    "n": "Peletización del mineral de hierro",
-    "t": "Un 0,5–1 % de bentonita da resistencia a los pélets que alimentan los altos hornos."
+    "n": "Bolitas de mineral de hierro",
+    "t": "Un 0,5–1 % de bentonita mantiene unidas las bolitas de mineral que alimentan los altos hornos."
    },
    "en": {
     "n": "Iron ore pelletising",
@@ -530,7 +530,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Fibras cerámicas aislantes",
-    "t": "El caolín fundido se convierte en fibras de aluminosilicato para aislar hornos a muy alta temperatura."
+    "t": "El caolín fundido se convierte en fibras cerámicas, parecidas a la lana, que aíslan hornos a muy alta temperatura."
    },
    "en": {
     "n": "Insulating ceramic fibres",
@@ -544,8 +544,8 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Chamota y mullita sintética",
-    "t": "Arcilla precocida y molida que se usa como esqueleto estable en refractarios y cerámicas técnicas."
+    "n": "Chamota (arcilla cocida y molida)",
+    "t": "Arcilla ya cocida y molida que se añade a ladrillos refractarios y cerámicas para que no se deformen ni se agrieten al cocerlos."
    },
    "en": {
     "n": "Chamotte and synthetic mullite",
@@ -576,7 +576,7 @@ window.COT_CATALOGO = {
    "l": "materiales/fibravidrio",
    "es": {
     "n": "Fibra de vidrio",
-    "t": "El caolín es un ingrediente principal del vidrio tipo E, que refuerza palas eólicas, barcos y piezas de coche."
+    "t": "El caolín es un ingrediente principal del vidrio con el que se hacen las fibras que refuerzan palas eólicas, barcos y piezas de coche."
    },
    "en": {
     "n": "Glass fibre",
@@ -591,7 +591,7 @@ window.COT_CATALOGO = {
    ],
    "l": "industria/cargas",
    "es": {
-    "n": "Cargas para caucho",
+    "n": "Caucho reforzado",
     "t": "El caolín refuerza suelas, juntas, mangueras, correas y cubiertas de cables."
    },
    "en": {
@@ -624,7 +624,7 @@ window.COT_CATALOGO = {
    "l": "industria/adhesivos",
    "es": {
     "n": "Adhesivos y selladores",
-    "t": "El caolín actúa como carga y las arcillas modificadas evitan que el producto se descuelgue al aplicarlo."
+    "t": "El caolín actúa como relleno y las arcillas modificadas evitan que el producto escurra al aplicarlo."
    },
    "en": {
     "n": "Adhesives and sealants",
@@ -640,7 +640,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Grasas lubricantes de alta temperatura",
-    "t": "Las organoarcillas espesan grasas que no se funden y lubrican hornos, cadenas y maquinaria a más de 200 °C."
+    "t": "Las arcillas modificadas espesan grasas que no se funden y lubrican hornos, cadenas y maquinaria a más de 200 °C."
    },
    "en": {
     "n": "High-temperature lubricating greases",
@@ -655,7 +655,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Fundición a la cera perdida",
-    "t": "El caolín calcinado forma parte de las cáscaras cerámicas de los moldes de álabes de turbina, piezas médicas y joyas."
+    "t": "El caolín calcinado forma parte de los moldes cerámicos con los que se fabrican palas de turbinas de avión, prótesis y joyas."
    },
    "en": {
     "n": "Investment casting",
@@ -671,7 +671,7 @@ window.COT_CATALOGO = {
    "l": "industria/electrodos",
    "es": {
     "n": "Electrodos de soldadura",
-    "t": "El caolín y la bentonita forman parte del revestimiento de los electrodos: lo aglomeran y protegen el metal fundido."
+    "t": "El caolín y la bentonita forman parte del revestimiento de las varillas de soldar: lo mantienen unido y protegen el metal fundido."
    },
    "en": {
     "n": "Welding electrodes",
@@ -687,7 +687,7 @@ window.COT_CATALOGO = {
    "l": "industria/esmalte",
    "es": {
     "n": "Esmalte vitrificado sobre acero",
-    "t": "La arcilla mantiene en suspensión el esmalte de bañeras, hornos y cocinas antes de vitrificarlo sobre el metal."
+    "t": "La arcilla evita que el polvo de vidrio del esmalte de bañeras, hornos y cocinas se vaya al fondo antes de fundirlo sobre el metal."
    },
    "en": {
     "n": "Vitreous enamel on steel",
@@ -701,8 +701,8 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Mobiliario de horno y morteros refractarios",
-    "t": "Placas, soportes y morteros de arcilla refractaria sostienen y unen las piezas dentro de los hornos cerámicos."
+    "n": "Soportes y cementos para hornos",
+    "t": "Placas y soportes de arcilla refractaria sobre los que se colocan las piezas para cocerlas, y cementos con los que se unen los ladrillos de los hornos."
    },
    "en": {
     "n": "Kiln furniture and refractory mortars",
@@ -717,7 +717,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Pinturas para moldes de fundición",
-    "t": "Recubrimientos con talco en los moldes y machos para que el metal salga con una superficie lisa."
+    "t": "Una capa de pintura con talco sobre los moldes de arena hace que la pieza de metal salga con una superficie lisa."
    },
    "en": {
     "n": "Foundry mould coatings",
@@ -732,8 +732,8 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Abatanado y limpieza de la lana",
-    "t": "La tierra de Fuller, uno de los primeros productos de limpieza industrial, se usó durante siglos para desengrasar y abatanar los tejidos de lana."
+    "n": "Limpieza de la lana",
+    "t": "La tierra de Fuller, uno de los primeros productos de limpieza industrial, se usó durante siglos en los batanes para quitar la grasa a los tejidos de lana y darles cuerpo."
    },
    "en": {
     "n": "Fulling and cleaning wool",
@@ -748,7 +748,7 @@ window.COT_CATALOGO = {
    "l": "energia/sondeo",
    "es": {
     "n": "Lodos de perforación de petróleo y gas",
-    "t": "El lodo de bentonita enfría la broca, sube los detritos y sostiene las paredes del pozo."
+    "t": "El lodo de bentonita enfría la broca, sube los trozos de roca y sostiene las paredes del pozo."
    },
    "en": {
     "n": "Oil and gas drilling muds",
@@ -841,7 +841,7 @@ window.COT_CATALOGO = {
    "l": "energia/tierrasraras",
    "es": {
     "n": "Tierras raras de arcillas iónicas",
-    "t": "Las tierras raras pesadas de imanes de aerogeneradores y coches eléctricos proceden sobre todo de arcillas meteorizadas del sur de China, donde están adsorbidas."
+    "t": "Las tierras raras pesadas de los imanes de aerogeneradores y coches eléctricos proceden sobre todo de arcillas del sur de China, formadas al alterarse los granitos, en las que están pegadas a la superficie de las láminas."
    },
    "en": {
     "n": "Rare earths from ion-adsorption clays",
@@ -886,7 +886,7 @@ window.COT_CATALOGO = {
    ],
    "l": "energia/proppant",
    "es": {
-    "n": "Agentes de sostén para fracturación",
+    "n": "Esferas cerámicas para fracturar la roca",
     "t": "Esferas cerámicas fabricadas con caolín y bauxita mantienen abiertas las fracturas de los pozos de gas y petróleo."
    },
    "en": {
@@ -903,7 +903,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Lodos de perforación de base aceite",
-    "t": "Las organoarcillas espesan los lodos de aceite que se usan en pozos profundos y difíciles, donde el agua dañaría las rocas."
+    "t": "Las arcillas modificadas espesan los lodos de aceite que se usan en pozos profundos y difíciles, donde el agua dañaría las rocas."
    },
    "en": {
     "n": "Oil-based drilling muds",
@@ -919,7 +919,7 @@ window.COT_CATALOGO = {
    "l": "energia/cementacion",
    "es": {
     "n": "Cementación de pozos",
-    "t": "La bentonita aligera la lechada de cemento que fija la tubería en los pozos de petróleo, gas, agua y geotermia."
+    "t": "La bentonita aligera la mezcla de cemento y agua que fija la tubería en los pozos de petróleo, gas, agua y geotermia."
    },
    "en": {
     "n": "Well cementing",
@@ -933,7 +933,7 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Catalizadores ácidos para síntesis química",
+    "n": "Catalizadores para la industria química",
     "t": "La montmorillonita activada con ácido acelera muchas reacciones orgánicas y sustituye a ácidos más contaminantes."
    },
    "en": {
@@ -949,7 +949,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Arcillas pilareadas",
-    "t": "Arcillas con «pilares» de óxidos entre sus láminas, con poros a medida para catálisis y adsorción."
+    "t": "Arcillas con «pilares» de óxidos entre sus láminas, que dejan poros del tamaño deseado para acelerar reacciones o retener sustancias."
    },
    "en": {
     "n": "Pillared clays",
@@ -964,7 +964,7 @@ window.COT_CATALOGO = {
    "l": "industria/zeolitas",
    "es": {
     "n": "Zeolitas sintéticas a partir de caolín",
-    "t": "El metacaolín se transforma en zeolitas para detergentes, desecantes y tamices moleculares."
+    "t": "El caolín calcinado se transforma en zeolitas, cristales llenos de huecos que se usan en detergentes, para secar gases y para separar moléculas."
    },
    "en": {
     "n": "Synthetic zeolites from kaolin",
@@ -1026,8 +1026,8 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Aditivos reológicos",
-    "t": "Las organoarcillas controlan la viscosidad de pinturas, tintas, cosméticos y fluidos industriales."
+    "n": "Espesantes industriales",
+    "t": "Las arcillas modificadas controlan lo espesos que son las pinturas, tintas, cosméticos y líquidos industriales."
    },
    "en": {
     "n": "Rheological additives",
@@ -1042,8 +1042,8 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Soportes y aglomerantes de catalizadores",
-    "t": "Caolín y bentonita dan forma y resistencia a los gránulos y extrudidos de muchos catalizadores industriales."
+    "n": "Gránulos de catalizadores",
+    "t": "Caolín y bentonita dan forma y resistencia a los gránulos y piezas de muchos catalizadores industriales."
    },
    "en": {
     "n": "Catalyst supports and binders",
@@ -1057,8 +1057,8 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Ácidos grasos dímeros",
-    "t": "La montmorillonita cataliza la unión de ácidos grasos vegetales en dímeros, base de resinas de poliamida, tintas y adhesivos."
+    "n": "Resinas a partir de aceites vegetales",
+    "t": "La montmorillonita une de dos en dos las moléculas grasas de los aceites vegetales; con ellas se fabrican resinas para tintas y adhesivos."
    },
    "en": {
     "n": "Dimer fatty acids",
@@ -1073,7 +1073,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Purificación de benceno y xilenos",
-    "t": "Las arcillas activadas con ácido eliminan impurezas de las corrientes aromáticas de las refinerías antes de fabricar plásticos y fibras."
+    "t": "Las arcillas activadas con ácido eliminan impurezas del benceno y otros productos de refinería con los que se fabrican plásticos y fibras."
    },
    "en": {
     "n": "Purifying benzene and xylenes",
@@ -1087,11 +1087,11 @@ window.COT_CATALOGO = {
    ],
    "l": "materiales/nanocompuesto",
    "es": {
-    "n": "Nanocompuestos polímero-arcilla",
-    "t": "Pocas unidades por ciento de nanoláminas hacen los plásticos más rígidos, ligeros y resistentes al calor."
+    "n": "Plásticos reforzados con arcilla",
+    "t": "Un pequeño porcentaje de láminas de arcilla hace los plásticos más rígidos, ligeros y resistentes al calor."
    },
    "en": {
-    "n": "Polymer-clay nanocomposites",
+    "n": "Clay-reinforced plastics",
     "t": "A few per cent of nanoplatelets make plastics stiffer, lighter and more heat-resistant."
    }
   },
@@ -1133,11 +1133,11 @@ window.COT_CATALOGO = {
    ],
    "l": "materiales/bionano",
    "es": {
-    "n": "Bionanocompuestos",
+    "n": "Bioplásticos reforzados",
     "t": "Arcillas combinadas con polímeros naturales (almidón, quitosano, gelatina) para bioplásticos y materiales sostenibles."
    },
    "en": {
-    "n": "Bionanocomposites",
+    "n": "Reinforced bioplastics",
     "t": "Clays combined with natural polymers (starch, chitosan, gelatin) for bioplastics and sustainable materials."
    }
   },
@@ -1164,8 +1164,8 @@ window.COT_CATALOGO = {
    ],
    "l": "industria/anticorrosion",
    "es": {
-    "n": "Recubrimientos anticorrosión inteligentes",
-    "t": "Nanotubos de halloysita liberan inhibidor de corrosión cuando la pintura se raya."
+    "n": "Pinturas antióxido que se reparan solas",
+    "t": "Nanotubos de halloysita liberan un producto antióxido cuando la pintura se raya."
    },
    "en": {
     "n": "Smart anti-corrosion coatings",
@@ -1212,8 +1212,8 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Fotocatalizadores con arcilla",
-    "t": "Arcillas que soportan nanopartículas de óxido de titanio para degradar contaminantes con luz."
+    "n": "Materiales que eliminan contaminantes con la luz",
+    "t": "Arcillas con diminutas partículas de óxido de titanio que, con la luz, destruyen contaminantes."
    },
    "en": {
     "n": "Clay-supported photocatalysts",
@@ -1243,7 +1243,7 @@ window.COT_CATALOGO = {
    ],
    "l": "hogar/papel",
    "es": {
-    "n": "Papel estucado de revistas y libros",
+    "n": "Papel cuché de revistas y libros",
     "t": "Una capa de caolín da brillo, blancura y una superficie lisa donde la tinta no se corre."
    },
    "en": {
@@ -1259,7 +1259,7 @@ window.COT_CATALOGO = {
    ],
    "l": "industria/papel",
    "es": {
-    "n": "Carga del papel",
+    "n": "Relleno del papel",
     "t": "El caolín y el talco rellenan los huecos entre las fibras, abaratan el papel y mejoran su opacidad."
    },
    "en": {
@@ -1290,7 +1290,7 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Papel autocopiativo",
+    "n": "Papel autocopiativo (copias sin papel carbón)",
     "t": "La arcilla activada con ácido revela el color de las microcápsulas al escribir: copias sin papel carbón."
    },
    "en": {
@@ -1340,7 +1340,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Tintas de imprenta",
-    "t": "El caolín y las organoarcillas ajustan el cuerpo de la tinta y su secado sobre el papel."
+    "t": "El caolín y las arcillas modificadas ajustan la consistencia de la tinta y su secado sobre el papel."
    },
    "en": {
     "n": "Printing inks",
@@ -1370,7 +1370,7 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Cartón estucado para envases",
+    "n": "Cartón de cara blanca para envases",
     "t": "Una capa de caolín da a las cajas de cartón una cara blanca y lisa para imprimir."
    },
    "en": {
@@ -1385,8 +1385,8 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Retención y control de impurezas en papeleras",
-    "t": "La bentonita ayuda a retener las fibras y cargas en la máquina y atrapa las sustancias pegajosas del papel reciclado."
+    "n": "Limpieza en las fábricas de papel",
+    "t": "La bentonita ayuda a retener las fibras y rellenos en la máquina y atrapa las sustancias pegajosas del papel reciclado."
    },
    "en": {
     "n": "Retention and contaminant control in paper mills",
@@ -1479,7 +1479,7 @@ window.COT_CATALOGO = {
    "l": "ambiente/piensos",
    "es": {
     "n": "Piensos para ganadería",
-    "t": "Aglomeran los gránulos de pienso y retienen micotoxinas de los cereales."
+    "t": "Mantienen unidos los gránulos de pienso y retienen las toxinas que producen los hongos en los cereales."
    },
    "en": {
     "n": "Animal feed",
@@ -1494,7 +1494,7 @@ window.COT_CATALOGO = {
    ],
    "l": "ambiente/piensos",
    "es": {
-    "n": "Captadores de micotoxinas",
+    "n": "Retención de toxinas de hongos en piensos",
     "t": "Aditivos autorizados que reducen la absorción de toxinas de hongos en el intestino de los animales."
    },
    "en": {
@@ -1527,7 +1527,7 @@ window.COT_CATALOGO = {
    "l": "ambiente/abonos",
    "es": {
     "n": "Fertilizantes de liberación lenta",
-    "t": "Arcillas como soporte o recubrimiento de abonos para que los nutrientes no se pierdan por lavado."
+    "t": "Arcillas que envuelven o acompañan a los abonos para que la lluvia no arrastre los nutrientes."
    },
    "en": {
     "n": "Slow-release fertilisers",
@@ -1633,7 +1633,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Granulado de abonos",
-    "t": "La bentonita actúa como aglomerante para fabricar abonos en gránulos que no se deshacen ni hacen polvo."
+    "t": "La bentonita une el polvo de abono en gránulos que no se deshacen ni hacen polvo."
    },
    "en": {
     "n": "Fertiliser granulation",
@@ -1651,7 +1651,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Polvos y soportes de insecticidas",
-    "t": "Caolín, talco y tierras de Fuller sirven de soporte y diluyente para repartir bien los plaguicidas en polvo."
+    "t": "Caolín, talco y tierras de Fuller se mezclan con los plaguicidas en polvo para repartirlos bien."
    },
    "en": {
     "n": "Insecticide dusts and carriers",
@@ -1667,7 +1667,7 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Antiapelmazantes de abonos y piensos",
+    "n": "Abonos y piensos que no se apelmazan",
     "t": "Una fina capa de arcilla evita que los gránulos de abono o pienso se peguen y formen terrones."
    },
    "en": {
@@ -1684,7 +1684,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Abonos líquidos en suspensión",
-    "t": "La atapulgita mantiene en suspensión los nutrientes de los abonos líquidos para que no se depositen en el fondo del depósito."
+    "t": "La atapulgita (palygorskita) mantiene mezclados los nutrientes de los abonos líquidos para que no se depositen en el fondo del depósito."
    },
    "en": {
     "n": "Liquid suspension fertilisers",
@@ -1701,7 +1701,7 @@ window.COT_CATALOGO = {
    "l": "salud/antidiarreico",
    "es": {
     "n": "Antidiarreicos",
-    "t": "Las arcillas recubren la mucosa intestinal y retienen agua, toxinas y microorganismos."
+    "t": "Las arcillas recubren la pared del intestino y retienen agua, toxinas y microbios."
    },
    "en": {
     "n": "Antidiarrhoeals",
@@ -1717,7 +1717,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Protectores de la mucosa gástrica",
-    "t": "Suspensiones de arcilla que forman una capa protectora frente a la acidez."
+    "t": "Jarabes de arcilla que forman una capa protectora en el estómago frente a la acidez."
    },
    "en": {
     "n": "Gastric mucosa protectors",
@@ -1731,7 +1731,7 @@ window.COT_CATALOGO = {
    ],
    "l": "salud/hemostatico",
    "es": {
-    "n": "Apósitos hemostáticos",
+    "n": "Gasas que detienen hemorragias",
     "t": "El caolín activa la coagulación y detiene hemorragias graves."
    },
    "en": {
@@ -1747,8 +1747,8 @@ window.COT_CATALOGO = {
    ],
    "l": "salud/excipientes",
    "es": {
-    "n": "Excipientes de comprimidos",
-    "t": "El talco y el caolín facilitan la fabricación de pastillas y su disgregación."
+    "n": "Fabricación de pastillas",
+    "t": "El talco y el caolín facilitan la fabricación de pastillas y que se deshagan al tomarlas."
    },
    "en": {
     "n": "Tablet excipients",
@@ -1763,7 +1763,7 @@ window.COT_CATALOGO = {
    ],
    "l": "salud/excipientes",
    "es": {
-    "n": "Suspensiones, geles y pomadas",
+    "n": "Jarabes, geles y pomadas",
     "t": "Las esmectitas espesan y estabilizan jarabes, geles y cremas medicinales."
    },
    "en": {
@@ -1795,8 +1795,8 @@ window.COT_CATALOGO = {
    ],
    "l": "salud/biotinta",
    "es": {
-    "n": "Biotintas e ingeniería de tejidos",
-    "t": "Nanoarcillas que permiten imprimir en 3D andamios para hueso y otros tejidos."
+    "n": "Tintas para imprimir tejidos en 3D",
+    "t": "Arcillas que permiten imprimir en 3D estructuras que sirven de soporte para regenerar hueso y otros tejidos."
    },
    "en": {
     "n": "Bioinks and tissue engineering",
@@ -1811,7 +1811,7 @@ window.COT_CATALOGO = {
    ],
    "l": "salud/peloide",
    "es": {
-    "n": "Peloterapia",
+    "n": "Barros de balneario",
     "t": "Barros termales que retienen el calor y se aplican en balnearios para dolencias musculares y articulares."
    },
    "en": {
@@ -1827,7 +1827,7 @@ window.COT_CATALOGO = {
    "l": "salud/intoxicaciones",
    "es": {
     "n": "Tratamiento de intoxicaciones",
-    "t": "La bentonita y la tierra de Fuller adsorben algunos tóxicos en el estómago; se han usado frente al herbicida paraquat."
+    "t": "La bentonita y la tierra de Fuller retienen algunos tóxicos en el estómago; se han usado frente al herbicida paraquat."
    },
    "en": {
     "n": "Treating poisonings",
@@ -1842,8 +1842,8 @@ window.COT_CATALOGO = {
    ],
    "l": "salud/dermatologicos",
    "es": {
-    "n": "Protectores dermatológicos",
-    "t": "Polvos y pastas de arcilla que absorben exudados y protegen la piel irritada."
+    "n": "Protectores de la piel",
+    "t": "Polvos y pastas de arcilla que absorben la humedad y protegen la piel irritada."
    },
    "en": {
     "n": "Dermatological protectors",
@@ -1923,7 +1923,7 @@ window.COT_CATALOGO = {
    "l": "hogar/cosmetica",
    "es": {
     "n": "Polvos y maquillaje",
-    "t": "El talco da tacto sedoso y el caolín matifica y fija."
+    "t": "El talco da tacto sedoso y el caolín quita brillos y fija el maquillaje."
    },
    "en": {
     "n": "Powders and make-up",
@@ -1955,7 +1955,7 @@ window.COT_CATALOGO = {
    "l": "salud/champus",
    "es": {
     "n": "Cremas, lociones y champús",
-    "t": "Las arcillas espesan, estabilizan emulsiones y suavizan la textura."
+    "t": "Las arcillas espesan, mantienen mezclados el agua y el aceite y suavizan la textura."
    },
    "en": {
     "n": "Creams, lotions and shampoos",
@@ -2001,7 +2001,7 @@ window.COT_CATALOGO = {
    "l": "ambiente/vertedero",
    "es": {
     "n": "Sellado de vertederos",
-    "t": "Capas de bentonita impiden que los lixiviados lleguen a las aguas subterráneas."
+    "t": "Capas de bentonita impiden que los líquidos que escurren de la basura lleguen a las aguas subterráneas."
    },
    "en": {
     "n": "Landfill liners",
@@ -2015,8 +2015,8 @@ window.COT_CATALOGO = {
    ],
    "l": "ambiente/vertedero",
    "es": {
-    "n": "Láminas geosintéticas de bentonita",
-    "t": "Mantas de bentonita entre geotextiles que impermeabilizan balsas, canales y cubiertas."
+    "n": "Mantas de bentonita",
+    "t": "Bentonita entre dos telas sintéticas que se extiende como una alfombra e impermeabiliza balsas, canales y cubiertas."
    },
    "en": {
     "n": "Geosynthetic clay liners",
@@ -2047,7 +2047,7 @@ window.COT_CATALOGO = {
    ],
    "l": "ambiente/agua",
    "es": {
-    "n": "Organoarcillas para contaminantes orgánicos",
+    "n": "Arcillas que atrapan aceites y disolventes",
     "t": "Arcillas modificadas que atrapan aceites, disolventes y plaguicidas del agua."
    },
    "en": {
@@ -2096,7 +2096,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Captura de CO₂ con arcillas modificadas",
-    "t": "Arcillas con aminas que adsorben CO₂ de gases industriales (en investigación)."
+    "t": "Arcillas tratadas que retienen el CO₂ de los humos industriales (en investigación)."
    },
    "en": {
     "n": "CO₂ capture with modified clays",
@@ -2111,8 +2111,8 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Eliminación de fármacos y contaminantes emergentes",
-    "t": "Arcillas adsorbentes que retiran antibióticos y otros residuos farmacéuticos del agua (en investigación)."
+    "n": "Eliminación de restos de medicamentos del agua",
+    "t": "Arcillas que retienen antibióticos y otros residuos farmacéuticos del agua (en investigación)."
    },
    "en": {
     "n": "Removing pharmaceuticals and emerging pollutants",
@@ -2144,7 +2144,7 @@ window.COT_CATALOGO = {
    "l": "ambiente/escombrera",
    "es": {
     "n": "Cubiertas de escombreras mineras",
-    "t": "Capas de arcilla compactada limitan la entrada de oxígeno y agua y evitan el drenaje ácido de las minas."
+    "t": "Capas de arcilla compactada limitan la entrada de oxígeno y agua y evitan las aguas ácidas de las minas."
    },
    "en": {
     "n": "Covers for mine tailings",
@@ -2175,7 +2175,7 @@ window.COT_CATALOGO = {
    "l": "ingenieria/tuneladora",
    "es": {
     "n": "Tuneladoras de lodo",
-    "t": "La bentonita sostiene el frente de excavación bajo ciudades y ríos y transporta el terreno."
+    "t": "La bentonita sostiene el terreno que se excava bajo ciudades y ríos y saca la tierra excavada."
    },
    "en": {
     "n": "Slurry tunnel boring machines",
@@ -2189,7 +2189,7 @@ window.COT_CATALOGO = {
    ],
    "l": "ingenieria/pantalla",
    "es": {
-    "n": "Pantallas de cimentación",
+    "n": "Muros pantalla",
     "t": "Zanjas llenas de lodo de bentonita permiten construir muros enterrados para sótanos y aparcamientos."
    },
    "en": {
@@ -2205,7 +2205,7 @@ window.COT_CATALOGO = {
    "l": "ingenieria/pantalla",
    "es": {
     "n": "Pilotes perforados",
-    "t": "El lodo de bentonita mantiene abierta la perforación hasta que se hormigona el pilote."
+    "t": "El lodo de bentonita mantiene abierta la perforación hasta que se rellena de hormigón."
    },
    "en": {
     "n": "Bored piles",
@@ -2237,7 +2237,7 @@ window.COT_CATALOGO = {
    "l": "ingenieria/presa",
    "es": {
     "n": "Núcleos de arcilla de presas",
-    "t": "Las presas de materiales sueltos tienen un núcleo de arcilla compactada que impide el paso del agua."
+    "t": "Muchas presas de tierra y roca tienen un núcleo de arcilla compactada que impide el paso del agua."
    },
    "en": {
     "n": "Clay cores of dams",
@@ -2266,8 +2266,8 @@ window.COT_CATALOGO = {
    ],
    "l": "energia/sellado",
    "es": {
-    "n": "Sellado de sondeos",
-    "t": "Pastillas de bentonita sellan pozos abandonados para que no comuniquen acuíferos."
+    "n": "Sellado de pozos abandonados",
+    "t": "Pastillas de bentonita sellan los pozos abandonados para que no mezclen aguas subterráneas de distintas capas."
    },
    "en": {
     "n": "Sealing boreholes",
@@ -2329,7 +2329,7 @@ window.COT_CATALOGO = {
    "l": "materiales/fibravidrio",
    "es": {
     "n": "Placas de circuito impreso",
-    "t": "Su base es tejido de fibra de vidrio, fabricado con caolín, impregnado de resina."
+    "t": "Su base es un tejido de fibra de vidrio, fabricada con caolín, empapado en resina."
    },
    "en": {
     "n": "Printed circuit boards",
@@ -2359,7 +2359,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Imanes de tierras raras",
-    "t": "Los motores de coches eléctricos y aerogeneradores usan tierras raras pesadas extraídas de arcillas iónicas."
+    "t": "Los motores de coches eléctricos y aerogeneradores usan tierras raras pesadas extraídas de arcillas del sur de China."
    },
    "en": {
     "n": "Rare-earth magnets",
@@ -2388,7 +2388,7 @@ window.COT_CATALOGO = {
    ],
    "l": "materiales/sensores",
    "es": {
-    "n": "Sensores y electrodos modificados",
+    "n": "Sensores con arcilla",
     "t": "Electrodos recubiertos de arcilla para detectar contaminantes y biomoléculas (en investigación)."
    },
    "en": {
@@ -2403,7 +2403,7 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Electrolitos y separadores de baterías",
+    "n": "Baterías más seguras",
     "t": "Arcillas que mejoran la conducción de iones y la seguridad de baterías de litio (en investigación)."
    },
    "en": {
@@ -2419,7 +2419,7 @@ window.COT_CATALOGO = {
    ],
    "l": null,
    "es": {
-    "n": "Materiales luminiscentes híbridos",
+    "n": "Materiales que emiten luz",
     "t": "Colorantes insertados en arcillas que emiten luz y resisten mejor la degradación (en investigación)."
    },
    "en": {
@@ -2728,7 +2728,7 @@ window.COT_CATALOGO = {
    "l": "ciencia/petroleo",
    "es": {
     "n": "Exploración de petróleo y gas",
-    "t": "El paso de esmectita a illita y la cristalinidad de la illita indican la temperatura máxima alcanzada por las rocas."
+    "t": "El paso de esmectita a illita indica la temperatura máxima que alcanzaron las rocas y si pudieron generar petróleo o gas."
    },
    "en": {
     "n": "Oil and gas exploration",
@@ -2745,7 +2745,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Prospección de yacimientos metálicos",
-    "t": "Los halos de alteración arcillosa guían la búsqueda de cobre, oro y otros metales."
+    "t": "Las zonas de roca transformada en arcilla que rodean los yacimientos guían la búsqueda de cobre, oro y otros metales."
    },
    "en": {
     "n": "Prospecting for metal ores",
@@ -2794,7 +2794,7 @@ window.COT_CATALOGO = {
    "l": "ciencia/forense",
    "es": {
     "n": "Geología forense",
-    "t": "La mineralogía de las arcillas de un suelo puede vincular a una persona u objeto con un lugar."
+    "t": "La mezcla de arcillas de un suelo puede relacionar a una persona o un objeto con un lugar."
    },
    "en": {
     "n": "Forensic geology",
@@ -2808,8 +2808,8 @@ window.COT_CATALOGO = {
    ],
    "l": "ciencia/referencia",
    "es": {
-    "n": "Materiales de referencia",
-    "t": "Caolinitas y montmorillonitas patrón permiten comparar resultados de laboratorios de todo el mundo."
+    "n": "Arcillas de referencia",
+    "t": "Caolinitas y montmorillonitas de composición bien conocida permiten comparar resultados de laboratorios de todo el mundo."
    },
    "en": {
     "n": "Reference materials",
@@ -2825,7 +2825,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Datación de cerámicas arqueológicas",
-    "t": "La termoluminiscencia de los minerales de la arcilla cocida indica cuándo se coció la pieza."
+    "t": "La luz que emiten los minerales de una cerámica al calentarla (termoluminiscencia) indica cuándo se coció la pieza."
    },
    "en": {
     "n": "Dating archaeological ceramics",
