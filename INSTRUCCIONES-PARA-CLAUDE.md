@@ -71,6 +71,16 @@ En la raíz están `index.html`, `sw.js`, `404.html`, `.htaccess` (redirecciones
 **Ganador de un premio**
 - En `palmares.js`, añade `["AÑO","Nombre"]` al principio de la lista `l` de ese premio.
 
+**Distinción, premio o beca internacional de un socio (AIPEA, CMS, ECGA…)**
+1. En `sea.js`, en `SEA.internacional`, añade una línea `{"es":"…","en":"…"}` a la lista `it` del bloque que corresponda:
+   - cargos, medallas y premios Bradley de la AIPEA → bloque «Asociación Internacional para el Estudio de las Arcillas (AIPEA)»;
+   - becas de viaje o de investigación y premios a estudiantes o jóvenes (ECCS) → bloque «Becas y premios de la AIPEA a jóvenes socios», por orden de fecha, de la más reciente a la más antigua;
+   - si no encaja en ninguno, en el bloque más parecido; no crees bloques nuevos sin que te lo pidan.
+2. Formato de la línea: nombre, centro si se conoce, qué recibió, congreso o año. Ejemplo: «Becas de viaje de la AIPEA para la XVII International Clay Conference (Estambul, 2022): Adrián Lorenzo Hernández y Andrea García-Vicente.»
+3. Si es una distinción mayor (medalla, premio Bradley, Bailey, Pioneer…), añádela también en `SEA.distinciones` de `sea.js`: `{a:"AÑO",n:"Nombre",p:"Nombre del premio"}`.
+4. Si hay una noticia de ese congreso en `noticias.js`, añade allí una frase con el mismo dato.
+5. Pon solo lo que diga una fuente fiable (boletín de la AIPEA, aipea.org, *Elements*, la propia SEA). Ante la duda, no lo pongas.
+
 **Imágenes (galería, Junta, SEM/TEM, muestras de mano, microfotografías)**
 1. Formato WebP, en dos tamaños, en la subcarpeta que toque de `imagenes/` (`fotos`, `sea`, `sem`, `mano` o `micro`):
    - `imagenes/CARPETA/NOMBRE.webp`: lado mayor 1400 px, calidad 82;
