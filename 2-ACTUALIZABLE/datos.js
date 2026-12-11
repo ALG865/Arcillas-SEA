@@ -233,7 +233,7 @@ window.MINERALES = [
    t:"Hermana de la sepiolita, con cintas más estrechas (cinco posiciones octaédricas por fórmula, frente a ocho) y canales más pequeños; contiene más aluminio. El nombre «atapulgita», muy usado en la industria, es un sinónimo desacreditado. Los mayas la mezclaron con índigo y la calentaron: el colorante entró en los canales y creó el azul maya, un pigmento que resiste siglos. En España hay yacimientos en Bercimuel (Segovia) y Torrejón el Rubio (Cáceres)."},
   en:{n:"Palygorskite",r:"The fibre behind Maya blue.",
    t:"Sepiolite’s sister, with narrower ribbons (five octahedral sites per formula, against eight) and smaller channels; it contains more aluminium. The name “attapulgite”, widely used in industry, is a discredited synonym. The Maya mixed it with indigo and heated it: the dye entered the channels and created Maya blue, a pigment that has lasted for centuries. In Spain there are deposits at Bercimuel (Segovia) and Torrejón el Rubio (Cáceres)."},
-  espana:["bercimuel","torrejonrubio"]}
+  espana:["bercimuel","torrejonrubio","lebrija"]}
 ];
 
 window.APLICACIONES = [
