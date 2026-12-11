@@ -1473,22 +1473,6 @@ window.COT_CATALOGO = {
   {
    "s": "ali",
    "m": [
-    "montmorillonita",
-    "caolinita"
-   ],
-   "l": null,
-   "es": {
-    "n": "Aditivos alimentarios E558 y E559",
-    "t": "La bentonita y el caolín figuran como aditivos con los códigos E558 y E559, sobre todo como clarificantes y antiapelmazantes."
-   },
-   "en": {
-    "n": "Food additives E558 and E559",
-    "t": "Bentonite and kaolin are listed as additives under the codes E558 and E559, mainly as fining and anti-caking agents."
-   }
-  },
-  {
-   "s": "ali",
-   "m": [
     "talco"
    ],
    "l": null,

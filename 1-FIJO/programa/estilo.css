@@ -659,13 +659,13 @@ details.aport .destacados{margin:.6rem 0 .4rem;font-size:var(--f-s)}
 .cot-pasoobj button{border:1px solid var(--sepiolita2);background:#fff;border-radius:999px;padding:.35rem .9rem;font:inherit;font-size:var(--f-s);cursor:pointer;color:var(--tinta)}
 .cot-pasoobj button:disabled{opacity:.35;cursor:default}
 .cot-bloque{margin-top:3rem;scroll-margin-top:12rem}
-.cot-cifras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin-top:1rem}
+.cot-cifras{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.6rem;margin-top:.8rem}
 .cot-cifra{display:grid;border:0;padding:0;background:none;cursor:pointer;font:inherit;perspective:900px;text-align:center;min-width:0}
-.cot-cifra .cara,.cot-cifra .dorso{grid-area:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3rem;min-height:9.5rem;padding:1rem 1.1rem;border-radius:12px;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .5s;min-width:0;overflow-wrap:break-word}
+.cot-cifra .cara,.cot-cifra .dorso{grid-area:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3rem;min-height:7.2rem;padding:.6rem .55rem;border-radius:10px;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .5s;min-width:0;overflow-wrap:break-word}
 .cot-cifra .cara{background:var(--terracota);color:#fff}
-.cot-cifra .cara b{font-size:2rem;font-weight:600;line-height:1.1}
+.cot-cifra .cara b{font-size:1.25rem;font-weight:600;line-height:1.15;overflow-wrap:anywhere}.cot-cifra .cara i{font-style:normal;font-size:var(--f-xs);background:rgba(255,255,255,.2);border-radius:999px;padding:.05rem .45rem}
 .cot-cifra .cara span{font-size:var(--f-xs);opacity:.85}
-.cot-cifra .dorso{background:#fff;border:1px solid var(--sepiolita2);color:var(--tinta);font-size:var(--f-s);line-height:1.4;transform:rotateY(180deg)}
+.cot-cifra .dorso{background:#fff;border:1px solid var(--sepiolita2);color:var(--tinta);font-size:var(--f-xs);line-height:1.35;transform:rotateY(180deg)}
 .cot-cifra.girada .cara{transform:rotateY(180deg)}.cot-cifra.girada .dorso{transform:rotateY(360deg)}
 .cot-dia{list-style:none;margin:1rem 0 0;padding:0 0 0 1.2rem;border-left:3px solid var(--sepiolita2)}
 .cot-dia li{position:relative;display:grid;grid-template-columns:4.2rem minmax(0,1fr);gap:.8rem;padding:.55rem 0}
@@ -689,7 +689,9 @@ details.aport .destacados{margin:.6rem 0 .4rem;font-size:var(--f-s)}
 .cot-aviso a{display:inline-block;background:#f3e6dc;border-radius:999px;padding:.5rem 1rem;font-weight:500;text-decoration:none;color:var(--terracota2)}
 .cot-aviso a:hover{background:var(--sepiolita)}
 @media (max-width:1100px){.cot-escenas{grid-template-columns:repeat(4,minmax(0,1fr))}.cot-escenas button{flex-direction:row;justify-content:flex-start;text-align:left;padding:.45rem .5rem}.cot-escenas button svg{width:26px;height:26px}}
-@media (max-width:900px){.cot-panel,.cot-portada .envoltorio{grid-template-columns:1fr}.cot-cifras{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:1100px){.cot-cifras{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:900px){.cot-panel,.cot-portada .envoltorio{grid-template-columns:1fr}}
+@media (max-width:560px){.cot-cifras{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.cot-escenas{top:3.6rem;display:flex;overflow-x:auto;scrollbar-width:thin;margin-left:-1rem;margin-right:-1rem;padding:.45rem 1rem}.cot-escenas button{flex:0 0 auto;width:auto;max-width:12rem;white-space:nowrap;padding:.4rem .75rem;overflow-wrap:normal}.cot-escenas button svg{display:none}.cot-cifras{grid-template-columns:1fr}.cot-porarcilla{grid-template-columns:1fr}}
 @media (max-width:560px){.cot-portada-iconos svg{width:44px;height:44px}}
 

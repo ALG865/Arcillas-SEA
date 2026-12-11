@@ -109,6 +109,43 @@ window.COTIDIANAS = {
      },
      "dib": "<g filter=\"url(#renergiash)\"><ellipse cx=\"722\" cy=\"201\" rx=\"30\" ry=\"2.5\" fill=\"rgba(40,30,20,.28)\" filter=\"url(#dBl)\"/><path d=\"M640 200L660 214H680L692 224H732L744 214H764L780 200Z\" fill=\"url(#renergiacbb79a)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M660 214H764M680 224H744\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><path d=\"M640 200L660 214L680 214L692 224\" fill=\"none\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><rect x=\"700\" y=\"170\" width=\"44\" height=\"30\" fill=\"url(#renergiae2ddd4)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M700 170l22-12 22 12\" fill=\"none\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><rect x=\"706\" y=\"178\" width=\"10\" height=\"8\" fill=\"url(#dVid)\" stroke=\"rgba(45,35,25,.45)\" stroke-width=\".8\" stroke-linejoin=\"round\"/><path d=\"M709 183L711.5 181H713.5L708.0 183Z\" fill=\"#fff\" opacity=\".45\"/><rect x=\"704.5\" y=\"186\" width=\"13\" height=\"2.4\" fill=\"#e7e2d8\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><rect x=\"724\" y=\"178\" width=\"10\" height=\"8\" fill=\"url(#dVid)\" stroke=\"rgba(45,35,25,.45)\" stroke-width=\".8\" stroke-linejoin=\"round\"/><path d=\"M727 183L729.5 181H731.5L726.0 183Z\" fill=\"#fff\" opacity=\".45\"/><rect x=\"722.5\" y=\"186\" width=\"13\" height=\"2.4\" fill=\"#e7e2d8\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><rect x=\"716\" y=\"188\" width=\"8\" height=\"12\" fill=\"#9a8f80\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><path d=\"M696 214h22l4-6h-14z\" fill=\"url(#dAmar)\" stroke=\"rgba(45,35,25,.45)\" stroke-width=\".8\" stroke-linejoin=\"round\"/><circle cx=\"702\" cy=\"216\" r=\"3\" fill=\"url(#dGoma)\" stroke=\"rgba(45,35,25,.45)\" stroke-width=\".8\" stroke-linejoin=\"round\"/><circle cx=\"702\" cy=\"216\" r=\"1.6500000000000001\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.45)\" stroke-width=\".8\" stroke-linejoin=\"round\"/><path d=\"M702 216L703.5 216.0\" stroke=\"#7d848a\" stroke-width=\"1.2\"/><path d=\"M702 216L702.8 217.3\" stroke=\"#7d848a\" stroke-width=\"1.2\"/><path d=\"M702 216L701.2 217.3\" stroke=\"#7d848a\" stroke-width=\"1.2\"/><path d=\"M702 216L700.5 216.0\" stroke=\"#7d848a\" stroke-width=\"1.2\"/><path d=\"M702 216L701.2 214.7\" stroke=\"#7d848a\" stroke-width=\"1.2\"/><path d=\"M702 216L702.8 214.7\" stroke=\"#7d848a\" stroke-width=\"1.2\"/><circle cx=\"702\" cy=\"216\" r=\"0.44999999999999996\" fill=\"#5d646a\"/><circle cx=\"714\" cy=\"216\" r=\"3\" fill=\"url(#dGoma)\" stroke=\"rgba(45,35,25,.45)\" stroke-width=\".8\" stroke-linejoin=\"round\"/><circle cx=\"714\" cy=\"216\" r=\"1.6500000000000001\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.45)\" stroke-width=\".8\" stroke-linejoin=\"round\"/><path d=\"M714 216L715.5 216.0\" stroke=\"#7d848a\" stroke-width=\"1.2\"/><path d=\"M714 216L714.8 217.3\" stroke=\"#7d848a\" stroke-width=\"1.2\"/><path d=\"M714 216L713.2 217.3\" stroke=\"#7d848a\" stroke-width=\"1.2\"/><path d=\"M714 216L712.5 216.0\" stroke=\"#7d848a\" stroke-width=\"1.2\"/><path d=\"M714 216L713.2 214.7\" stroke=\"#7d848a\" stroke-width=\"1.2\"/><path d=\"M714 216L714.8 214.7\" stroke=\"#7d848a\" stroke-width=\"1.2\"/><circle cx=\"714\" cy=\"216\" r=\"0.44999999999999996\" fill=\"#5d646a\"/><path d=\"M744 196L776 178\" stroke=\"#6f767c\" stroke-width=\"3\"/><path d=\"M744 196L776 178\" stroke=\"#c9b48e\" stroke-width=\"1.4\" stroke-dasharray=\"3 2\"/><path d=\"M770 180l10 8\" stroke=\"#6f767c\" stroke-width=\"1.5\"/><path d=\"M772 196q8-12 20 0Z\" fill=\"#d8c9ad\" stroke=\"rgba(45,35,25,.45)\" stroke-width=\".8\" stroke-linejoin=\"round\"/></g>"
     }
+   ],
+   "cifras": [
+    {
+     "v": "≈ 1 Mt",
+     "es": "Toneladas de CO₂ que se inyectan cada año en Sleipner (mar del Norte) desde 1996, bajo una capa de arcillas que hace de tapa.",
+     "en": "Tonnes of CO₂ injected every year at Sleipner (North Sea) since 1996, beneath a clay layer that acts as a lid.",
+     "en_v": "About 1 Mt"
+    },
+    {
+     "v": "≈ 1000 m",
+     "es": "Profundidad bajo el fondo marino a la que se guarda el CO₂ de Sleipner.",
+     "en": "Depth below the sea floor at which the Sleipner CO₂ is stored.",
+     "en_v": "≈ 1,000 m"
+    },
+    {
+     "v": "≈ 70 µm",
+     "es": "Tamaño medio de las microesferas de catalizador de refinería hechas con caolín.",
+     "en": "Average size of the refinery catalyst microspheres made from kaolin."
+    },
+    {
+     "v": "Miles",
+     "es": "Veces que cada microesfera de catalizador circula entre el reactor y el regenerador de una refinería.",
+     "en": "Times each catalyst microsphere circulates between a refinery's reactor and regenerator.",
+     "en_v": "Thousands"
+    },
+    {
+     "v": "80–120",
+     "es": "Miliequivalentes de cationes por 100 g que puede intercambiar la montmorillonita; la caolinita, solo 3–15.",
+     "en": "Milliequivalents of cations per 100 g that montmorillonite can exchange; kaolinite only 3–15.",
+     "m": "montmorillonita"
+    },
+    {
+     "v": "60–120 °C",
+     "es": "Temperatura a la que la esmectita enterrada se transforma en illita: una pista para buscar petróleo.",
+     "en": "Temperature at which buried smectite turns into illite: a clue in the search for oil.",
+     "m": "illita"
+    }
    ]
   },
   {
@@ -266,6 +303,41 @@ window.COTIDIANAS = {
      },
      "dib": "<g filter=\"url(#rindustriash)\"><g transform=\"translate(270.17 117.13) scale(0.6580)\"><rect x=\"435.0\" y=\"365.0\" width=\"320\" height=\"50\" fill=\"url(#rindustria9aa0a5)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><rect x=\"435.0\" y=\"345.0\" width=\"320\" height=\"20\" fill=\"url(#rindustriacfd8de)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><rect x=\"455.0\" y=\"351.0\" width=\"22\" height=\"7\" rx=\"3.5\" fill=\"url(#rindustriae6ddd0)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><rect x=\"497.0\" y=\"351.0\" width=\"22\" height=\"7\" rx=\"3.5\" fill=\"url(#rindustriae6ddd0)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><rect x=\"545.0\" y=\"351.0\" width=\"22\" height=\"7\" rx=\"3.5\" fill=\"url(#rindustriae6ddd0)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><rect x=\"635.0\" y=\"351.0\" width=\"22\" height=\"7\" rx=\"3.5\" fill=\"url(#rindustriae6ddd0)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><rect x=\"681.0\" y=\"351.0\" width=\"22\" height=\"7\" rx=\"3.5\" fill=\"url(#rindustriae6ddd0)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><rect x=\"723.0\" y=\"351.0\" width=\"22\" height=\"7\" rx=\"3.5\" fill=\"url(#rindustriae6ddd0)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><path d=\"M585.0 345.0l8 20 8-20\" fill=\"url(#rindustriaf6f4f0)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M591.0 365.0h6\" stroke=\"#b8773f\" stroke-width=\"3\"/><circle cx=\"581.0\" cy=\"355.0\" r=\"2.2\" fill=\"url(#rindustria5f86a8)\"/><circle cx=\"587.0\" cy=\"347.0\" r=\"2.2\" fill=\"url(#rindustria5f86a8)\"/><circle cx=\"603.0\" cy=\"349.0\" r=\"2.2\" fill=\"url(#rindustria5f86a8)\"/><circle cx=\"609.0\" cy=\"357.0\" r=\"2.2\" fill=\"url(#rindustria5f86a8)\"/><clipPath id=\"cAn\"><circle cx=\"680.0\" cy=\"293.0\" r=\"46\"/></clipPath><circle cx=\"680.0\" cy=\"293.0\" r=\"46\" fill=\"#fff\"/><g clip-path=\"url(#cAn)\"><rect x=\"625.0\" y=\"245.0\" width=\"110\" height=\"100\" fill=\"url(#rindustriaf4f2ee)\"/><path d=\"M633.5 287.4L722.6 274.9A6 14 -8 0 1 726.5 302.6L637.4 315.1A6 14 -8 0 1 633.5 287.4Z\" fill=\"url(#rindustriae6ddd0)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M634.6 295.3L723.7 282.8M636.3 307.2L725.4 294.7\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><ellipse cx=\"724.6\" cy=\"288.7\" rx=\"6\" ry=\"14\" transform=\"rotate(-8 724.6 288.7)\" fill=\"url(#rindustriaf6f1e8)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><circle cx=\"645.3\" cy=\"299.9\" r=\"2.2\" fill=\"url(#rindustriab84a3a)\"/><circle cx=\"657.2\" cy=\"298.2\" r=\"2.2\" fill=\"url(#rindustriab84a3a)\"/><circle cx=\"669.1\" cy=\"296.5\" r=\"2.2\" fill=\"url(#rindustriab84a3a)\"/><circle cx=\"681.0\" cy=\"294.9\" r=\"2.2\" fill=\"url(#rindustriab84a3a)\"/><circle cx=\"692.9\" cy=\"293.2\" r=\"2.2\" fill=\"url(#rindustriab84a3a)\"/><circle cx=\"704.8\" cy=\"291.5\" r=\"2.2\" fill=\"url(#rindustriab84a3a)\"/><circle cx=\"716.6\" cy=\"289.9\" r=\"2.2\" fill=\"url(#rindustriab84a3a)\"/></g><circle cx=\"680.0\" cy=\"293.0\" r=\"46\" fill=\"none\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\"1.15\"/><circle cx=\"555.0\" cy=\"355.0\" r=\"8\" fill=\"none\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><line x1=\"555.0\" y1=\"355.0\" x2=\"637.0\" y2=\"315.0\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"449\" cy=\"390\" r=\"3\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><circle cx=\"525\" cy=\"390\" r=\"3\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><circle cx=\"601\" cy=\"390\" r=\"3\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><circle cx=\"677\" cy=\"390\" r=\"3\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><circle cx=\"741\" cy=\"390\" r=\"3\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><path d=\"M439 348L751 348\" stroke=\"#fff\" stroke-width=\"1.6\" stroke-linecap=\"round\" opacity=\"0.7\" filter=\"url(#dBl)\"/></g></g>"
     }
+   ],
+   "cifras": [
+    {
+     "v": "8–10 %",
+     "es": "Proporción de bentonita en una arena de moldeo para fundición.",
+     "en": "Proportion of bentonite in a foundry moulding sand."
+    },
+    {
+     "v": "0,5–1 %",
+     "es": "Bentonita que basta para dar resistencia a los pélets de mineral de hierro de los altos hornos.",
+     "en": "Bentonite needed to give strength to the iron-ore pellets that feed blast furnaces.",
+     "en_v": "0.5–1 %"
+    },
+    {
+     "v": "+1400 °C",
+     "es": "Temperatura que aguantan sin deformarse los ladrillos refractarios de los hornos de acero, vidrio y cemento.",
+     "en": "Temperature that refractory bricks in steel, glass and cement furnaces withstand without deforming."
+    },
+    {
+     "v": "+200 °C",
+     "es": "Temperatura a la que siguen funcionando las grasas lubricantes espesadas con organoarcillas.",
+     "en": "Temperature at which greases thickened with organoclays keep working."
+    },
+    {
+     "v": "1100 °C",
+     "es": "Por encima de esta temperatura la caolinita forma mullita, que da resistencia a la porcelana y a los refractarios.",
+     "en": "Above this temperature kaolinite forms mullite, which gives porcelain and refractories their strength.",
+     "m": "caolinita"
+    },
+    {
+     "v": "1",
+     "es": "Dureza del talco en la escala de Mohs: es el mineral más blando.",
+     "en": "Mohs hardness of talc: it is the softest mineral.",
+     "m": "talco"
+    }
    ]
   },
   {
@@ -418,6 +490,43 @@ window.COTIDIANAS = {
       "s": "The disc shape with skirts lengthens the path a discharge would have to travel over the wet surface."
      },
      "dib": "<g filter=\"url(#rmaterialessh)\"><path d=\"M556.6666666666667 265.0H776.6666666666667\" stroke=\"#7b7f83\" stroke-width=\"6\"/><path d=\"M666.6666666666667 268.0V283.0\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M636.6666666666667 293.0Q666.6666666666667 279.0 696.6666666666667 293.0Q666.6666666666667 301.0 636.6666666666667 293.0Z\" fill=\"url(#rmaterialesa9634a)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 293.0v10\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><path d=\"M636.6666666666667 311.0Q666.6666666666667 297.0 696.6666666666667 311.0Q666.6666666666667 319.0 636.6666666666667 311.0Z\" fill=\"url(#rmaterialesa9634a)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 311.0v10\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><path d=\"M636.6666666666667 329.0Q666.6666666666667 315.0 696.6666666666667 329.0Q666.6666666666667 337.0 636.6666666666667 329.0Z\" fill=\"url(#rmaterialesa9634a)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 329.0v10\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><path d=\"M636.6666666666667 347.0Q666.6666666666667 333.0 696.6666666666667 347.0Q666.6666666666667 355.0 636.6666666666667 347.0Z\" fill=\"url(#rmaterialesa9634a)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 347.0v10\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><path d=\"M636.6666666666667 365.0Q666.6666666666667 351.0 696.6666666666667 365.0Q666.6666666666667 373.0 636.6666666666667 365.0Z\" fill=\"url(#rmaterialesa9634a)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 365.0v10\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><path d=\"M636.6666666666667 383.0Q666.6666666666667 369.0 696.6666666666667 383.0Q666.6666666666667 391.0 636.6666666666667 383.0Z\" fill=\"url(#rmaterialesa9634a)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 383.0v10\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><path d=\"M636.6666666666667 401.0Q666.6666666666667 387.0 696.6666666666667 401.0Q666.6666666666667 409.0 636.6666666666667 401.0Z\" fill=\"url(#rmaterialesa9634a)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 401.0v10\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><path d=\"M636.6666666666667 419.0Q666.6666666666667 405.0 696.6666666666667 419.0Q666.6666666666667 427.0 636.6666666666667 419.0Z\" fill=\"url(#rmaterialesa9634a)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 419.0v10\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><path d=\"M666.6666666666667 427.0V439.0\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M576.6666666666667 441.0Q666.6666666666667 431.0 766.6666666666667 441.0\" fill=\"none\" stroke=\"#5b5753\" stroke-width=\"3\"/><path d=\"M640.666 291Q666.666 281 692.666 291\" stroke=\"#fff\" stroke-width=\"1.6\" opacity=\".55\" fill=\"none\"/><path d=\"M640.666 309Q666.666 299 692.666 309\" stroke=\"#fff\" stroke-width=\"1.6\" opacity=\".55\" fill=\"none\"/><path d=\"M640.666 327Q666.666 317 692.666 327\" stroke=\"#fff\" stroke-width=\"1.6\" opacity=\".55\" fill=\"none\"/><path d=\"M640.666 345Q666.666 335 692.666 345\" stroke=\"#fff\" stroke-width=\"1.6\" opacity=\".55\" fill=\"none\"/><path d=\"M640.666 363Q666.666 353 692.666 363\" stroke=\"#fff\" stroke-width=\"1.6\" opacity=\".55\" fill=\"none\"/><path d=\"M640.666 381Q666.666 371 692.666 381\" stroke=\"#fff\" stroke-width=\"1.6\" opacity=\".55\" fill=\"none\"/><path d=\"M640.666 399Q666.666 389 692.666 399\" stroke=\"#fff\" stroke-width=\"1.6\" opacity=\".55\" fill=\"none\"/><path d=\"M640.666 417Q666.666 407 692.666 417\" stroke=\"#fff\" stroke-width=\"1.6\" opacity=\".55\" fill=\"none\"/><rect x=\"660.666\" y=\"275\" width=\"12\" height=\"10\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.45)\" stroke-width=\".8\" stroke-linejoin=\"round\"/><rect x=\"660.666\" y=\"431\" width=\"12\" height=\"8\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.45)\" stroke-width=\".8\" stroke-linejoin=\"round\"/></g>"
+    }
+   ],
+   "cifras": [
+    {
+     "v": "1 nm",
+     "es": "Espesor de una lámina de montmorillonita, la base de los nanocompuestos.",
+     "en": "Thickness of a montmorillonite layer, the basis of nanocomposites.",
+     "m": "montmorillonita"
+    },
+    {
+     "v": "≈ 5 %",
+     "es": "Nanoarcilla que basta para hacer un plástico más rígido, ligero y resistente al calor.",
+     "en": "Nanoclay needed to make a plastic stiffer, lighter and more heat-resistant."
+    },
+    {
+     "v": "Años 90",
+     "es": "Cuando se instaló en un coche japonés una de las primeras piezas de nanocompuesto de arcilla.",
+     "en": "When one of the first clay-nanocomposite parts was fitted to a Japanese car.",
+     "en_v": "1990s"
+    },
+    {
+     "v": "Miles",
+     "es": "Canales finísimos del panal cerámico de cordierita de un catalizador de coche.",
+     "en": "Very fine channels in the cordierite ceramic honeycomb of a car catalytic converter.",
+     "en_v": "Thousands"
+    },
+    {
+     "v": "× 20",
+     "es": "La vermiculita puede expandirse hasta unas veinte veces al calentarla: así se fabrican aislantes y protecciones contra el fuego.",
+     "en": "Vermiculite can expand up to about twenty times when heated: that is how insulation and fire protection are made.",
+     "m": "vermiculita"
+    },
+    {
+     "v": "≈ 750 m²",
+     "es": "Superficie de un gramo de montmorillonita, contando sus láminas: casi tres pistas de tenis.",
+     "en": "Surface area of one gram of montmorillonite, counting its layers: almost three tennis courts.",
+     "m": "montmorillonita"
     }
    ]
   },
@@ -578,6 +687,44 @@ window.COTIDIANAS = {
      },
      "dib": "<g filter=\"url(#rsaludsh)\"><ellipse cx=\"666.666\" cy=\"413\" rx=\"112\" ry=\"3\" fill=\"rgba(40,30,20,.28)\" filter=\"url(#dBl)\"/><path d=\"M556.6666666666667 345.0H776.6666666666667V375.0Q776.6666666666667 411.0 742.6666666666667 411.0H590.6666666666667Q556.6666666666667 411.0 556.6666666666667 375.0Z\" fill=\"url(#rsaludfcfcfa)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M568.6666666666667 359.0H764.6666666666667V375.0Q764.6666666666667 399.0 740.6666666666667 399.0H592.6666666666667Q568.6666666666667 399.0 568.6666666666667 375.0Z\" fill=\"url(#rsalud7b6853)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M568.6666666666667 359.0H764.6666666666667V375.0Q764.6666666666667 399.0 740.6666666666667 399.0H592.6666666666667Q568.6666666666667 399.0 568.6666666666667 375.0Z\" fill=\"url(#pdot)\"/><path d=\"M616.6666666666667 349.0q-4-8 0-16t0-16\" fill=\"none\" stroke=\"#b07a5a\" stroke-width=\".95\"/><path d=\"M666.6666666666667 349.0q-4-8 0-16t0-16\" fill=\"none\" stroke=\"#b07a5a\" stroke-width=\".95\"/><path d=\"M716.6666666666667 349.0q-4-8 0-16t0-16\" fill=\"none\" stroke=\"#b07a5a\" stroke-width=\".95\"/><rect x=\"732.6666666666667\" y=\"295.0\" width=\"7\" height=\"70\" rx=\"3.5\" fill=\"url(#rsaludfcfcfa)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><circle cx=\"736.1666666666667\" cy=\"369.0\" r=\"6\" fill=\"url(#rsaludb84a3a)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M736.1666666666667 311.0V365.0\" stroke=\"#b84a3a\" stroke-width=\"2.5\"/><path d=\"M566.666 349L766.666 349\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\"0.7\" filter=\"url(#dBl)\"/><rect x=\"572.666\" y=\"411\" width=\"10\" height=\"8\" fill=\"url(#dCr)\"/><rect x=\"750.666\" y=\"411\" width=\"10\" height=\"8\" fill=\"url(#dCr)\"/></g>"
     }
+   ],
+   "cifras": [
+    {
+     "v": "Miles de años",
+     "es": "Antigüedad del uso medicinal de las arcillas: ya lo recogen textos de Mesopotamia y Egipto.",
+     "en": "Age of the medicinal use of clays: texts from Mesopotamia and Egypt already describe it.",
+     "en_v": "Thousands of years"
+    },
+    {
+     "v": "Meses",
+     "es": "Tiempo que maduran algunos barros termales en contacto con el agua del manantial antes de usarse.",
+     "en": "Time some thermal muds mature in contact with spring water before use.",
+     "en_v": "Months"
+    },
+    {
+     "v": "1961",
+     "es": "Año en que se añadió caolín como activador a la prueba de coagulación de la sangre; por eso aún se llama tiempo de tromboplastina parcial «activada».",
+     "en": "Year kaolin was added as an activator to the blood-clotting test; that is why it is still called the «activated» partial thromboplastin time.",
+     "m": "caolinita"
+    },
+    {
+     "v": "≈ 25 nm",
+     "es": "Diámetro de los discos de laponita, una hectorita sintética que se usa en biotintas para imprimir tejidos.",
+     "en": "Diameter of the discs of Laponite, a synthetic hectorite used in bioinks for printing tissues.",
+     "m": "hectorita"
+    },
+    {
+     "v": "3 g",
+     "es": "Arcilla que contiene un sobre de diosmectita, uno de los antidiarreicos más usados.",
+     "en": "Clay in a sachet of diosmectite, one of the most widely used antidiarrhoeals.",
+     "m": "montmorillonita"
+    },
+    {
+     "v": "≈ 15 nm",
+     "es": "Diámetro del hueco de los nanotubos de halloysita, donde se guardan fármacos o inhibidores de corrosión.",
+     "en": "Diameter of the hollow in halloysite nanotubes, where drugs or corrosion inhibitors are stored.",
+     "m": "halloysita"
+    }
    ]
   },
   {
@@ -735,6 +882,47 @@ window.COTIDIANAS = {
       "s": "Their fibre-shaped particles have internal channels that act as tiny sponges."
      },
      "dib": "<g filter=\"url(#rambientesh)\"><rect x=\"290\" y=\"214\" width=\"96\" height=\"8\" fill=\"url(#rambiente6b6864)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><ellipse cx=\"336\" cy=\"212\" rx=\"34\" ry=\"4\" fill=\"url(#rambiente2f2d2b)\"/><circle cx=\"316\" cy=\"208\" r=\"2.2\" fill=\"url(#rambiented8bd86)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><circle cx=\"326\" cy=\"206\" r=\"2.2\" fill=\"url(#rambiented8bd86)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><circle cx=\"338\" cy=\"207\" r=\"2.2\" fill=\"url(#rambiented8bd86)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><circle cx=\"350\" cy=\"208\" r=\"2.2\" fill=\"url(#rambiented8bd86)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><circle cx=\"332\" cy=\"210\" r=\"2.2\" fill=\"url(#rambiented8bd86)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><circle cx=\"344\" cy=\"210\" r=\"2.2\" fill=\"url(#rambiented8bd86)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><circle cx=\"322\" cy=\"211\" r=\"2.2\" fill=\"url(#rambiented8bd86)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".8\"/><path d=\"M298 214l14-18 10 6-14 18z\" fill=\"url(#dAzul)\" stroke=\"rgba(45,35,25,.45)\" stroke-width=\".8\" stroke-linejoin=\"round\"/><ellipse cx=\"317\" cy=\"199\" rx=\"5\" ry=\"3\" fill=\"#2f4f6a\" transform=\"rotate(33 317 199)\"/><path d=\"M310 214q6 2 12-1\" stroke=\"#2f2d2b\" stroke-width=\"2\" fill=\"none\"/></g>"
+    }
+   ],
+   "cifras": [
+    {
+     "v": "× 10",
+     "es": "La bentonita sódica puede hinchar más de diez veces su volumen al mojarse: así sella vertederos y almacenes de residuos.",
+     "en": "Sodium bentonite can swell more than ten times its volume when wet: that is how it seals landfills and waste repositories.",
+     "m": "montmorillonita"
+    },
+    {
+     "v": "100 000 años",
+     "es": "Orden de magnitud del tiempo durante el que las barreras de bentonita deben aislar los residuos radiactivos.",
+     "en": "Order of magnitude of the time bentonite barriers must isolate radioactive waste.",
+     "en_v": "100,000 years"
+    },
+    {
+     "v": "0,4 × 1 nm",
+     "es": "Sección de los canales que recorren las fibras de sepiolita, donde quedan atrapados agua, olores y contaminantes.",
+     "en": "Cross-section of the channels running through sepiolite fibres, where water, odours and pollutants are trapped.",
+     "m": "sepiolita",
+     "en_v": "0.4 × 1 nm"
+    },
+    {
+     "v": "Cientos de m²",
+     "es": "Superficie de un gramo de arcillas absorbentes como la sepiolita, donde se fijan las impurezas.",
+     "en": "Surface area of one gram of absorbent clays such as sepiolite, where impurities are captured.",
+     "m": "sepiolita",
+     "en_v": "Hundreds of m²"
+    },
+    {
+     "v": "1.º",
+     "es": "Puesto de España como productor mundial de sepiolita, con los yacimientos de Madrid y Toledo.",
+     "en": "Spain's rank as the world's producer of sepiolite, with the deposits of Madrid and Toledo.",
+     "en_v": "1st"
+    },
+    {
+     "v": "> su peso",
+     "es": "Líquido que pueden absorber las arcillas fibrosas como la palygorskita y la sepiolita: por eso recogen derrames y orina de mascotas.",
+     "en": "Liquid that fibrous clays such as palygorskite and sepiolite can absorb: that is why they soak up spills and pet urine.",
+     "m": "palygorskita",
+     "en_v": "> its weight"
     }
    ]
   },
@@ -895,6 +1083,44 @@ window.COTIDIANAS = {
      },
      "dib": "<g filter=\"url(#rcienciash)\"><path d=\"M536.6666666666667 265.0H646.6666666666667L686.6666666666667 450.0H536.6666666666667Z\" fill=\"url(#rcienciab0a99f)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M536.6666666666667 265.0H646.6666666666667L686.6666666666667 450.0H536.6666666666667Z\" fill=\"url(#pgran)\"/><path d=\"M662.6666666666667 265.0H790.0V450.0H702.6666666666667Z\" fill=\"url(#rcienciaa59e93)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><path d=\"M662.6666666666667 265.0H790.0V450.0H702.6666666666667Z\" fill=\"url(#pgran)\"/><path d=\"M646.6666666666667 265.0L686.6666666666667 450.0H702.6666666666667L662.6666666666667 265.0Z\" fill=\"url(#rciencia8a7a64)\"/><path d=\"M646.6666666666667 265.0L686.6666666666667 450.0H702.6666666666667L662.6666666666667 265.0Z\" fill=\"url(#pdot)\"/><path d=\"M576.6666666666667 295.0h40M596.6666666666667 287.0l20 8-20 8\" fill=\"none\" stroke=\"#b84a3a\" stroke-width=\"1.15\"/><path d=\"M756.6666666666667 405.0h-40M736.6666666666667 397.0l-20 8 20 8\" fill=\"none\" stroke=\"#b84a3a\" stroke-width=\"1.15\"/><clipPath id=\"cIl\"><circle cx=\"736.6666666666667\" cy=\"325.0\" r=\"44\"/></clipPath><circle cx=\"736.6666666666667\" cy=\"325.0\" r=\"44\" fill=\"#fff\"/><g clip-path=\"url(#cIl)\"><rect x=\"686.6666666666667\" y=\"275.0\" width=\"100\" height=\"100\" fill=\"url(#rcienciaece5d8)\"/><line x1=\"734.3\" y1=\"337.8\" x2=\"750.3\" y2=\"333.4\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"740.8\" y1=\"359.5\" x2=\"756.8\" y2=\"353.0\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"742.9\" y1=\"330.6\" x2=\"754.7\" y2=\"338.2\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"730.3\" y1=\"319.2\" x2=\"747.6\" y2=\"322.1\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"714.8\" y1=\"313.4\" x2=\"726.7\" y2=\"306.1\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"739.2\" y1=\"341.1\" x2=\"751.4\" y2=\"346.6\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"764.0\" y1=\"332.9\" x2=\"777.8\" y2=\"326.0\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"695.4\" y1=\"365.5\" x2=\"706.9\" y2=\"361.3\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"763.0\" y1=\"346.2\" x2=\"773.8\" y2=\"343.8\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"711.1\" y1=\"306.7\" x2=\"721.1\" y2=\"307.0\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"715.9\" y1=\"319.2\" x2=\"726.1\" y2=\"313.9\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"691.3\" y1=\"354.2\" x2=\"707.3\" y2=\"355.4\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"701.2\" y1=\"298.1\" x2=\"711.9\" y2=\"295.7\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"695.9\" y1=\"309.2\" x2=\"706.7\" y2=\"304.9\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"742.2\" y1=\"322.8\" x2=\"755.8\" y2=\"320.4\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"734.4\" y1=\"350.9\" x2=\"745.2\" y2=\"344.7\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"727.9\" y1=\"319.0\" x2=\"742.4\" y2=\"311.6\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"759.3\" y1=\"286.7\" x2=\"773.6\" y2=\"285.7\" stroke=\"#5a564f\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><circle cx=\"736.6666666666667\" cy=\"325.0\" r=\"44\" fill=\"none\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\"1.15\"/><circle cx=\"676.6666666666667\" cy=\"375.0\" r=\"8\" fill=\"none\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><line x1=\"676.6666666666667\" y1=\"375.0\" x2=\"712.6666666666667\" y2=\"359.0\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/></g>"
     }
+   ],
+   "cifras": [
+    {
+     "v": "+1000 años",
+     "es": "Tiempo que lleva resistiendo el azul maya en los murales, gracias a la palygorskita.",
+     "en": "Time Maya blue has lasted in murals, thanks to palygorskite.",
+     "m": "palygorskita",
+     "en_v": "+1,000 years"
+    },
+    {
+     "v": "≈ 50",
+     "es": "Eslabones de las cadenas de ARN que se forman sobre montmorillonita en el laboratorio, una pista sobre el origen de la vida.",
+     "en": "Units in the RNA chains that form on montmorillonite in the laboratory, a clue to the origin of life.",
+     "m": "montmorillonita"
+    },
+    {
+     "v": "≈ 3500 Ma",
+     "es": "Edad aproximada, en millones de años, de los sedimentos de lago con arcillas del cráter Gale, en Marte.",
+     "en": "Approximate age, in millions of years, of the clay-bearing lake sediments of Gale crater on Mars.",
+     "en_v": "≈ 3,500 Ma"
+    },
+    {
+     "v": "≈ 4600 Ma",
+     "es": "Edad del sistema solar, cuando se formaron por alteración con agua las arcillas del asteroide Ryugu.",
+     "en": "Age of the Solar System, when the clays of asteroid Ryugu formed by alteration with water.",
+     "en_v": "≈ 4,600 Ma"
+    },
+    {
+     "v": "2 µm",
+     "es": "Tamaño máximo de una partícula de arcilla: unas cuarenta veces más fina que un cabello.",
+     "en": "Maximum size of a clay particle: about forty times finer than a hair."
+    },
+    {
+     "v": "17 Å",
+     "es": "Espaciado que alcanzan las esmectitas tratadas con etilenglicol: así las reconoce la difracción de rayos X.",
+     "en": "Spacing reached by smectites treated with ethylene glycol: that is how X-ray diffraction recognises them.",
+     "m": "montmorillonita"
+    }
    ]
   },
   {
@@ -1025,6 +1251,41 @@ window.COTIDIANAS = {
       "s": "This is how metro and railway tunnels are dug under cities and rivers without causing subsidence."
      },
      "dib": "<g filter=\"url(#ringenieriash)\"><circle cx=\"680\" cy=\"400\" r=\"46\" fill=\"url(#ringenieriacfccc6)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><rect x=\"634\" y=\"370\" width=\"166\" height=\"60\" fill=\"url(#ringenieriad9d6d0)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><circle cx=\"634\" cy=\"400\" r=\"32\" fill=\"url(#ringenieriac9a24b)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".95\" stroke-linejoin=\"round\"/><line x1=\"634\" y1=\"400\" x2=\"664.0\" y2=\"400.0\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\"1.4\"/><line x1=\"634\" y1=\"400\" x2=\"655.2\" y2=\"421.2\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\"1.4\"/><line x1=\"634\" y1=\"400\" x2=\"634.0\" y2=\"430.0\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\"1.4\"/><line x1=\"634\" y1=\"400\" x2=\"612.8\" y2=\"421.2\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\"1.4\"/><line x1=\"634\" y1=\"400\" x2=\"604.0\" y2=\"400.0\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\"1.4\"/><line x1=\"634\" y1=\"400\" x2=\"612.8\" y2=\"378.8\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\"1.4\"/><line x1=\"634\" y1=\"400\" x2=\"634.0\" y2=\"370.0\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\"1.4\"/><line x1=\"634\" y1=\"400\" x2=\"655.2\" y2=\"378.8\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\"1.4\"/><rect x=\"640\" y=\"376\" width=\"28\" height=\"48\" fill=\"url(#ringenieriaa69d8d)\"/><rect x=\"640\" y=\"376\" width=\"28\" height=\"48\" fill=\"url(#pwave)\"/><path d=\"M700 386H790M700 414H790\" stroke=\"#7b7f83\" stroke-width=\"3\"/><path d=\"M780 386l-8-4v8zM708 414l8-4v8z\" fill=\"url(#ringenieria7b7f83)\"/><circle cx=\"652.5\" cy=\"407.5\" r=\"2.6\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><circle cx=\"641.8\" cy=\"418.4\" r=\"2.6\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><circle cx=\"626.5\" cy=\"418.5\" r=\"2.6\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><circle cx=\"615.6\" cy=\"407.8\" r=\"2.6\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><circle cx=\"615.5\" cy=\"392.5\" r=\"2.6\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><circle cx=\"626.2\" cy=\"381.6\" r=\"2.6\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><circle cx=\"641.5\" cy=\"381.5\" r=\"2.6\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><circle cx=\"652.4\" cy=\"392.2\" r=\"2.6\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".55\"/><circle cx=\"634\" cy=\"400\" r=\"6\" fill=\"url(#dCr)\" stroke=\"rgba(45,35,25,.45)\" stroke-width=\".8\" stroke-linejoin=\"round\"/><circle cx=\"634\" cy=\"400\" r=\"32\" fill=\"none\" stroke=\"#8a6d22\" stroke-width=\"2\"/><path d=\"M690 370V430\" stroke=\"#b0aca5\" stroke-width=\"1.2\"/><path d=\"M704 370V430\" stroke=\"#b0aca5\" stroke-width=\"1.2\"/><path d=\"M718 370V430\" stroke=\"#b0aca5\" stroke-width=\"1.2\"/><path d=\"M732 370V430\" stroke=\"#b0aca5\" stroke-width=\"1.2\"/><path d=\"M746 370V430\" stroke=\"#b0aca5\" stroke-width=\"1.2\"/><path d=\"M760 370V430\" stroke=\"#b0aca5\" stroke-width=\"1.2\"/><path d=\"M774 370V430\" stroke=\"#b0aca5\" stroke-width=\"1.2\"/><path d=\"M788 370V430\" stroke=\"#b0aca5\" stroke-width=\"1.2\"/><path d=\"M676 372H700V428H676\" fill=\"none\" stroke=\"#7d848a\" stroke-width=\"2\"/><rect x=\"712\" y=\"398\" width=\"8\" height=\"5\" fill=\"#8a7a64\"/><rect x=\"725\" y=\"398\" width=\"8\" height=\"5\" fill=\"#8a7a64\"/><rect x=\"738\" y=\"398\" width=\"8\" height=\"5\" fill=\"#8a7a64\"/><rect x=\"751\" y=\"398\" width=\"8\" height=\"5\" fill=\"#8a7a64\"/><rect x=\"764\" y=\"398\" width=\"8\" height=\"5\" fill=\"#8a7a64\"/><rect x=\"777\" y=\"398\" width=\"8\" height=\"5\" fill=\"#8a7a64\"/><path d=\"M705 396H795\" stroke=\"#5d646a\" stroke-width=\"1\"/><path d=\"M650 372L790 372\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\"0.55\" filter=\"url(#dBl)\"/></g>"
+    }
+   ],
+   "cifras": [
+    {
+     "v": "10 000 años",
+     "es": "Antigüedad de los ladrillos de adobe, sin cocer; los cocidos se usan desde hace unos 5000.",
+     "en": "Age of adobe bricks, unfired; fired bricks have been used for about 5,000.",
+     "en_v": "10,000 years"
+    },
+    {
+     "v": "900–1000 °C",
+     "es": "Temperatura de cocción de ladrillos y tejas de arcilla común.",
+     "en": "Firing temperature of bricks and roof tiles made from common clay.",
+     "m": "illita"
+    },
+    {
+     "v": "1450 °C",
+     "es": "Temperatura a la que se cuecen caliza y arcilla para fabricar el clínker del cemento.",
+     "en": "Temperature at which limestone and clay are fired to make cement clinker."
+    },
+    {
+     "v": "600–800 °C",
+     "es": "Temperatura a la que la caolinita se convierte en metacaolín, que permite cementos con menos CO₂.",
+     "en": "Temperature at which kaolinite turns into metakaolin, which allows lower-CO₂ cements.",
+     "m": "caolinita"
+    },
+    {
+     "v": "< 1",
+     "es": "Densidad de una bolita de arcilla expandida: flota en el agua.",
+     "en": "Density of an expanded clay pellet: it floats on water."
+    },
+    {
+     "v": "2",
+     "es": "Funciones del lodo de bentonita en una tuneladora: sostener el frente de excavación y sacar el terreno.",
+     "en": "Jobs of bentonite slurry in a tunnel boring machine: supporting the excavation face and carrying out the spoil."
     }
    ]
   },
@@ -1235,40 +1496,44 @@ window.COTIDIANAS = {
      },
      "dib": "<ellipse cx=\"225\" cy=\"392\" rx=\"66\" ry=\"5\" fill=\"rgba(40,30,20,.22)\" filter=\"url(#h3blur)\"/><ellipse cx=\"225\" cy=\"391.5\" rx=\"52.800000000000004\" ry=\"1.6\" fill=\"rgba(40,30,20,.35)\" filter=\"url(#h3blur1)\"/><path d=\"M160 390L167 350H283L290 390Z\" fill=\"url(#h3plast)\" stroke=\"rgba(45,35,25,.42)\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M162 356H288\" stroke=\"#7f8e9a\" stroke-width=\"1.2\"/><path d=\"M171 357H279L283 384H167Z\" fill=\"url(#h3arena)\"/><ellipse cx=\"202\" cy=\"372\" rx=\"12\" ry=\"6\" fill=\"#bfa77c\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".6\"/><ellipse cx=\"252\" cy=\"378\" rx=\"10\" ry=\"5\" fill=\"#bfa77c\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".6\"/><path d=\"M268 340l20-28\" stroke=\"#5f86a8\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M256 344l14-6 6 10-14 6z\" fill=\"#7da0bd\" stroke=\"rgba(45,35,25,.42)\" stroke-width=\".9\" stroke-linejoin=\"round\"/>"
     }
+   ],
+   "cifras": [
+    {
+     "v": "+1200 °C",
+     "es": "Temperatura de cocción de la porcelana: el caolín le da blancura y la mullita, resistencia.",
+     "en": "Firing temperature of porcelain: kaolin gives it whiteness and mullite, strength.",
+     "m": "caolinita"
+    },
+    {
+     "v": "+15 000 años",
+     "es": "Antigüedad de la alfarería, una de las primeras tecnologías de la humanidad.",
+     "en": "Age of pottery, one of humanity's first technologies.",
+     "en_v": "+15,000 years"
+    },
+    {
+     "v": "1712",
+     "es": "Año de las cartas de un jesuita desde China que dieron a conocer en Europa el caolín de la porcelana.",
+     "en": "Year of the letters from a Jesuit in China that made porcelain kaolin known in Europe."
+    },
+    {
+     "v": "≈ 80 %",
+     "es": "Parte del caolín del Reino Unido que se ha destinado a fabricar papel.",
+     "en": "Share of the United Kingdom's kaolin that has gone into papermaking."
+    },
+    {
+     "v": "1",
+     "es": "Dureza del talco en la escala de Mohs: por eso los polvos cosméticos son tan suaves.",
+     "en": "Mohs hardness of talc: that is why cosmetic powders feel so soft.",
+     "m": "talco"
+    },
+    {
+     "v": "Varias veces",
+     "es": "Su propio peso en agua es lo que puede absorber la bentonita de la arena para gatos, que forma terrones al mojarse.",
+     "en": "Its own weight in water is what the bentonite in cat litter can absorb, forming clumps when wet.",
+     "m": "montmorillonita",
+     "en_v": "Several times"
+    }
    ]
-  }
- ],
- "cifras": [
-  {
-   "v": "2 µm",
-   "es": "Tamaño máximo de una partícula de arcilla: unas cuarenta veces más fina que un cabello.",
-   "en": "Maximum size of a clay particle: about forty times finer than a hair."
-  },
-  {
-   "v": "≈ 750 m²",
-   "es": "Superficie de un gramo de montmorillonita, contando sus láminas: casi tres pistas de tenis.",
-   "en": "Surface area of one gram of montmorillonite, counting its layers: almost three tennis courts."
-  },
-  {
-   "v": "1 nm",
-   "es": "Espesor de una lámina de arcilla: la base de los nanocompuestos y de las biotintas para imprimir tejidos.",
-   "en": "Thickness of a clay layer: the basis of nanocomposites and of bioinks for printing tissues."
-  },
-  {
-   "v": "≈ 50",
-   "es": "Eslabones de las cadenas de ARN que se forman sobre montmorillonita en el laboratorio, una pista sobre el origen de la vida.",
-   "en": "Units in the RNA chains that form on montmorillonite in the laboratory, a clue to the origin of life."
-  },
-  {
-   "v": "× 10",
-   "es": "La bentonita sódica puede hinchar más de diez veces su volumen al mojarse: así sella vertederos y almacenes de residuos.",
-   "en": "Sodium bentonite can swell to more than ten times its volume when wet: this is how it seals landfills and waste repositories."
-  },
-  {
-   "v": "+1000 años",
-   "en_v": "1,000+ years",
-   "es": "Tiempo que lleva resistiendo el azul maya en los murales, gracias a la palygorskita.",
-   "en": "How long Maya blue has lasted on murals, thanks to palygorskite."
   }
  ],
  "dia": [
