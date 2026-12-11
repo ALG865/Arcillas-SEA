@@ -91,12 +91,12 @@ window.NOTICIAS=[
 "es": {
 "n": "Mercedes Suárez, presidenta de la AIPEA, y Javier Huertas, tesorero",
 "t": "Durante la XVIII International Clay Conference (Dublín, 13–18 de julio de 2025), los socios de la SEA Mercedes Suárez y F. Javier Huertas fueron nombrados presidenta y tesorero de la Asociación Internacional para el Estudio de las Arcillas (AIPEA).",
-"l": "Es un reconocimiento al papel de la Sociedad Española de Arcillas en la comunidad internacional. La sede de la AIPEA está desde 2019 en el Instituto Andaluz de Ciencias de la Tierra (IACT-CSIC, Granada), que también es la sede de la SEA.\n\nEn el mismo congreso, dos jóvenes socias recibieron premios a las mejores presentaciones de estudiantes: Celia Martín Morales y María Tijero Martín."
+"l": "Es un reconocimiento al papel de la Sociedad Española de Arcillas en la comunidad internacional. La sede de la AIPEA está desde 2019 en el Instituto Andaluz de Ciencias de la Tierra (IACT-CSIC, Granada), que también es la sede de la SEA.\n\nEn el mismo congreso, dos jóvenes socias recibieron premios a las mejores presentaciones de estudiantes: Celia Martín Morales y María Tijero Martín. Además, la AIPEA concedió becas de viaje a Elena Real Fernández (estudiante) y Elisa Laita Florián (jóvenes investigadores, ECCS)."
 },
 "en": {
 "n": "Mercedes Suárez, AIPEA president, and Javier Huertas, treasurer",
 "t": "At the 18th International Clay Conference (Dublin, 13–18 July 2025), SEA members Mercedes Suárez and F. Javier Huertas were appointed president and treasurer of the International Association for the Study of Clays (AIPEA).",
-"l": "It recognises the role of the Spanish Clay Society in the international community. Since 2019 AIPEA’s registered office has been at the Andalusian Institute of Earth Sciences (IACT-CSIC, Granada), which is also the SEA’s headquarters.\n\nAt the same conference, two young members received awards for the best student presentations: Celia Martín Morales and María Tijero Martín."
+"l": "It recognises the role of the Spanish Clay Society in the international community. Since 2019 AIPEA’s registered office has been at the Andalusian Institute of Earth Sciences (IACT-CSIC, Granada), which is also the SEA’s headquarters.\n\nAt the same conference, two young members received awards for the best student presentations: Celia Martín Morales and María Tijero Martín. AIPEA also gave travel grants to Elena Real Fernández (student) and Elisa Laita Florián (early career scientists, ECCS)."
 },
 "url": "",
 "img": "2-ACTUALIZABLE/imagenes/fotos/2025-suarez-presidenta.webp",
