@@ -622,3 +622,56 @@ details.aport .destacados{margin:.6rem 0 .4rem;font-size:var(--f-s)}
 .dia-caja{border:1px solid var(--linea,#e3d9cc);border-top:4px solid var(--terracota);border-radius:4px;padding:1.1rem 1.3rem;background:#fff}
 .dia-caja h3{margin:.2rem 0 .5rem}
 .dia-caja p{margin:0 0 .7rem}
+
+/* Las arcillas en tu día a día */
+.cot-escenas{display:flex;gap:.5rem;overflow-x:auto;padding:.2rem 0 .8rem;margin-bottom:.6rem;scrollbar-width:thin}
+.cot-escenas button{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:.35rem;width:7.4rem;padding:.7rem .4rem .6rem;border:1px solid var(--sepiolita2);border-radius:12px;background:#fff;color:var(--tinta);font:inherit;font-size:var(--f-xs);font-weight:500;line-height:1.2;text-align:center;cursor:pointer}
+.cot-escenas button svg{width:46px;height:46px;background:var(--terracota);border-radius:10px;padding:4px}
+.cot-escenas button[aria-selected="true"]{border-color:var(--terracota);box-shadow:0 0 0 2px var(--terracota) inset;background:#fbf6f1}
+.cot-escenas button:hover{border-color:var(--terracota)}
+.cot-panel{display:grid;grid-template-columns:1.55fr 1fr;gap:1.6rem;align-items:start}
+.cot-lienzo svg{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--sepiolita)}
+.cot-obj,.cot-num{cursor:pointer}
+.cot-obj:hover,.cot-obj.activo{filter:drop-shadow(0 0 6px rgba(143,63,34,.55))}
+.cot-obj:focus{outline:none}.cot-obj:focus-visible{filter:drop-shadow(0 0 6px #1c1d1f)}
+.cot-num circle{fill:var(--terracota);stroke:#fff;stroke-width:3}
+.cot-num text{fill:#fff;font:600 16px var(--sans)}
+.cot-num.activo circle{fill:var(--grafito)}
+@media (prefers-reduced-motion:no-preference){.cot-num:not(.activo) circle{animation:cotlatido 2.4s ease-in-out infinite}@keyframes cotlatido{50%{stroke-width:6;stroke:#f3d9c9}}}
+.cot-ficha{background:#fff;border:1px solid var(--sepiolita);border-radius:12px;padding:1.2rem 1.3rem;min-height:14rem}
+.cot-ficha h2{margin-bottom:.4rem}
+.cot-arcilla{color:var(--terracota2)}
+.cot-sabias{background:var(--caolin);border-left:4px solid var(--ocre);padding:.6rem .8rem;border-radius:4px;font-size:var(--f-s)}
+.cot-enlaces .boton{margin:0 .4rem .4rem 0;min-height:38px;padding:.4rem .9rem;font-size:var(--f-s)}
+.cot-mas{font-size:var(--f-s)}
+.cot-bloque{margin-top:3rem}
+.cot-cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1rem}
+.cot-cifra{position:relative;min-height:9.5rem;border:0;padding:0;background:none;cursor:pointer;font:inherit;perspective:800px}
+.cot-cifra .cara,.cot-cifra .dorso{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3rem;padding:1rem;border-radius:12px;backface-visibility:hidden;transition:transform .5s;text-align:center}
+.cot-cifra .cara{background:var(--terracota);color:#fff}
+.cot-cifra .cara b{font-size:2rem;font-weight:600;line-height:1.1}
+.cot-cifra .cara span{font-size:var(--f-xs);opacity:.85}
+.cot-cifra .dorso{background:#fff;border:1px solid var(--sepiolita2);color:var(--tinta);font-size:var(--f-s);line-height:1.4;transform:rotateY(180deg)}
+.cot-cifra.girada .cara{transform:rotateY(180deg)}.cot-cifra.girada .dorso{transform:rotateY(360deg)}
+.cot-dia{list-style:none;margin:1rem 0 0;padding:0 0 0 1.2rem;border-left:3px solid var(--sepiolita2)}
+.cot-dia li{position:relative;display:grid;grid-template-columns:4.2rem 1fr;gap:.8rem;padding:.55rem 0}
+.cot-dia li::before{content:"";position:absolute;left:-1.62rem;top:.95rem;width:11px;height:11px;border-radius:50%;background:var(--terracota);border:2px solid #fff}
+.cot-dia .hora{font-weight:600;color:var(--terracota2)}
+.cot-dia a{color:var(--tinta);text-decoration:none;border-bottom:1px dotted var(--tinta2)}
+.cot-dia a:hover{color:var(--terracota)}
+.cot-porarcilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:.9rem;margin-top:1rem}
+.cot-porarcilla a{display:grid;grid-template-columns:64px 1fr;gap:.8rem;align-items:start;padding:.8rem;border:1px solid var(--sepiolita);border-radius:12px;background:#fff;color:var(--tinta);text-decoration:none;font-size:var(--f-s)}
+.cot-porarcilla a:hover{border-color:var(--terracota)}
+.cot-porarcilla img,.cot-porarcilla .sinimg{width:64px;height:64px;object-fit:cover;border-radius:8px;background:var(--sepiolita)}
+.cot-porarcilla h3{margin:0 0 .2rem}
+.cot-fuentes{margin-top:2.5rem;color:var(--tinta2)}
+.cot-portada{background:#f3e6dc}
+.cot-portada .envoltorio{display:grid;grid-template-columns:1fr 1.1fr;gap:2rem;align-items:center}
+.cot-portada-iconos{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem}
+.cot-portada-iconos a{display:flex;flex-direction:column;align-items:center;gap:.35rem;text-align:center;font-size:var(--f-xs);font-weight:500;color:var(--tinta);text-decoration:none;line-height:1.2}
+.cot-portada-iconos svg{width:64px;height:64px;background:var(--terracota);border-radius:14px;padding:6px;transition:transform .2s}
+.cot-portada-iconos a:hover svg{transform:translateY(-3px)}
+@media (max-width:900px){.cot-panel,.cot-portada .envoltorio{grid-template-columns:1fr}.cot-cifras{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.cot-portada-iconos{grid-template-columns:repeat(4,1fr)}.cot-portada-iconos svg{width:52px;height:52px}.cot-escenas button{width:6.4rem}}
+.cot-aviso a{display:inline-block;background:#f3e6dc;border-radius:999px;padding:.5rem 1rem;font-weight:500;text-decoration:none;color:var(--terracota2)}
+.cot-aviso a:hover{background:var(--sepiolita)}
