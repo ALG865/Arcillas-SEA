@@ -492,13 +492,19 @@ P.aplicaciones=function(arg){ if(arg){ GRUPOS_APL.forEach(function(q){ if(q.ids.
 /* ---- yacimientos ---- */
 function tipoLugar(k){ if(MAPA.lugares[k]&&MAPA.lugares[k].tipo) return MAPA.lugares[k].tipo; if(["vicalvaro","toledosep","orera","bercimuel","torrejonrubio"].indexOf(k)>=0) return "fibrosa"; if(["gata","cuevas"].indexOf(k)>=0) return "bentonita"; return "caolin"; }
 var COL_L={fibrosa:"#b88733",bentonita:"#8f3f22",caolin:"#ffffff",comun:"#6f97bd",talco:"#7fae7a",halloysita:"#c9a3d6",otros:"#5d5248"};
-function mapaMundo(){ var W=window.MUNDO_MAPA, es=lang==="es", T={caolin:es?"Caolín y arcillas de bola":"Kaolin and ball clays",bentonita:"Bentonita",fibrosa:es?"Sepiolita y palygorskita":"Sepiolite and palygorskite",halloysita:"Halloysita",otros:es?"Otros (vermiculita, hectorita, talco, litio)":"Others (vermiculite, hectorite, talc, lithium)"};
+function mapaMundo(){ var W=window.MUNDO_MAPA, es=lang==="es", T={caolin:es?"Caolín y arcillas de bola":"Kaolin and ball clays",bentonita:es?"Bentonita":"Bentonite",fibrosa:es?"Sepiolita y palygorskita":"Sepiolite and palygorskite",halloysita:es?"Halloysita":"Halloysite",otros:es?"Otros (vermiculita, hectorita, talco, litio)":"Others (vermiculite, hectorite, talc, lithium)"};
   if(!W) return "";
-  var pts=W.puntos.map(function(q){ return '<g class="pmundo" data-w="'+q.id+'"><circle cx="'+q.xy[0]+'" cy="'+q.xy[1]+'" r="6.5" fill="'+COL_L[q.t]+'" stroke="'+(q.t==="caolin"?"#5d5248":"#fff")+'" stroke-width="1.6"><title>'+esc(es?q.es:q.en)+'</title></circle></g>'; }).join("");
+  var pts=W.puntos.map(function(q){ return '<g class="pmundo" data-w="'+q.id+'" tabindex="0" role="button" aria-label="'+esc(es?q.es:q.en)+'"><circle cx="'+q.xy[0]+'" cy="'+q.xy[1]+'" r="6.5" fill="'+COL_L[q.t]+'" stroke="'+(q.t==="caolin"?"#5d5248":"#fff")+'" stroke-width="1.6"><title>'+esc(es?q.es:q.en)+'</title></circle></g>'; }).join("");
   var svg='<svg class="mundo" viewBox="0 0 '+W.W+' '+W.H+'" role="img" aria-label="'+U("mundo")+'"><path d="'+W.esfera+'" fill="#eaf0f3"/><path d="'+W.tierra+'" fill="#e4d9c6" stroke="#b49c7c" stroke-width=".6"/>'+pts+'</svg>';
   var ley='<div class="leyenda">'+Object.keys(T).map(function(k){ return '<span><i style="background:'+COL_L[k]+';border-radius:50%'+(k==="caolin"?';border:2px solid #5d5248':'')+'"></i>'+T[k]+'</span>'; }).join("")+'</div>';
   var lista='<div class="lista-mundo2">'+Object.keys(T).map(function(k){ var q=W.puntos.filter(function(x){return x.t===k;}); return '<div><h3 class="h4">'+T[k]+'</h3><ul>'+q.map(function(x){ return '<li>'+esc((es?x.es:x.en).replace(/^[^:]+: /,""))+'</li>'; }).join("")+'</ul></div>'; }).join("")+'</div>';
-  return svg+ley+lista; }
+  return '<div class="mapa mapa-mundo"><div>'+svg+ley+'</div><div id="infoMundo"><p class="pequeno">'+(es?"Toca un punto del mapa para ver la información del yacimiento.":"Tap a point on the map to see information about the deposit.")+'</p></div></div>'+lista; }
+function verMundo(id){ var W=window.MUNDO_MAPA, I=(window.MUNDO_INFO||{})[id]||{}, es=lang==="es", q=W.puntos.filter(function(x){ return x.id===id; })[0]; if(!q) return;
+  $$(".pmundo").forEach(function(g){ g.classList.toggle("activo",g.getAttribute("data-w")===id); });
+  var et=es?q.es:q.en, k=et.indexOf(": "), tipo=k>0?et.slice(0,k):"", nom=k>0?et.slice(k+2):et;
+  var est={hoy:U("hoy"),pasado:U("pasado"),proyecto:es?"En desarrollo":"In development"}[I.e]||"";
+  var ms=(I.m||[]).map(function(m){ return MINERALES.filter(function(x){ return x.id===m; })[0]; }).filter(Boolean);
+  $("#infoMundo").innerHTML=(est?'<p class="pequeno">'+est+'</p>':'')+'<h3 class="h3">'+esc(nom)+'</h3>'+(tipo?'<p class="pequeno"><b>'+esc(tipo)+'</b></p>':'')+(I.es?'<p>'+esc(es?I.es:I.en)+'</p>':'')+(ms.length?'<p>'+ms.map(function(m){ return '<a class="boton claro" style="margin:0 .4rem .4rem 0" href="#mineral/'+m.id+'">'+esc(L(m).n)+'</a>'; }).join("")+'</p>':''); }
 P.yacimientos=function(){
   var M=MAPA,pts="";
   Object.keys(M.lugares).forEach(function(k){ var p=M.lugares[k],t=tipoLugar(k),pas=p.estado==="pasado";
@@ -511,6 +517,7 @@ P.yacimientos=function(){
     var ms=MINERALES.filter(function(m){ return m.espana&&m.espana.indexOf(k)>=0; });
     $("#info").innerHTML='<p class="pequeno">'+(p.estado==="pasado"?U("pasado"):U("hoy"))+'</p><h2 class="h3">'+esc(L(p).n)+'</h2><p>'+esc(L(p).t)+'</p>'+(ms.length?'<p>'+ms.map(function(m){ return '<a class="boton claro" style="margin:0 .4rem .4rem 0" href="#mineral/'+m.id+'">'+esc(L(m).n)+'</a>'; }).join("")+'</p>':''); }
   $$(".punto").forEach(function(g){ g.onclick=function(){ ver(g.getAttribute("data-l")); }; g.onkeydown=function(e){ if(e.key==="Enter") ver(g.getAttribute("data-l")); }; });
+  $$(".pmundo").forEach(function(g){ g.onclick=function(){ verMundo(g.getAttribute("data-w")); }; g.onkeydown=function(e){ if(e.key==="Enter") verMundo(g.getAttribute("data-w")); }; });
   ver("vicalvaro");
 };
 

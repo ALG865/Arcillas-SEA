@@ -367,7 +367,11 @@ footer li{margin:.3rem 0}
 
 /* Mapa del mundo */
 svg.mundo{width:100%;height:auto;display:block;margin-top:.8rem}
-.pmundo circle{cursor:help}
+.pmundo circle{cursor:pointer}
+.pmundo.activo circle{stroke:#1c1d1f;stroke-width:3}
+.pmundo:focus{outline:none}.pmundo:focus circle{stroke:#1c1d1f;stroke-width:3}
+.mapa-mundo{margin-top:.8rem}
+.mapa-mundo svg.mundo{margin-top:0}
 .lista-mundo2{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.5rem 2rem;margin-top:1.4rem}
 .lista-mundo2 h4,
 .lista-mundo2 h3.h4,

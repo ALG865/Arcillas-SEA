@@ -37,6 +37,7 @@ En la raíz están `index.html`, `sw.js`, `404.html`, `.htaccess` (redirecciones
 |---|---|
 | `noticias.js` | Noticias, convocatorias y eventos (`window.NOTICIAS`), de más reciente a más antigua. Campos: `tipo` (noticia, convocatoria o evento), `fecha` y `plazo` (AAAA-MM-DD; el plazo solo en convocatorias), `id`, `es:{n,t,l}` y `en:{n,t,l}` (título, texto breve y texto ampliado opcional), `url` (enlace externo), `doc` (documento descargable, `2-ACTUALIZABLE/documentos/archivo.pdf`), `img` (imagen opcional, `2-ACTUALIZABLE/imagenes/fotos/archivo.webp`). |
 | `sea.js` | Contenido institucional: Junta Directiva (`junta`), premios (`premios`), distinciones, socios de honor (`honor`), reuniones, presencia internacional. |
+| `datos-mundo-info.js` | Texto que aparece al pulsar cada yacimiento del mapa mundial (`window.MUNDO_INFO`): por cada id de `datos-mundo.js`, `e` («hoy», «pasado» o «proyecto»), `m` (fichas de minerales) y `es`/`en`. Si se añade un punto al mapa mundial, añade aquí su texto. |
 | `palmares.js` | Ganadores de cada premio por año (`window.PALMARES`). |
 | `fotos.js` | Galería de fotos (`window.FOTOS_SEA`). Campos: `f` (nombre del archivo sin extensión), `g` (reuniones, premios, congresos, icc2017 o historia), `y` (año), `es`, `en` (pies) y `src` (fuente). |
 | `juntas.js` | Historia de las Juntas Directivas y presidentes. |
