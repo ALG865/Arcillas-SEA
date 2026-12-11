@@ -11,7 +11,7 @@ window.SEA = {
       en:"It is a member of the International Association for the Study of Clays (AIPEA) and of the European Clay Groups Association (ECGA), and Clay Minerals is the common journal of the European clay groups, including the SEA. Its registered office, like that of AIPEA, is at the Andalusian Institute of Earth Sciences (IACT-CSIC)."},
  socios:{es:"Más de 90 socios, especialistas en muy distintas materias, y el CIEMAT como socio colectivo.",en:"More than 90 members from many fields, and CIEMAT as a corporate member."},
  sede:"Instituto Andaluz de Ciencias de la Tierra (IACT-CSIC). Avda. de las Palmeras, 4. 18100 Armilla (Granada)",
- correo:"sea@sea-arcillas.es", secretaria:"secretaria@sea-arcillas.es",
+ correo:"secretaria@sea-arcillas.es", secretaria:"secretaria@sea-arcillas.es",
  hitos:[
   {a:"1959",es:"Nace en mayo el Grupo Español de Minerales de la Arcilla (GEMA), filial de la Sociedad Española de Ciencia del Suelo. Lo preside V. Aleixandre, con J. L. Martín-Vivaldi como secretario.",en:"The Spanish Clay Minerals Group (GEMA) is founded in May as a branch of the Spanish Soil Science Society, chaired by V. Aleixandre with J. L. Martín-Vivaldi as secretary."},
   {a:"1969",es:"En la primera reunión nacional de GEMA, el 13 y 14 de junio, se decide crear una sociedad independiente: la Sociedad Española de Arcillas. Su primer presidente es J. L. Martín-Vivaldi.",en:"At GEMA’s first national meeting, on 13–14 June, an independent society is created: the Spanish Clay Society. Its first president is J. L. Martín-Vivaldi."},
