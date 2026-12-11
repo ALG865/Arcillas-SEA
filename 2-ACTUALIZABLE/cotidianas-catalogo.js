@@ -448,6 +448,21 @@ window.COT_CATALOGO = {
    }
   },
   {
+   "s": "cons",
+   "m": [
+    "vermiculita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Aislamiento de relleno con vermiculita",
+    "t": "La vermiculita expandida se vierte en cámaras y desvanes como aislante ligero contra el frío, el calor y el fuego."
+   },
+   "en": {
+    "n": "Vermiculite loose-fill insulation",
+    "t": "Expanded vermiculite is poured into cavities and lofts as a light insulation against cold, heat and fire."
+   }
+  },
+  {
    "s": "ind",
    "m": [
     "montmorillonita"
@@ -710,6 +725,22 @@ window.COT_CATALOGO = {
    }
   },
   {
+   "s": "ind",
+   "m": [
+    "montmorillonita",
+    "palygorskita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Abatanado y limpieza de la lana",
+    "t": "La tierra de Fuller, uno de los primeros productos de limpieza industrial, se usó durante siglos para desengrasar y abatanar los tejidos de lana."
+   },
+   "en": {
+    "n": "Fulling and cleaning wool",
+    "t": "Fuller's earth, one of the earliest industrial cleaning agents, was used for centuries to degrease and full woollen cloth."
+   }
+  },
+  {
    "s": "ene",
    "m": [
     "montmorillonita"
@@ -864,6 +895,38 @@ window.COT_CATALOGO = {
    }
   },
   {
+   "s": "ene",
+   "m": [
+    "montmorillonita",
+    "hectorita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Lodos de perforación de base aceite",
+    "t": "Las organoarcillas espesan los lodos de aceite que se usan en pozos profundos y difíciles, donde el agua dañaría las rocas."
+   },
+   "en": {
+    "n": "Oil-based drilling muds",
+    "t": "Organoclays thicken the oil-based muds used in deep and difficult wells, where water would damage the rocks."
+   }
+  },
+  {
+   "s": "ene",
+   "m": [
+    "montmorillonita",
+    "palygorskita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Cementación de pozos",
+    "t": "La bentonita aligera la lechada de cemento que fija la tubería en los pozos de petróleo, gas, agua y geotermia."
+   },
+   "en": {
+    "n": "Well cementing",
+    "t": "Bentonite lightens the cement slurry that fixes the casing in oil, gas, water and geothermal wells."
+   }
+  },
+  {
    "s": "qui",
    "m": [
     "montmorillonita"
@@ -985,6 +1048,36 @@ window.COT_CATALOGO = {
    "en": {
     "n": "Catalyst supports and binders",
     "t": "Kaolin and bentonite give shape and strength to the granules and extrudates of many industrial catalysts."
+   }
+  },
+  {
+   "s": "qui",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Ácidos grasos dímeros",
+    "t": "La montmorillonita cataliza la unión de ácidos grasos vegetales en dímeros, base de resinas de poliamida, tintas y adhesivos."
+   },
+   "en": {
+    "n": "Dimer fatty acids",
+    "t": "Montmorillonite catalyses the joining of vegetable fatty acids into dimers, the basis of polyamide resins, inks and adhesives."
+   }
+  },
+  {
+   "s": "qui",
+   "m": [
+    "montmorillonita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Purificación de benceno y xilenos",
+    "t": "Las arcillas activadas con ácido eliminan impurezas de las corrientes aromáticas de las refinerías antes de fabricar plásticos y fibras."
+   },
+   "en": {
+    "n": "Purifying benzene and xylenes",
+    "t": "Acid-activated clays remove impurities from refinery aromatic streams before plastics and fibres are made."
    }
   },
   {
@@ -1614,6 +1707,22 @@ window.COT_CATALOGO = {
    }
   },
   {
+   "s": "agr",
+   "m": [
+    "palygorskita",
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Abonos líquidos en suspensión",
+    "t": "La atapulgita mantiene en suspensión los nutrientes de los abonos líquidos para que no se depositen en el fondo del depósito."
+   },
+   "en": {
+    "n": "Liquid suspension fertilisers",
+    "t": "Attapulgite keeps the nutrients of liquid fertilisers in suspension so they do not settle at the bottom of the tank."
+   }
+  },
+  {
    "s": "far",
    "m": [
     "montmorillonita",
@@ -1786,6 +1895,37 @@ window.COT_CATALOGO = {
    "en": {
     "n": "Antibacterial clays",
     "t": "Clays loaded with silver, copper or antiseptics for dressings and medical materials (under research)."
+   }
+  },
+  {
+   "s": "far",
+   "m": [
+    "caolinita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Análisis de coagulación de la sangre",
+    "t": "El caolín se usa como activador en pruebas de laboratorio clínico que miden cuánto tarda en coagular la sangre."
+   },
+   "en": {
+    "n": "Blood clotting tests",
+    "t": "Kaolin is used as an activator in clinical laboratory tests that measure how long blood takes to clot."
+   }
+  },
+  {
+   "s": "far",
+   "m": [
+    "montmorillonita",
+    "palygorskita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Descontaminación de la piel ante tóxicos químicos",
+    "t": "La tierra de Fuller se usa en polvos y pastas para descontaminar la piel y el equipo ante agentes químicos."
+   },
+   "en": {
+    "n": "Skin decontamination after chemical agents",
+    "t": "Fuller's earth is used in powders and pastes to decontaminate skin and equipment after exposure to chemical agents."
    }
   },
   {
@@ -2334,6 +2474,21 @@ window.COT_CATALOGO = {
    }
   },
   {
+   "s": "tec",
+   "m": [
+    "pirofilita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Fabricación de diamante sintético",
+    "t": "La pirofilita forma las juntas y el medio que transmite la presión en las prensas que fabrican diamante para herramientas de corte."
+   },
+   "en": {
+    "n": "Synthetic diamond manufacture",
+    "t": "Pyrophyllite forms the gaskets and pressure-transmitting medium in the presses that make diamond for cutting tools."
+   }
+  },
+  {
    "s": "hog",
    "m": [
     "montmorillonita",
@@ -2483,6 +2638,21 @@ window.COT_CATALOGO = {
    "en": {
     "n": "Wax crayons",
     "t": "Talc and kaolin are fillers in school crayons and in many coloured chalks and pencils."
+   }
+  },
+  {
+   "s": "hog",
+   "m": [
+    "vermiculita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Embalaje de líquidos peligrosos",
+    "t": "La vermiculita rodea frascos y envases en los envíos: amortigua golpes y absorbe el líquido si hay un derrame."
+   },
+   "en": {
+    "n": "Packaging for hazardous liquids",
+    "t": "Vermiculite surrounds bottles and containers in shipments: it cushions knocks and absorbs the liquid if there is a spill."
    }
   },
   {
@@ -2722,6 +2892,21 @@ window.COT_CATALOGO = {
    "en": {
     "n": "Earthquakes and tsunamis",
     "t": "Very thin, weak and slippery smectite layers favoured the huge slip of the 2011 Japan earthquake."
+   }
+  },
+  {
+   "s": "cie",
+   "m": [
+    "halloysita"
+   ],
+   "l": null,
+   "es": {
+    "n": "Conservación de papel y madera antiguos",
+    "t": "Nanotubos de halloysita cargados con agentes protectores frenan la acidez y el deterioro de documentos y objetos históricos (en investigación)."
+   },
+   "en": {
+    "n": "Conserving old paper and wood",
+    "t": "Halloysite nanotubes loaded with protective agents slow the acidity and decay of historical documents and objects (under research)."
    }
   }
  ]
