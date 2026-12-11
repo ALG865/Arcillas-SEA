@@ -285,7 +285,7 @@ window.COT_CATALOGO = {
    "m": [
     "illita"
    ],
-   "l": null,
+   "l": "hogar/vasija",
    "es": {
     "n": "Cazuelas, ollas y vasijas",
     "t": "Barro cocido que reparte el calor de forma uniforme; la alfarería tiene más de 15 000 años."
@@ -315,7 +315,7 @@ window.COT_CATALOGO = {
    "m": [
     "illita"
    ],
-   "l": null,
+   "l": "hogar/maceta",
    "es": {
     "n": "Macetas de terracota",
     "t": "Arcilla cocida porosa que deja respirar las raíces y evita el encharcamiento."
@@ -1353,7 +1353,7 @@ window.COT_CATALOGO = {
     "caolinita",
     "illita"
    ],
-   "l": null,
+   "l": "hogar/lapiz",
    "es": {
     "n": "Minas de lápiz",
     "t": "La mina de los lápices es grafito mezclado con arcilla; más arcilla, mina más dura."
@@ -2479,7 +2479,7 @@ window.COT_CATALOGO = {
    "m": [
     "montmorillonita"
    ],
-   "l": null,
+   "l": "hogar/detergente",
    "es": {
     "n": "Detergentes con suavizante",
     "t": "La bentonita de algunos detergentes se deposita sobre las fibras y suaviza la ropa al lavarla."
@@ -2494,7 +2494,7 @@ window.COT_CATALOGO = {
    "m": [
     "caolinita"
    ],
-   "l": null,
+   "l": "hogar/detergente",
    "es": {
     "n": "Detergentes sin fosfatos",
     "t": "Las zeolitas que ablandan el agua en los detergentes pueden fabricarse a partir de caolín."
@@ -2538,7 +2538,7 @@ window.COT_CATALOGO = {
     "illita",
     "caolinita"
    ],
-   "l": null,
+   "l": "hogar/ceramica",
    "es": {
     "n": "Cerámica artística y modelado",
     "t": "Arcilla para alfarería, escultura y talleres educativos."
@@ -2599,7 +2599,7 @@ window.COT_CATALOGO = {
     "talco",
     "caolinita"
    ],
-   "l": null,
+   "l": "hogar/ceras",
    "es": {
     "n": "Ceras de colores",
     "t": "El talco y el caolín son cargas de las ceras escolares y de muchas tizas y lápices de colores."

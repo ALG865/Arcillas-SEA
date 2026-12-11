@@ -500,7 +500,7 @@ function cotSvg(e){ return '<svg class="cot-dibujo" viewBox="0 0 800 460" role="
 /* Aplicaciones de COT_CATALOGO repartidas por láminas: cada sector va a una lámina; se omiten las que ya están dibujadas en esa lámina */
 var COT_SEC2ESC={ene:"energia",ind:"industria",qui:"industria",pap:"industria",mat:"materiales",tec:"materiales",far:"salud",cos:"salud",amb:"ambiente",agr:"ambiente",cie:"ciencia",cons:"ingenieria",civ:"ingenieria",ali:"hogar",hog:"hogar"};
 function catItems(){ return ((window.COT_CATALOGO||{}).items)||[]; }
-function catDeEsc(eid){ return catItems().filter(function(x){ return COT_SEC2ESC[x.s]===eid&&!(x.l&&x.l.split("/")[0]===eid); }); }
+function catDeEsc(eid){ return catItems().filter(function(x){ return COT_SEC2ESC[x.s]===eid&&!x.l; }); }   /* las que tienen dibujo (en cualquier lámina) no se repiten */
 function catDeMin(mid){ var dib=cotRelMin(mid).map(function(x){ return x.e.id+"/"+x.o.id; }); return catItems().filter(function(x){ return x.m.indexOf(mid)>=0&&!(x.l&&dib.indexOf(x.l)>=0)&&!(x.l&&x.l.split("/")[0]===COT_SEC2ESC[x.s]); }); }
 function cotTotal(){ return cotTodos().length+(window.COTIDIANAS?window.COTIDIANAS.escenas.reduce(function(a,e){ return a+catDeEsc(e.id).length; },0):0); }
 var COT_MAS={energia:["en energía","in energy"],industria:["en la industria","in industry"],materiales:["en materiales avanzados","in advanced materials"],salud:["en biomedicina y salud","in biomedicine and health"],ambiente:["en medio ambiente","in the environment"],ciencia:["en ciencia y espacio","in science and space"],ingenieria:["en ingeniería y construcción","in engineering and construction"],hogar:["en casa","at home"]};

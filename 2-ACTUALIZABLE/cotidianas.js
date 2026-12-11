@@ -1495,6 +1495,145 @@ window.COTIDIANAS = {
       "s": "Spain, with the sepiolite of Madrid and Toledo, is the world's leading sepiolite producer."
      },
      "dib": "<ellipse cx=\"225\" cy=\"392\" rx=\"66\" ry=\"5\" fill=\"rgba(40,30,20,.22)\" filter=\"url(#h3blur)\"/><ellipse cx=\"225\" cy=\"391.5\" rx=\"52.800000000000004\" ry=\"1.6\" fill=\"rgba(40,30,20,.35)\" filter=\"url(#h3blur1)\"/><path d=\"M160 390L167 350H283L290 390Z\" fill=\"url(#h3plast)\" stroke=\"rgba(45,35,25,.42)\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M162 356H288\" stroke=\"#7f8e9a\" stroke-width=\"1.2\"/><path d=\"M171 357H279L283 384H167Z\" fill=\"url(#h3arena)\"/><ellipse cx=\"202\" cy=\"372\" rx=\"12\" ry=\"6\" fill=\"#bfa77c\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".6\"/><ellipse cx=\"252\" cy=\"378\" rx=\"10\" ry=\"5\" fill=\"#bfa77c\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".6\"/><path d=\"M268 340l20-28\" stroke=\"#5f86a8\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M256 344l14-6 6 10-14 6z\" fill=\"#7da0bd\" stroke=\"rgba(45,35,25,.42)\" stroke-width=\".9\" stroke-linejoin=\"round\"/>"
+    },
+    {
+     "id": "detergente",
+     "x": 30,
+     "y": 300,
+     "lx": 34,
+     "ly": 346,
+     "m": [
+      "montmorillonita",
+      "caolinita"
+     ],
+     "es": {
+      "n": "Detergentes",
+      "a": "Bentonita y zeolitas fabricadas con caolín",
+      "t": "Algunos detergentes llevan bentonita, que se deposita sobre las fibras y suaviza la ropa al lavarla. Las zeolitas que ablandan el agua en los detergentes sin fosfatos pueden fabricarse a partir de caolín.",
+      "s": "Las zeolitas sustituyeron a los fosfatos, que favorecían la proliferación de algas en ríos y lagos."
+     },
+     "en": {
+      "n": "Detergents",
+      "a": "Bentonite, and zeolites made from kaolin",
+      "t": "Some detergents contain bentonite, which deposits on the fibres and softens clothes during washing. The zeolites that soften water in phosphate-free detergents can be made from kaolin.",
+      "s": "Zeolites replaced phosphates, which encouraged algal blooms in rivers and lakes."
+     },
+     "dib": "<ellipse cx=\"34\" cy=\"389\" rx=\"18\" ry=\"4\" fill=\"rgba(40,30,20,.22)\" filter=\"url(#h3blur)\"/><ellipse cx=\"34\" cy=\"388.5\" rx=\"14.4\" ry=\"1.2000000000000002\" fill=\"rgba(40,30,20,.35)\" filter=\"url(#h3blur1)\"/><path d=\"M20 388V352q0-6 6-8h16q6 2 6 8v36Z\" fill=\"url(#h3plast)\" stroke=\"rgba(45,35,25,.42)\" stroke-width=\".9\" stroke-linejoin=\"round\"/><rect x=\"26\" y=\"336\" width=\"14\" height=\"9\" rx=\"2\" fill=\"#3f6d8c\" stroke=\"rgba(45,35,25,.42)\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M40 340h6v4h-6z\" fill=\"#3f6d8c\"/><rect x=\"23\" y=\"358\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#f4f7fa\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".6\"/><path d=\"M27 364q7-5 14 0M27 370h14\" stroke=\"#3f6d8c\" stroke-width=\"1.4\" fill=\"none\"/><path d=\"M23 354V384\" stroke=\"#fff\" stroke-width=\"2\" opacity=\".5\"/>"
+    },
+    {
+     "id": "maceta",
+     "x": 452,
+     "y": 64,
+     "lx": 418,
+     "ly": 126,
+     "m": [
+      "illita"
+     ],
+     "es": {
+      "n": "Macetas de terracota",
+      "a": "Arcilla común cocida",
+      "t": "La terracota es arcilla cocida a baja temperatura y queda porosa: deja pasar el aire y el exceso de agua, de modo que las raíces respiran y no se encharcan.",
+      "s": "«Terracota» significa en italiano «tierra cocida»."
+     },
+     "en": {
+      "n": "Terracotta pots",
+      "a": "Fired common clay",
+      "t": "Terracotta is clay fired at a low temperature that stays porous: it lets air and excess water through, so roots can breathe and do not become waterlogged.",
+      "s": "«Terracotta» is Italian for «baked earth»."
+     },
+     "dib": "<path d=\"M404 147L400 126H436L432 147Z\" fill=\"url(#h3barro)\" stroke=\"rgba(45,35,25,.42)\" stroke-width=\".9\" stroke-linejoin=\"round\"/><rect x=\"398\" y=\"122\" width=\"40\" height=\"6\" rx=\"1\" fill=\"#c98f62\" stroke=\"rgba(45,35,25,.42)\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M418 122q-2-14-12-20M418 122q3-16 14-22M418 122V96\" stroke=\"#5f7a4c\" stroke-width=\"1.4\" fill=\"none\"/><ellipse cx=\"404\" cy=\"101\" rx=\"7\" ry=\"3.5\" fill=\"url(#h3verde)\" transform=\"rotate(-30 404 101)\"/><ellipse cx=\"433\" cy=\"99\" rx=\"7\" ry=\"3.5\" fill=\"url(#h3verde)\" transform=\"rotate(25 433 99)\"/><ellipse cx=\"418\" cy=\"93\" rx=\"4\" ry=\"6\" fill=\"url(#h3verde)\"/><path d=\"M406 130L409 145\" stroke=\"#fff\" stroke-width=\"2\" opacity=\".3\"/>"
+    },
+    {
+     "id": "ceramica",
+     "x": 470,
+     "y": 22,
+     "lx": 492,
+     "ly": 40,
+     "m": [
+      "caolinita",
+      "illita"
+     ],
+     "es": {
+      "n": "Cerámica decorativa",
+      "a": "Arcillas de alfarería y esmaltes",
+      "t": "Platos, azulejos pintados y figuras se modelan con arcilla, se decoran con esmaltes y se cuecen. La cerámica es a la vez arte, artesanía e industria.",
+      "s": "La cerámica de Talavera de la Reina y El Puente del Arzobispo está inscrita por la UNESCO como Patrimonio Cultural Inmaterial."
+     },
+     "en": {
+      "n": "Decorative ceramics",
+      "a": "Pottery clays and glazes",
+      "t": "Plates, painted tiles and figures are modelled in clay, decorated with glazes and fired. Ceramics are at once art, craft and industry.",
+      "s": "The ceramics of Talavera de la Reina and El Puente del Arzobispo are inscribed by UNESCO as Intangible Cultural Heritage."
+     },
+     "dib": "<circle cx=\"500\" cy=\"52\" r=\"24\" fill=\"url(#h3por)\" stroke=\"rgba(45,35,25,.42)\" stroke-width=\".9\" stroke-linejoin=\"round\"/><circle cx=\"500\" cy=\"52\" r=\"17\" fill=\"none\" stroke=\"#3f6d8c\" stroke-width=\"2\"/><path d=\"M490 52q10-14 20 0q-10 14-20 0Z\" fill=\"#c9a24b\" opacity=\".85\"/><circle cx=\"500\" cy=\"52\" r=\"3\" fill=\"#3f6d8c\"/><circle cx=\"521.0\" cy=\"52.0\" r=\"1.6\" fill=\"#3f6d8c\"/><circle cx=\"518.2\" cy=\"62.5\" r=\"1.6\" fill=\"#3f6d8c\"/><circle cx=\"510.5\" cy=\"70.2\" r=\"1.6\" fill=\"#3f6d8c\"/><circle cx=\"500.0\" cy=\"73.0\" r=\"1.6\" fill=\"#3f6d8c\"/><circle cx=\"489.5\" cy=\"70.2\" r=\"1.6\" fill=\"#3f6d8c\"/><circle cx=\"481.8\" cy=\"62.5\" r=\"1.6\" fill=\"#3f6d8c\"/><circle cx=\"479.0\" cy=\"52.0\" r=\"1.6\" fill=\"#3f6d8c\"/><circle cx=\"481.8\" cy=\"41.5\" r=\"1.6\" fill=\"#3f6d8c\"/><circle cx=\"489.5\" cy=\"33.8\" r=\"1.6\" fill=\"#3f6d8c\"/><circle cx=\"500.0\" cy=\"31.0\" r=\"1.6\" fill=\"#3f6d8c\"/><circle cx=\"510.5\" cy=\"33.8\" r=\"1.6\" fill=\"#3f6d8c\"/><circle cx=\"518.2\" cy=\"41.5\" r=\"1.6\" fill=\"#3f6d8c\"/><path d=\"M484 40q6-8 14-10\" stroke=\"#fff\" stroke-width=\"2.5\" opacity=\".6\" fill=\"none\"/>"
+    },
+    {
+     "id": "vasija",
+     "x": 536,
+     "y": 84,
+     "lx": 574,
+     "ly": 32,
+     "m": [
+      "illita"
+     ],
+     "es": {
+      "n": "Cazuelas y ollas de barro",
+      "a": "Arcilla común o refractaria cocida",
+      "t": "El barro cocido reparte el calor de forma uniforme y lo conserva mucho tiempo: por eso se usa desde hace milenios para guisos lentos.",
+      "s": "La alfarería tiene más de 15 000 años: es una de las primeras tecnologías de la humanidad."
+     },
+     "en": {
+      "n": "Clay casseroles and pots",
+      "a": "Fired common or refractory clay",
+      "t": "Fired clay spreads heat evenly and holds it for a long time: that is why it has been used for slow cooking for thousands of years.",
+      "s": "Pottery is more than 15,000 years old: it is one of humanity's first technologies."
+     },
+     "dib": "<path d=\"M562 40q-2-10 4-14h28q6 4 4 14Z\" fill=\"url(#h3barro)\" stroke=\"rgba(45,35,25,.42)\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M560 26h40\" stroke=\"#9c6a44\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M558 30q-5 2-2 6M602 30q5 2 2 6\" stroke=\"#9c6a44\" stroke-width=\"2\" fill=\"none\"/><path d=\"M576 22h8l-1 4h-6z\" fill=\"#8a5a38\"/>"
+    },
+    {
+     "id": "lapiz",
+     "x": 652,
+     "y": 74,
+     "lx": 614,
+     "ly": 16,
+     "m": [
+      "caolinita"
+     ],
+     "es": {
+      "n": "Lápices",
+      "a": "Arcilla mezclada con grafito",
+      "t": "La mina de un lápiz es grafito mezclado con arcilla y cocido. Cuanta más arcilla, más dura y clara es la mina.",
+      "s": "La mezcla de grafito y arcilla la ideó Nicolas-Jacques Conté en Francia en 1795."
+     },
+     "en": {
+      "n": "Pencils",
+      "a": "Clay mixed with graphite",
+      "t": "Pencil lead is graphite mixed with clay and fired. The more clay, the harder and paler the lead.",
+      "s": "The graphite and clay mixture was devised by Nicolas-Jacques Conté in France in 1795."
+     },
+     "dib": "<path d=\"M606 30L602 6\" stroke=\"#e0a93b\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M602 6l0.5 -4\" stroke=\"#3b3733\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M611 30L611 6\" stroke=\"#5f86a8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M611 6l0.5 -4\" stroke=\"#3b3733\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M616 30L621 6\" stroke=\"#b84a3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M621 6l0.5 -4\" stroke=\"#3b3733\" stroke-width=\"1.5\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "id": "ceras",
+     "x": 556,
+     "y": 236,
+     "lx": 557,
+     "ly": 276,
+     "m": [
+      "caolinita",
+      "talco"
+     ],
+     "es": {
+      "n": "Ceras y tizas de colores",
+      "a": "Caolín y talco",
+      "t": "El caolín y el talco son cargas de las ceras escolares y de muchas tizas de colores: les dan cuerpo, suavidad y un trazo uniforme."
+     },
+     "en": {
+      "n": "Wax crayons and coloured chalks",
+      "a": "Kaolin and talc",
+      "t": "Kaolin and talc are fillers in school crayons and many coloured chalks: they give them body, smoothness and an even line."
+     },
+     "dib": "<ellipse cx=\"557\" cy=\"290\" rx=\"18\" ry=\"3\" fill=\"rgba(40,30,20,.22)\" filter=\"url(#h3blur)\"/><ellipse cx=\"557\" cy=\"289.5\" rx=\"14.4\" ry=\"1.2\" fill=\"rgba(40,30,20,.35)\" filter=\"url(#h3blur1)\"/><rect x=\"541\" y=\"272\" width=\"32\" height=\"18\" rx=\"2\" fill=\"#e0a93b\" stroke=\"rgba(45,35,25,.42)\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M541 278h32\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".6\"/><rect x=\"544\" y=\"262\" width=\"4\" height=\"12\" rx=\"1.5\" fill=\"#b84a3a\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".6\"/><rect x=\"550\" y=\"262\" width=\"4\" height=\"12\" rx=\"1.5\" fill=\"#3f6d8c\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".6\"/><rect x=\"556\" y=\"262\" width=\"4\" height=\"12\" rx=\"1.5\" fill=\"#6f8f64\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".6\"/><rect x=\"562\" y=\"262\" width=\"4\" height=\"12\" rx=\"1.5\" fill=\"#8a5aa8\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".6\"/><rect x=\"568\" y=\"262\" width=\"4\" height=\"12\" rx=\"1.5\" fill=\"#e07b39\" stroke=\"rgba(45,35,25,.35)\" stroke-width=\".6\"/><path d=\"M546 284h22\" stroke=\"#fff\" stroke-width=\"2\"/>"
     }
    ],
    "cifras": [
