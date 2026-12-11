@@ -635,7 +635,7 @@ details.aport .destacados{margin:.6rem 0 .4rem;font-size:var(--f-s)}
 .cot-pasos{display:flex;justify-content:space-between;gap:1rem;margin:.6rem 0 0;font-size:var(--f-s)}
 .cot-pasos a{text-decoration:none;font-weight:500}
 .cot-obj,.cot-num{cursor:pointer}
-.cot-obj{transition:opacity .2s}.cot-lienzo.sel .cot-obj:not(.activo){opacity:.5}.cot-lienzo.sel .cot-obj:not(.activo):hover{opacity:.85}
+.cot-obj{transition:filter .2s}.cot-lienzo.sel .cot-obj:not(.activo){filter:saturate(.3) brightness(1.1) contrast(.8)}.cot-lienzo.sel .cot-obj:not(.activo):hover{filter:none}
 .cot-obj:focus{outline:none}.cot-obj:focus-visible{filter:drop-shadow(0 0 6px #1c1d1f)}
 .cot-num line{stroke:#3b3733;stroke-width:1.1}.cot-num .pt{fill:#3b3733}.cot-num .bo{fill:#fff;stroke:#3b3733;stroke-width:1.6}
 .cot-num text{fill:#3b3733;font:600 17px var(--sans)}
