@@ -724,3 +724,23 @@ details.aport .destacados{margin:.6rem 0 .4rem;font-size:var(--f-s)}
 
 .cot-mas-min{border-color:var(--terracota)}.cot-mas-min h2{display:flex;align-items:baseline;gap:.4rem}.cot-cerrar{margin-left:auto;border:0;background:none;font-size:1.6rem;line-height:1;cursor:pointer;color:var(--tinta2);padding:0 .3rem}
 @media (max-width:640px){.cot-otras-lista{columns:1}}
+
+/* Producción de arcillas en España */
+.prod-es{display:grid;grid-template-columns:repeat(auto-fill,minmax(20rem,1fr));gap:1rem;margin-top:1rem}
+.prod-it{background:#fff;border:1px solid var(--sepiolita);border-radius:12px;padding:1rem 1.1rem;min-width:0;font-size:var(--f-s)}
+.prod-it h3{margin:0 0 .3rem;display:flex;flex-wrap:wrap;gap:.4rem;align-items:baseline}
+.prod-min{font-size:var(--f-xs);font-weight:500;border:1px solid var(--sepiolita2);border-radius:999px;padding:.05rem .55rem;text-decoration:none;color:var(--tinta2)}
+.prod-total{margin:0 0 .6rem}.prod-total b{font-size:1.5rem;color:var(--terracota2)}.prod-total span{color:var(--tinta2)}
+.prod-et{font-size:var(--f-xs);font-weight:600;color:var(--tinta2);margin:.7rem 0 .3rem}
+.prod-barras{list-style:none;padding:0;margin:0}
+.prod-barras li{display:grid;grid-template-columns:minmax(0,9rem) 1fr auto;gap:.5rem;align-items:center;margin:.2rem 0;font-size:var(--f-xs)}
+.prod-n{overflow-wrap:anywhere}.prod-b{background:var(--caolin);height:.6rem;border-radius:999px;overflow:hidden}.prod-b i{display:block;height:100%;background:var(--terracota)}
+.prod-v{white-space:nowrap;font-variant-numeric:tabular-nums}
+.prod-nota{font-size:var(--f-xs);color:var(--tinta2);margin:.5rem 0 0}
+.prod-serie{display:flex;align-items:flex-end;gap:3px;height:3.4rem}
+.prod-serie span{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
+.prod-serie i{display:block;width:100%;background:var(--sepiolita2);border-radius:2px 2px 0 0}.prod-serie span:last-child i{background:var(--terracota)}
+.prod-serie small{font-size:.62rem;color:var(--tinta2)}
+.prod-dest{font-size:var(--f-xs);margin:0;line-height:1.5}
+.prod-emp{margin-top:.7rem;font-size:var(--f-xs)}.prod-emp summary{cursor:pointer;color:var(--terracota2);font-weight:500}.prod-emp ul{padding-left:1.1rem;margin:.4rem 0}
+.prod-fuente{margin-top:.8rem}
