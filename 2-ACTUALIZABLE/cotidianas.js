@@ -1,213 +1,1169 @@
 /* «Las arcillas en tu día a día»: escenas con objetos numerados, cifras, un día con arcillas y usos de cada arcilla.
-   Cada objeto: id, x/y (posición del número en el dibujo, lienzo 800 × 460), dib (dibujo SVG del objeto), es/en {n: objeto, a: qué arcilla, t: para qué y por qué, s: ¿sabías que…? (opcional)},
+   Cada objeto: id, x/y (posición del número), lx/ly (punto al que señala su línea; lienzo 800 × 460), dib (dibujo SVG del objeto), es/en {n: objeto, a: qué arcilla, t: para qué y por qué, s: ¿sabías que…? (opcional)},
    apl (id de la aplicación en datos.js, para el enlace «Saber más») y m (fichas de minerales).
-   Contenido basado en: Murray (2007) Applied Clay Mineralogy; Bergaya y Lagaly (2013) Handbook of Clay Science; Carretero y Pozo (2009, 2010) y López-Galindo et al. (2007), Applied Clay Science;
-   Galán (1996) y Álvarez et al. (2011), sobre sepiolita y palygorskita; Chiari et al. (2008), azul maya; Sellin y Leupin (2013), barreras de residuos; Scrivener et al. (2018), cementos LC3. */
+   Contenido basado en obras de referencia (Murray, 2007; Bergaya y Lagaly, 2013), revisiones en Applied Clay Science y Clay Minerals, artículos científicos y patentes. Todo dato nuevo debe tener respaldo bibliográfico. */
 window.COTIDIANAS = {
-escenas:[
-{id:"bano", es:"Baño y belleza", en:"Bathroom and beauty",
- icono:'<rect x="10" y="22" width="16" height="34" rx="5" fill="#fbfaf7"/><rect x="13" y="14" width="10" height="9" fill="#e4a3b4"/><path d="M32 36h26q-2 18-13 18q-11 0-13-18z" fill="#fbfaf7"/><rect x="42" y="8" width="7" height="24" rx="3" fill="#c0392b"/>',
- fondo:'<rect width="800" height="330" fill="#e6edf0"/><rect y="330" width="800" height="130" fill="#cdbfa9"/><rect x="500" y="190" width="270" height="10" rx="2" fill="#b59a7a"/>',
- items:[
-  {id:"azulejos",x:40,y:228,apl:"azulejos",m:["illita","caolinita"],
-   dib:'<rect y="200" width="800" height="130" fill="#cfe2e8"/><path d="M0 232H800M0 264H800M0 297H800M40 200V330M80 200V330M120 200V330M160 200V330M200 200V330M240 200V330M280 200V330M320 200V330M360 200V330M400 200V330M440 200V330M480 200V330M520 200V330M560 200V330M600 200V330M640 200V330M680 200V330M720 200V330M760 200V330" stroke="#b5ccd5" stroke-width="2"/>',
-   es:{n:"Azulejos y baldosas",a:"Arcillas illíticas y caoliníticas",t:"Se prensan en crudo y se cuecen hacia 1100–1200 °C. Al cocerse, la arcilla se transforma en una pieza dura, impermeable y fácil de limpiar, que después se recubre con un esmalte vidriado.",s:"España es uno de los mayores fabricantes de baldosas cerámicas del mundo, con Castellón como centro principal."},
-   en:{n:"Wall and floor tiles",a:"Illitic and kaolinitic clays",t:"They are pressed raw and fired at about 1100–1200 °C. On firing, the clay turns into a hard, impermeable, easy-to-clean piece, which is then covered with a glassy glaze.",s:"Spain is one of the world's largest makers of ceramic tiles, with Castellón as its main centre."}},
-  {id:"inodoro",x:160,y:176,apl:"ceramica",m:["caolinita","illita"],
-   dib:'<rect x="110" y="190" width="100" height="72" rx="8" fill="#fbfaf7" stroke="#9aa5ab" stroke-width="2"/><path d="M98 272h124q0 40-42 56l-5 36h-30l-5-36q-42-16-42-56z" fill="#fbfaf7" stroke="#9aa5ab" stroke-width="2"/><rect x="96" y="264" width="128" height="12" rx="6" fill="#eef1f2" stroke="#9aa5ab" stroke-width="2"/>',
-   es:{n:"Inodoro y lavabo",a:"Caolín y arcillas de bola, con feldespato y cuarzo",t:"La porcelana sanitaria se moldea con una pasta líquida de arcilla y se cuece por encima de 1200 °C. La arcilla da plasticidad para moldear y, al cocerse, forma cristales de mullita que dan resistencia; el resultado es una pieza vitrificada que no absorbe agua.",s:"Las arcillas de bola deben su nombre a que antes se cortaban en la cantera en bloques redondeados."},
-   en:{n:"Toilet and washbasin",a:"Kaolin and ball clays, with feldspar and quartz",t:"Sanitaryware is cast from a liquid clay slip and fired above 1200 °C. Clay gives plasticity for shaping and, on firing, forms mullite crystals that add strength; the result is a vitrified piece that does not absorb water.",s:"Ball clays owe their name to the rounded blocks in which they used to be cut in the pit."}},
-  {id:"lavabo",x:420,y:258,apl:"ceramica",m:["caolinita"],
-   dib:'<rect x="295" y="55" width="110" height="150" rx="55" fill="#d8e8ee" stroke="#9aa5ab" stroke-width="2"/><rect x="330" y="300" width="40" height="64" fill="#fbfaf7" stroke="#9aa5ab" stroke-width="2"/><path d="M290 262h120q-5 46-60 46q-55 0-60-46z" fill="#fbfaf7" stroke="#9aa5ab" stroke-width="2"/><rect x="345" y="240" width="10" height="24" rx="3" fill="#9aa5ab"/>',
-   es:{n:"Lavabo y vajilla de porcelana",a:"Caolín",t:"El caolín es una arcilla muy blanca formada casi solo por caolinita. Es el ingrediente que da a la porcelana su blancura; cocido a alta temperatura se vuelve duro, liso y translúcido si es fino.",s:"La palabra «caolín» viene de Gaoling, la colina china de la que salía la arcilla de la porcelana de Jingdezhen."},
-   en:{n:"Washbasin and porcelain",a:"Kaolin",t:"Kaolin is a very white clay made almost entirely of kaolinite. It gives porcelain its whiteness; fired at high temperature it becomes hard and smooth, and translucent when thin.",s:"The word \"kaolin\" comes from Gaoling, the Chinese hill that supplied the clay for Jingdezhen porcelain."}},
-  {id:"mascarilla",x:545,y:118,apl:"farmacia",m:["caolinita","montmorillonita"],
-   dib:'<rect x="515" y="140" width="60" height="50" rx="6" fill="#e9e2d4" stroke="#8a7d6b" stroke-width="2"/><rect x="510" y="128" width="70" height="16" rx="4" fill="#7f8f7a"/><rect x="525" y="155" width="40" height="20" rx="2" fill="#b9b08f"/>',
-   es:{n:"Mascarillas de arcilla",a:"Caolín, bentonita (montmorillonita) e illita",t:"Las arcillas absorben el exceso de grasa de la piel y retienen impurezas en su superficie. Por eso se usan en mascarillas faciales y productos para pieles grasas.",s:"Las arcillas para cosmética deben cumplir límites estrictos de metales y microorganismos."},
-   en:{n:"Clay face masks",a:"Kaolin, bentonite (montmorillonite) and illite",t:"Clays absorb excess oil from the skin and hold impurities on their surface. That is why they are used in face masks and products for oily skin.",s:"Clays for cosmetics must meet strict limits for metals and microorganisms."}},
-  {id:"talco",x:622,y:84,apl:"farmacia",m:["talco","caolinita"],
-   dib:'<rect x="600" y="110" width="44" height="80" rx="10" fill="#fff" stroke="#c9b9be" stroke-width="2"/><rect x="608" y="96" width="28" height="18" rx="4" fill="#e4a3b4"/><circle cx="616" cy="104" r="1.6" fill="#fff"/><circle cx="622" cy="102" r="1.6" fill="#fff"/><circle cx="628" cy="104" r="1.6" fill="#fff"/>',
-   es:{n:"Polvos y maquillaje",a:"Talco y caolín",t:"El talco es tan blando que se raya con la uña: es el mineral 1 de la escala de dureza de Mohs. Sus láminas resbalan unas sobre otras, por eso da tacto suave a polvos y maquillajes; el caolín ayuda a matificar y a fijar.",s:"El talco y la pirofilita son «primos» de las arcillas: tienen la misma estructura en láminas, pero sin carga ni agua entre ellas."},
-   en:{n:"Powders and make-up",a:"Talc and kaolin",t:"Talc is so soft it can be scratched with a fingernail: it is mineral 1 on the Mohs hardness scale. Its layers slide over each other, which gives powders and make-up a smooth feel; kaolin helps to mattify and set.",s:"Talc and pyrophyllite are \"cousins\" of the clays: they share the same layered structure, but with no charge or water between the layers."}},
-  {id:"esmalte",x:698,y:90,apl:"cargas",m:["hectorita","montmorillonita"],
-   dib:'<rect x="680" y="145" width="36" height="45" rx="6" fill="#c0392b"/><rect x="690" y="128" width="16" height="19" fill="#2a2b2e"/><rect x="686" y="100" width="24" height="30" rx="4" fill="#2a2b2e"/>',
-   es:{n:"Esmalte de uñas",a:"Hectorita y bentonita modificadas",t:"Una pequeña cantidad de arcilla modificada hace que el esmalte sea espeso en reposo y fluido al aplicarlo con el pincel (tixotropía), y evita que los pigmentos se depositen en el fondo del frasco.",s:"La hectorita toma su nombre de Hector, un pueblo de California donde se describió."},
-   en:{n:"Nail polish",a:"Modified hectorite and bentonite",t:"A small amount of modified clay makes the polish thick at rest and fluid when brushed on (thixotropy), and stops the pigments settling at the bottom of the bottle.",s:"Hectorite is named after Hector, a town in California where it was described."}}
- ]},
-{id:"cocina", es:"Cocina y mesa", en:"Kitchen and table",
- icono:'<ellipse cx="22" cy="46" rx="16" ry="5" fill="#fbfaf7"/><ellipse cx="22" cy="40" rx="16" ry="5" fill="#fbfaf7"/><path d="M36 30h20q0 16-10 18q-10-2-10-18z" fill="#c96a3e"/><rect x="44" y="8" width="7" height="22" rx="3" fill="#7a1f33"/>',
- fondo:'<rect width="800" height="300" fill="#f3ece2"/><rect y="215" width="800" height="85" fill="#e7dccb"/><rect y="300" width="800" height="22" fill="#7a5c44"/><rect y="322" width="800" height="138" fill="#a98466"/><path d="M200 322V460M400 322V460M600 322V460" stroke="#8a6a4f" stroke-width="3"/>',
- items:[
-  {id:"vajilla",x:120,y:236,apl:"ceramica",m:["caolinita"],
-   dib:'<ellipse cx="120" cy="294" rx="72" ry="10" fill="#fbfaf7" stroke="#9aa5ab" stroke-width="2"/><ellipse cx="120" cy="284" rx="72" ry="10" fill="#fbfaf7" stroke="#9aa5ab" stroke-width="2"/><ellipse cx="120" cy="274" rx="72" ry="10" fill="#fbfaf7" stroke="#9aa5ab" stroke-width="2"/><rect x="180" y="246" width="40" height="38" rx="7" fill="#fbfaf7" stroke="#9aa5ab" stroke-width="2"/><path d="M220 254q14 0 14 12t-14 12" fill="none" stroke="#9aa5ab" stroke-width="3"/>',
-   es:{n:"Platos y tazas",a:"Caolín, arcillas de bola, feldespato y cuarzo",t:"La loza, el gres y la porcelana se hacen con mezclas de arcillas que se moldean blandas y se endurecen al cocerse. Cuanto más alta es la temperatura y más fina la mezcla, menos poros tiene la pieza.",s:"Al cocerse por encima de unos 1000 °C, la caolinita forma agujas de mullita que actúan como el armazón de la porcelana."},
-   en:{n:"Plates and cups",a:"Kaolin, ball clays, feldspar and quartz",t:"Earthenware, stoneware and porcelain are made from clay mixtures that are shaped while soft and harden on firing. The higher the temperature and the finer the mix, the fewer pores the piece has.",s:"Fired above about 1000 °C, kaolinite forms needles of mullite that act as the framework of porcelain."}},
-  {id:"cazuela",x:305,y:228,apl:"estructural",m:["illita"],
-   dib:'<path d="M248 262h114q0 40-57 40q-57 0-57-40z" fill="#b4532a"/><ellipse cx="305" cy="262" rx="58" ry="10" fill="#c96a3e"/><path d="M246 266h-14M364 266h14" stroke="#b4532a" stroke-width="7" stroke-linecap="round"/>',
-   es:{n:"Cazuela de barro",a:"Arcillas comunes (illita, con óxidos de hierro)",t:"El barro rojo es arcilla común cocida a baja temperatura. Queda algo poroso y reparte bien el calor, por eso guisa despacio y conserva la temperatura en la mesa. El color rojo se debe al hierro de la arcilla.",s:"La alfarería es una de las artes más antiguas: hay vasijas de arcilla cocida de hace más de 15 000 años."},
-   en:{n:"Earthenware casserole",a:"Common clays (illite, with iron oxides)",t:"Red earthenware is common clay fired at low temperature. It stays slightly porous and spreads heat evenly, so it cooks slowly and keeps food warm at the table. The red colour comes from the iron in the clay.",s:"Pottery is one of the oldest crafts: there are fired clay vessels more than 15,000 years old."}},
-  {id:"botijo",x:452,y:150,apl:"estructural",m:["illita"],
-   dib:'<ellipse cx="450" cy="242" rx="50" ry="58" fill="#d9a679"/><rect x="438" y="172" width="24" height="22" rx="4" fill="#d9a679"/><path d="M482 210l26-26 7 7-24 26z" fill="#d9a679"/><path d="M418 196q32-48 64 0" fill="none" stroke="#c48f60" stroke-width="7"/>',
-   es:{n:"Botijo",a:"Arcilla común poco cocida",t:"Su barro es poroso: el agua rezuma por las paredes y se evapora fuera. La evaporación roba calor, así que el agua de dentro se enfría varios grados por debajo de la temperatura del aire, sin electricidad.",s:"Su funcionamiento se ha estudiado con las ecuaciones de transferencia de calor y de masa en revistas de ingeniería química."},
-   en:{n:"Botijo (clay water jug)",a:"Lightly fired common clay",t:"Its clay is porous: water seeps through the walls and evaporates outside. Evaporation takes heat away, so the water inside cools several degrees below the air temperature, with no electricity.",s:"How it works has been studied with heat and mass transfer equations in chemical engineering journals."}},
-  {id:"vino",x:590,y:128,apl:"alimentos",m:["montmorillonita"],
-   dib:'<rect x="560" y="172" width="34" height="128" rx="8" fill="#4a1f2b"/><rect x="570" y="142" width="14" height="34" rx="3" fill="#4a1f2b"/><path d="M620 236h38q0 32-19 36v22h12v5h-30v-5h12v-22q-19-4-19-36z" fill="#f7f3ec" stroke="#9aa5ab" stroke-width="2"/><path d="M623 248h32q-2 20-16 22q-14-2-16-22z" fill="#7a1f33"/>',
-   es:{n:"Vino (y zumos)",a:"Bentonita",t:"Antes de embotellar el vino se le añade bentonita: sus láminas, con carga negativa, atrapan las proteínas que podrían enturbiarlo. Luego la arcilla se deposita y se separa, y el vino queda limpio y estable.",s:"La bentonita no queda en el vino: se retira con los posos."},
-   en:{n:"Wine (and juices)",a:"Bentonite",t:"Before bottling, bentonite is added to wine: its negatively charged layers trap the proteins that could make it cloudy. The clay then settles and is removed, leaving the wine clear and stable.",s:"The bentonite does not stay in the wine: it is removed with the lees."}},
-  {id:"aceite",x:720,y:126,apl:"alimentos",m:["montmorillonita","palygorskita","sepiolita"],
-   dib:'<rect x="700" y="180" width="40" height="120" rx="10" fill="#d8b83a" fill-opacity=".85" stroke="#8a7a2a" stroke-width="2"/><rect x="710" y="156" width="20" height="28" rx="3" fill="#d8b83a" fill-opacity=".85" stroke="#8a7a2a" stroke-width="2"/><rect x="708" y="140" width="24" height="17" rx="3" fill="#3c5a2a"/>',
-   es:{n:"Aceites de semillas refinados",a:"Bentonita activada con ácido («tierras decolorantes»), palygorskita y sepiolita",t:"En el refinado de los aceites de girasol, soja o colza, la arcilla activada adsorbe pigmentos, jabones y restos metálicos que dan color y sabor indeseables. El aceite filtrado queda claro y más estable.",s:"Un gramo de estas arcillas tiene cientos de metros cuadrados de superficie donde se fijan las impurezas."},
-   en:{n:"Refined seed oils",a:"Acid-activated bentonite (\"bleaching earths\"), palygorskite and sepiolite",t:"When sunflower, soybean or rapeseed oil is refined, the activated clay adsorbs pigments, soaps and metal traces that cause unwanted colour and taste. The filtered oil is clear and more stable.",s:"One gram of these clays has hundreds of square metres of surface on which impurities are held."}}
- ]},
-{id:"salud", es:"Farmacia y balneario", en:"Pharmacy and spa",
- icono:'<circle cx="22" cy="22" r="14" fill="#fbfaf7"/><path d="M19 12h6v7h7v6h-7v7h-6v-7h-7v-6h7z" fill="#57864f"/><path d="M34 40h26v8q0 10-10 10h-6q-10 0-10-10z" fill="#fbfaf7"/><rect x="35" y="38" width="24" height="5" fill="#6b5a48"/>',
- fondo:'<rect width="460" height="300" fill="#eef2ef"/><rect x="460" width="340" height="300" fill="#e8e0d4"/><rect y="300" width="460" height="160" fill="#dfe6e2"/><rect x="460" y="300" width="340" height="160" fill="#cdbfa9"/><path d="M36 40h18v18h18v18h-18v18h-18v-18h-18v-18h18z" fill="#57864f"/><rect x="60" y="150" width="340" height="8" rx="2" fill="#b59a7a"/>',
- items:[
-  {id:"antidiarreico",x:140,y:205,apl:"farmacia",m:["montmorillonita","palygorskita","caolinita"],
-   dib:'<rect x="90" y="215" width="70" height="85" rx="4" fill="#fff" stroke="#7a9a8a" stroke-width="2"/><rect x="90" y="235" width="70" height="14" fill="#6fa48b"/><rect x="172" y="230" width="92" height="70" rx="3" fill="#f6f3ee" stroke="#7a9a8a" stroke-width="2"/><rect x="172" y="248" width="92" height="12" fill="#6fa48b"/>',
-   es:{n:"Antidiarreicos",a:"Esmectita (diosmectita), palygorskita y caolín",t:"Estas arcillas recubren la mucosa intestinal y retienen en su superficie agua, toxinas y algunos microorganismos. Por eso forman parte de medicamentos contra la diarrea que se toman en polvo disuelto en agua.",s:"El uso medicinal de las arcillas es muy antiguo: ya lo recogen textos de Mesopotamia, Egipto y la Grecia clásica."},
-   en:{n:"Antidiarrhoeals",a:"Smectite (diosmectite), palygorskite and kaolin",t:"These clays coat the intestinal lining and hold water, toxins and some microorganisms on their surface. That is why they are found in antidiarrhoeal medicines taken as a powder dissolved in water.",s:"The medicinal use of clays is very old: it already appears in texts from Mesopotamia, Egypt and classical Greece."}},
-  {id:"comprimidos",x:350,y:238,apl:"farmacia",m:["talco","caolinita"],
-   dib:'<rect x="290" y="250" width="120" height="50" rx="6" fill="#d4dde2" stroke="#8a99a1" stroke-width="2"/><g fill="#fff" stroke="#b8c3c9"><circle cx="310" cy="265" r="8"/><circle cx="337" cy="265" r="8"/><circle cx="364" cy="265" r="8"/><circle cx="391" cy="265" r="8"/><circle cx="310" cy="286" r="8"/><circle cx="337" cy="286" r="8"/><circle cx="364" cy="286" r="8"/><circle cx="391" cy="286" r="8"/></g>',
-   es:{n:"Comprimidos",a:"Talco, caolín y otras arcillas como excipientes",t:"En muchos comprimidos, el principio activo va acompañado de minerales que ayudan a fabricarlos: el talco hace que el polvo fluya y no se pegue a las máquinas, y algunas arcillas sirven de relleno o ayudan a que la pastilla se deshaga.",s:"Las arcillas también se estudian para liberar fármacos poco a poco, guardándolos entre sus láminas."},
-   en:{n:"Tablets",a:"Talc, kaolin and other clays as excipients",t:"In many tablets the active ingredient is accompanied by minerals that help to make them: talc makes the powder flow and stops it sticking to the machines, and some clays act as fillers or help the tablet break up.",s:"Clays are also being studied to release drugs slowly, by storing them between their layers."}},
-  {id:"cremas",x:290,y:98,apl:"farmacia",m:["montmorillonita","hectorita"],
-   dib:'<path d="M228 120h96l12 10-12 10h-96z" fill="#fff" stroke="#9aa5ab" stroke-width="2"/><rect x="336" y="122" width="22" height="16" rx="3" fill="#6fa48b"/>',
-   es:{n:"Pomadas, cremas y geles",a:"Bentonita y hectorita",t:"En agua, las láminas de estas arcillas se separan y forman una red que espesa la mezcla. Así se preparan geles, cremas y suspensiones estables, en los que los ingredientes no se separan.",s:"Este mismo efecto espesante se usa en pinturas y en los lodos de los sondeos petrolíferos."},
-   en:{n:"Ointments, creams and gels",a:"Bentonite and hectorite",t:"In water, the layers of these clays separate and form a network that thickens the mix. This is how stable gels, creams and suspensions are made, in which the ingredients do not separate.",s:"The same thickening effect is used in paints and in oil-well drilling muds."}},
-  {id:"peloide",x:640,y:282,apl:"farmacia",m:["montmorillonita","illita"],
-   dib:'<path d="M500 300h280v40q0 40-40 40h-200q-40 0-40-40z" fill="#fbfaf7" stroke="#9aa5ab" stroke-width="2"/><rect x="504" y="300" width="272" height="18" fill="#6b5a48"/><path d="M520 300q10-8 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0" fill="none" stroke="#857059" stroke-width="3"/>',
-   es:{n:"Barros terapéuticos (peloides)",a:"Arcillas mezcladas con agua mineromedicinal y maduradas",t:"En los balnearios se aplican barros calientes sobre la piel. Las arcillas retienen bien el calor y lo ceden poco a poco, lo que ayuda a relajar músculos y articulaciones. Su preparación y control son objeto de investigación científica.",s:"Los barros pueden «madurar» durante meses en contacto con el agua del manantial antes de usarse."},
-   en:{n:"Therapeutic muds (peloids)",a:"Clays mixed with mineral spring water and matured",t:"In spas, warm muds are applied to the skin. Clays hold heat well and release it slowly, which helps to relax muscles and joints. Their preparation and quality control are the subject of scientific research.",s:"Muds may \"mature\" for months in contact with the spring water before use."}}
- ]},
-{id:"mascota", es:"Mascotas y jardín", en:"Pets and garden",
- icono:'<path d="M14 52V34l6-8 2 8h12l2-8 6 8v18z" fill="#fbfaf7"/><path d="M44 40h16l-3 16h-10z" fill="#c0623a"/><path d="M52 40q-6-14 0-22q6 8 0 22" fill="#7fae7a"/>',
- fondo:'<rect width="400" height="330" fill="#efe7da"/><rect y="330" width="400" height="130" fill="#cdbfa9"/><rect x="400" width="400" height="300" fill="#d9ecf7"/><circle cx="720" cy="70" r="30" fill="#f3d27a"/>',
- items:[
-  {id:"suelo",x:740,y:350,apl:"agricultura",m:["montmorillonita","illita","caolinita"],
-   dib:'<rect x="400" y="300" width="400" height="160" fill="#7d5a3c"/><rect x="400" y="300" width="400" height="14" fill="#8fbd6a"/><g fill="#9a7552"><circle cx="440" cy="350" r="4"/><circle cx="520" cy="400" r="3"/><circle cx="600" cy="360" r="5"/><circle cx="680" cy="420" r="4"/><circle cx="760" cy="390" r="3"/><circle cx="470" cy="430" r="5"/></g>',
-   es:{n:"El suelo",a:"Esmectitas, illita, caolinita…",t:"Las arcillas son la parte más activa del suelo: retienen agua y nutrientes como el potasio, el calcio o el amonio, y los van cediendo a las raíces. Un suelo con algo de arcilla es más fértil y aguanta mejor la sequía.",s:"En la superficie de las arcillas también se fijan contaminantes, lo que ayuda a proteger las aguas subterráneas."},
-   en:{n:"The soil",a:"Smectites, illite, kaolinite…",t:"Clays are the most active part of the soil: they hold water and nutrients such as potassium, calcium or ammonium and release them to the roots. A soil with some clay is more fertile and copes better with drought.",s:"Pollutants are also held on clay surfaces, which helps to protect groundwater."}},
-  {id:"arena",x:118,y:318,apl:"absorbentes",m:["montmorillonita","sepiolita","palygorskita"],
-   dib:'<rect x="60" y="330" width="170" height="52" rx="8" fill="#6f97bd"/><rect x="66" y="326" width="158" height="12" rx="3" fill="#e4d9c6"/><path d="M160 330v-40q0-16 10-24l-4-18 12 12h14l12-12-4 18q10 8 10 24v40z" fill="#4a4038"/>',
-   es:{n:"Arena para gatos",a:"Bentonita, sepiolita y palygorskita",t:"La bentonita, al mojarse, hincha y forma terrones fáciles de retirar (arena aglomerante). La sepiolita y la palygorskita absorben líquidos y olores en sus canales internos sin deshacerse.",s:"España, con la sepiolita de Madrid y Toledo, es el primer productor mundial de sepiolita."},
-   en:{n:"Cat litter",a:"Bentonite, sepiolite and palygorskite",t:"When wet, bentonite swells and forms clumps that are easy to remove (clumping litter). Sepiolite and palygorskite absorb liquids and odours in their internal channels without falling apart.",s:"Spain, with the sepiolite of Madrid and Toledo, is the world's leading sepiolite producer."}},
-  {id:"pienso",x:305,y:362,apl:"pienso",m:["montmorillonita","sepiolita"],
-   dib:'<path d="M258 380h94l-10 26h-74z" fill="#b4532a"/><g fill="#a8743f"><circle cx="285" cy="378" r="5"/><circle cx="300" cy="374" r="5"/><circle cx="316" cy="378" r="5"/><circle cx="330" cy="375" r="4"/></g>',
-   es:{n:"Piensos",a:"Bentonita y sepiolita",t:"Se añaden en pequeñas cantidades a los piensos para que los gránulos sean firmes y no se deshagan, y porque algunas retienen micotoxinas, sustancias tóxicas producidas por hongos en los cereales.",s:"Su uso como aditivos en alimentación animal está regulado en la Unión Europea."},
-   en:{n:"Animal feed",a:"Bentonite and sepiolite",t:"They are added in small amounts to feed so that the pellets stay firm, and because some of them bind mycotoxins, toxic substances produced by moulds in cereals.",s:"Their use as feed additives is regulated in the European Union."}},
-  {id:"maceta",x:515,y:198,apl:"estructural",m:["illita"],
-   dib:'<path d="M470 254h90l-12 58h-66z" fill="#c0623a"/><rect x="465" y="242" width="100" height="14" rx="3" fill="#d0703f"/><ellipse cx="500" cy="222" rx="12" ry="24" fill="#7fae7a" transform="rotate(-25 500 222)"/><ellipse cx="530" cy="218" rx="12" ry="26" fill="#57864f" transform="rotate(20 530 218)"/>',
-   es:{n:"Macetas de barro",a:"Arcillas comunes",t:"La terracota es arcilla común cocida a baja temperatura. Sus poros dejan pasar el aire y algo de agua, lo que ayuda a que las raíces respiren y la tierra no se encharque.",s:"«Terracota» significa en italiano «tierra cocida»."},
-   en:{n:"Clay flowerpots",a:"Common clays",t:"Terracotta is common clay fired at low temperature. Its pores let air and some water through, which helps roots breathe and keeps the soil from waterlogging.",s:"\"Terracotta\" is Italian for \"baked earth\"."}},
-  {id:"vermiculita",x:640,y:218,apl:"agricultura",m:["vermiculita"],
-   dib:'<rect x="600" y="230" width="80" height="76" rx="6" fill="#e9e2d4" stroke="#8a7d6b" stroke-width="2"/><g fill="#c9a24b"><rect x="615" y="262" width="10" height="5" rx="2"/><rect x="633" y="270" width="12" height="5" rx="2"/><rect x="652" y="260" width="10" height="5" rx="2"/><rect x="622" y="282" width="12" height="5" rx="2"/><rect x="645" y="288" width="10" height="5" rx="2"/></g>',
-   es:{n:"Sustratos para plantas",a:"Vermiculita",t:"Al calentarla de golpe, el agua de entre sus láminas se convierte en vapor y la vermiculita se hincha como un acordeón. Queda un material muy ligero que retiene agua y aire, ideal para semilleros y sustratos.",s:"La misma vermiculita expandida se usa como aislante térmico y protector contra el fuego."},
-   en:{n:"Plant growing media",a:"Vermiculite",t:"When heated suddenly, the water between its layers turns to steam and vermiculite swells like an accordion. The result is a very light material that holds water and air, ideal for seedlings and potting mixes.",s:"The same expanded vermiculite is used for thermal insulation and fire protection."}}
- ]},
-{id:"ciudad", es:"Casa y ciudad", en:"Home and city",
- icono:'<path d="M6 30L22 16l16 14" fill="#8f3f22"/><rect x="10" y="30" width="24" height="24" fill="#b5532f"/><rect x="40" y="12" width="18" height="42" fill="#b8b6b0"/><rect x="44" y="18" width="4" height="5" fill="#dfe6ea"/><rect x="51" y="18" width="4" height="5" fill="#dfe6ea"/>',
- fondo:'<rect width="800" height="330" fill="#dceefa"/><rect y="330" width="800" height="30" fill="#cfc8bc"/><rect y="360" width="650" height="100" fill="#9a9a96"/><path d="M0 410H650" stroke="#e8e4dc" stroke-width="4" stroke-dasharray="30 22"/>',
- items:[
-  {id:"ladrillos",x:112,y:198,apl:"estructural",m:["illita"],
-   dib:'<rect x="80" y="172" width="220" height="158" fill="#b5532f"/><path d="M80 192H300M80 212H300M80 232H300M80 252H300M80 272H300M80 292H300M80 312H300" stroke="#d08a6a" stroke-width="2"/><rect x="170" y="262" width="40" height="68" fill="#6f2f18"/><rect x="105" y="210" width="40" height="34" fill="#dfe6ea"/><rect x="236" y="210" width="40" height="34" fill="#dfe6ea"/>',
-   es:{n:"Ladrillos",a:"Arcillas comunes (illita, con cuarzo, carbonatos y óxidos de hierro)",t:"Se moldean o extruyen con arcilla húmeda y se cuecen hacia 900–1000 °C. Al cocerse, las partículas se sueldan y el ladrillo gana resistencia; su color rojo procede del hierro.",s:"Los ladrillos de adobe, sin cocer, se usan desde hace unos 10 000 años; los cocidos, desde hace unos 5000."},
-   en:{n:"Bricks",a:"Common clays (illite, with quartz, carbonates and iron oxides)",t:"They are moulded or extruded from damp clay and fired at about 900–1000 °C. On firing, the particles fuse together and the brick gains strength; its red colour comes from iron.",s:"Unfired mud bricks have been used for about 10,000 years; fired ones for about 5,000."}},
-  {id:"tejas",x:190,y:118,apl:"estructural",m:["illita"],
-   dib:'<path d="M60 176L190 88L320 176z" fill="#8f3f22"/><path d="M90 158h200M120 138h140M150 118h80" stroke="#b5643c" stroke-width="3"/>',
-   es:{n:"Tejas",a:"Arcillas comunes",t:"Como los ladrillos, son arcilla cocida, pero más compacta para que no deje pasar el agua de lluvia ni se rompa con las heladas.",s:"La teja curva tradicional se llama «teja árabe»."},
-   en:{n:"Roof tiles",a:"Common clays",t:"Like bricks, they are fired clay, but more compact so that rainwater does not pass through and frost does not crack them.",s:"The traditional curved Spanish roof tile is called a \"teja árabe\" (Arab tile)."}},
-  {id:"cemento",x:455,y:82,apl:"cemento",m:["caolinita","illita"],
-   dib:'<rect x="380" y="62" width="150" height="268" fill="#b8b6b0"/><g fill="#dfe6ea"><rect x="398" y="82" width="28" height="30"/><rect x="442" y="82" width="28" height="30"/><rect x="486" y="82" width="28" height="30"/><rect x="398" y="132" width="28" height="30"/><rect x="442" y="132" width="28" height="30"/><rect x="486" y="132" width="28" height="30"/><rect x="398" y="182" width="28" height="30"/><rect x="442" y="182" width="28" height="30"/><rect x="486" y="182" width="28" height="30"/><rect x="398" y="232" width="28" height="30"/><rect x="486" y="232" width="28" height="30"/></g>',
-   es:{n:"Cemento y hormigón",a:"Arcillas (con caliza); arcillas calcinadas",t:"El cemento se fabrica cociendo caliza con arcilla, que aporta el silicio y el aluminio. Hoy se desarrollan cementos que sustituyen parte del clínker por arcilla caolinítica calcinada, con hasta un 40 % menos de emisiones de CO₂.",s:"La arcilla calcinada se comporta como las cenizas volcánicas que usaban los romanos para su hormigón."},
-   en:{n:"Cement and concrete",a:"Clays (with limestone); calcined clays",t:"Cement is made by firing limestone with clay, which provides silicon and aluminium. New cements replace part of the clinker with calcined kaolinitic clay, cutting CO₂ emissions by up to 40 %.",s:"Calcined clay behaves like the volcanic ash the Romans used in their concrete."}},
-  {id:"aislante",x:600,y:288,apl:"aislamiento",m:["illita","vermiculita"],
-   dib:'<g fill="#a0522d" stroke="#7a3c20"><circle cx="570" cy="318" r="11"/><circle cx="594" cy="320" r="10"/><circle cx="618" cy="318" r="11"/><circle cx="640" cy="321" r="9"/><circle cx="582" cy="302" r="10"/><circle cx="606" cy="300" r="11"/><circle cx="628" cy="303" r="9"/><circle cx="596" cy="284" r="9"/></g>',
-   es:{n:"Aislantes ligeros",a:"Arcilla expandida y vermiculita",t:"Algunas arcillas, cocidas muy deprisa, se hinchan por los gases que se liberan dentro y forman bolitas huecas, ligeras y aislantes. Se usan en rellenos, hormigones ligeros, cubiertas y jardineras.",s:"Una bolita de arcilla expandida flota en el agua."},
-   en:{n:"Lightweight insulation",a:"Expanded clay and vermiculite",t:"Some clays, fired very quickly, swell with the gases released inside and form hollow, light, insulating pellets. They are used for fills, lightweight concrete, roofs and planters.",s:"A pellet of expanded clay floats on water."}},
-  {id:"tunel",x:725,y:356,apl:"ingenieria",m:["montmorillonita"],
-   dib:'<rect x="650" y="330" width="150" height="130" fill="#8a6a4a"/><path d="M680 460v-58q45-56 90 0v58z" fill="#3a3a3c"/><path d="M690 452h70" stroke="#9aa5ab" stroke-width="4"/>',
-   es:{n:"Túneles, metro y cimientos",a:"Bentonita",t:"Al excavar túneles y pantallas de cimentación se usan lodos de bentonita: en reposo forman un gel que sostiene las paredes de la excavación, y al moverse vuelven a ser fluidos y se pueden bombear.",s:"Las mismas propiedades se aprovechan en los lodos de los sondeos de petróleo, agua o geotermia."},
-   en:{n:"Tunnels, underground railways and foundations",a:"Bentonite",t:"Bentonite slurries are used when digging tunnels and diaphragm walls: at rest they form a gel that supports the walls of the excavation, and when stirred they become fluid again and can be pumped.",s:"The same properties are used in drilling muds for oil, water and geothermal wells."}}
- ]},
-{id:"motor", es:"Coche, papel y tecnología", en:"Cars, paper and technology",
- icono:'<path d="M6 40l6-12q2-4 6-4h22q4 0 6 3l6 8 5 1q3 1 3 4v4H6z" fill="#6f97bd"/><circle cx="18" cy="46" r="6" fill="#fbfaf7"/><circle cx="46" cy="46" r="6" fill="#fbfaf7"/><rect x="44" y="6" width="14" height="22" rx="3" fill="#fbfaf7"/>',
- fondo:'<rect width="800" height="330" fill="#eceae6"/><rect y="330" width="800" height="130" fill="#bdbab3"/><rect x="505" y="275" width="110" height="8" rx="2" fill="#b59a7a"/>',
- items:[
-  {id:"catalizador",x:265,y:392,apl:"ceramica",m:["caolinita","talco"],
-   dib:'<rect x="225" y="346" width="84" height="24" rx="7" fill="#c9ced2" stroke="#8a99a1" stroke-width="2"/><path d="M237 346v24M249 346v24M261 346v24M273 346v24M285 346v24M297 346v24M225 358h84" stroke="#8a99a1" stroke-width="1.5"/>',
-   es:{n:"Catalizador del coche",a:"Caolín y talco (cordierita)",t:"El interior del catalizador es un panal cerámico de cordierita, que se fabrica cociendo caolín, talco y alúmina. Resiste los cambios bruscos de temperatura del tubo de escape y sirve de soporte a los metales que eliminan los gases contaminantes.",s:"Cada catalizador tiene miles de canales finísimos para que los gases toquen la mayor superficie posible."},
-   en:{n:"Car catalytic converter",a:"Kaolin and talc (cordierite)",t:"Inside the converter is a ceramic honeycomb of cordierite, made by firing kaolin, talc and alumina. It withstands the sudden temperature changes of the exhaust and carries the metals that remove polluting gases.",s:"Each converter has thousands of very fine channels so that the gases touch as much surface as possible."}},
-  {id:"coche",x:250,y:236,apl:"nanocompuestos",m:["montmorillonita","caolinita"],
-   dib:'<path d="M70 330l26-60q8-15 25-15h170q15 0 25 12l45 50 60 10q15 3 15 18v15H70z" fill="#6f97bd"/><path d="M130 268h70v-0l-6 32h-80zM212 268h70l30 32h-100z" fill="#dfe6ea"/><circle cx="130" cy="335" r="28" fill="#2a2b2e"/><circle cx="130" cy="335" r="11" fill="#9aa5ab"/><circle cx="390" cy="335" r="28" fill="#2a2b2e"/><circle cx="390" cy="335" r="11" fill="#9aa5ab"/>',
-   es:{n:"Neumáticos y piezas de plástico",a:"Caolín y montmorillonita modificada (nanoarcillas)",t:"El caolín se usa como carga para reforzar el caucho y los plásticos. Con láminas de arcilla separadas y repartidas dentro del plástico (nanocompuestos) se obtienen piezas más rígidas, ligeras y resistentes al calor.",s:"Una de las primeras piezas de nanocompuesto de arcilla se instaló en un coche japonés a comienzos de los años noventa."},
-   en:{n:"Tyres and plastic parts",a:"Kaolin and modified montmorillonite (nanoclays)",t:"Kaolin is used as a filler to reinforce rubber and plastics. With clay layers separated and spread through the plastic (nanocomposites), parts become stiffer, lighter and more heat-resistant.",s:"One of the first clay nanocomposite parts was fitted to a Japanese car in the early 1990s."}},
-  {id:"revista",x:560,y:158,apl:"papel",m:["caolinita"],
-   dib:'<rect x="520" y="170" width="80" height="105" rx="3" fill="#fbfaf7" stroke="#9aa5ab" stroke-width="2"/><rect x="530" y="182" width="60" height="44" fill="#c96a3e"/><path d="M530 238h60M530 248h50M530 258h56" stroke="#9aa5ab" stroke-width="3"/>',
-   es:{n:"Papel de revistas y libros",a:"Caolín",t:"El caolín rellena los huecos entre las fibras de celulosa y, aplicado como capa (estucado), da al papel brillo, blancura y una superficie lisa en la que la tinta no se corre. El papel de revista puede llevar una proporción importante de caolín.",s:"El papel es uno de los mayores consumidores de caolín del mundo."},
-   en:{n:"Magazine and book paper",a:"Kaolin",t:"Kaolin fills the gaps between cellulose fibres and, applied as a coating, gives paper gloss, whiteness and a smooth surface on which ink does not spread. Magazine paper can contain a large share of kaolin.",s:"Paper is one of the world's largest consumers of kaolin."}},
-  {id:"pintura",x:665,y:238,apl:"cargas",m:["caolinita","palygorskita","sepiolita"],
-   dib:'<rect x="630" y="252" width="70" height="78" rx="6" fill="#9aa5ab"/><ellipse cx="665" cy="252" rx="35" ry="8" fill="#6f97bd"/><path d="M640 256v22q0 6 5 6t5-6v-18" fill="#6f97bd"/>',
-   es:{n:"Pinturas",a:"Caolín, palygorskita, sepiolita y bentonita",t:"El caolín aporta blancura y opacidad y abarata el pigmento. Las arcillas fibrosas y la bentonita espesan la pintura para que no gotee del rodillo y no se asiente en el bote.",s:"Las pinturas mayas y muchos pigmentos antiguos ya mezclaban arcillas con colorantes."},
-   en:{n:"Paints",a:"Kaolin, palygorskite, sepiolite and bentonite",t:"Kaolin adds whiteness and opacity and saves pigment. Fibrous clays and bentonite thicken paint so that it does not drip from the roller or settle in the tin.",s:"Maya paints and many ancient pigments already mixed clays with colourants."}},
-  {id:"bateria",x:750,y:178,apl:"litio",m:["hectorita","illita"],
-   dib:'<rect x="725" y="190" width="50" height="90" rx="8" fill="#2a2b2e"/><rect x="730" y="198" width="40" height="70" rx="3" fill="#6f97bd"/><rect x="740" y="222" width="20" height="30" rx="3" fill="none" stroke="#fbfaf7" stroke-width="3"/><rect x="746" y="217" width="8" height="5" fill="#fbfaf7"/><rect x="743" y="236" width="14" height="13" fill="#7fae7a"/>',
-   es:{n:"Baterías de litio",a:"Arcillas con litio (esmectitas e illitas)",t:"Algunos depósitos de arcilla de origen volcánico concentran litio. Se investigan y desarrollan como nueva fuente de este metal, imprescindible para las baterías de móviles y coches eléctricos.",s:"Uno de los mayores recursos de litio de Estados Unidos, en Nevada, está en arcillas depositadas dentro de una antigua caldera volcánica."},
-   en:{n:"Lithium batteries",a:"Lithium-bearing clays (smectites and illites)",t:"Some clay deposits of volcanic origin concentrate lithium. They are being investigated and developed as a new source of this metal, which is essential for phone and electric-car batteries.",s:"One of the largest lithium resources in the United States, in Nevada, lies in clays deposited inside an ancient volcanic caldera."}}
- ]},
-{id:"planeta", es:"Medio ambiente y patrimonio", en:"Environment and heritage",
- icono:'<circle cx="22" cy="24" r="16" fill="#6f97bd"/><path d="M12 18q8-6 12 2t10 4" fill="none" stroke="#7fae7a" stroke-width="4"/><rect x="38" y="30" width="22" height="26" rx="3" fill="#e8dcc4"/><path d="M44 36h10v14h-10z" fill="#3f7fb3"/>',
- fondo:'<rect width="800" height="262" fill="#dceefa"/><rect y="262" width="800" height="198" fill="#8a6a4a"/><path d="M0 330q200-20 400 0t400 0" fill="none" stroke="#7a5c40" stroke-width="10"/><path d="M0 400q200 15 400 0t400 0" fill="none" stroke="#6f5238" stroke-width="10"/>',
- items:[
-  {id:"vertedero",x:170,y:182,apl:"ingenieria",m:["montmorillonita"],
-   dib:'<path d="M30 264q140 -14 280 0l-30 60h-220z" fill="#c7a77a"/><path d="M50 264q120-130 240 0z" fill="#9a8b6f"/><path d="M42 266q128 66 256 0" fill="none" stroke="#5d5248" stroke-width="8"/>',
-   es:{n:"Vertederos y balsas",a:"Bentonita",t:"El fondo de los vertederos y de muchas balsas se impermeabiliza con capas de bentonita, que al mojarse se hincha y cierra el paso al agua. Así se evita que los líquidos contaminados lleguen a las aguas subterráneas.",s:"Hay láminas fabricadas con una capa de bentonita entre dos geotextiles que se extienden como una alfombra."},
-   en:{n:"Landfills and ponds",a:"Bentonite",t:"The base of landfills and many ponds is sealed with bentonite layers, which swell when wet and block the passage of water. This stops polluted liquids from reaching groundwater.",s:"There are liners made of a bentonite layer between two geotextiles that are rolled out like a carpet."}},
-  {id:"residuos",x:420,y:308,apl:"barreras",m:["montmorillonita"],
-   dib:'<rect x="370" y="322" width="100" height="120" rx="10" fill="#c7a77a"/><rect x="395" y="342" width="50" height="80" rx="6" fill="#c9ced2" stroke="#8a99a1" stroke-width="2"/><path d="M420 290v32" stroke="#5d5248" stroke-width="10"/>',
-   es:{n:"Residuos radiactivos",a:"Bentonita",t:"En los almacenamientos geológicos profundos, los contenedores de residuos de alta actividad se rodean de bentonita compactada. Al hidratarse, sella los huecos, frena el paso del agua y retiene los elementos radiactivos durante miles de años.",s:"Investigadores españoles, entre ellos socios de la SEA, llevan décadas estudiando el comportamiento de estas barreras de bentonita."},
-   en:{n:"Radioactive waste",a:"Bentonite",t:"In deep geological repositories, high-level waste canisters are surrounded by compacted bentonite. As it takes up water it seals the gaps, slows water flow and retains radioactive elements for thousands of years.",s:"Spanish researchers, including SEA members, have studied the behaviour of these bentonite barriers for decades."}},
-  {id:"agua",x:600,y:206,apl:"agua",m:["montmorillonita","sepiolita","palygorskita"],
-   dib:'<ellipse cx="600" cy="248" rx="58" ry="16" fill="#6f97bd" stroke="#4b7398" stroke-width="3"/><path d="M542 248v16q58 24 116 0v-16" fill="#9aa5ab"/>',
-   es:{n:"Depuración del agua",a:"Bentonita, sepiolita, palygorskita y arcillas modificadas",t:"Las arcillas ayudan a que la suciedad en suspensión se agrupe y se deposite, y en su superficie retienen metales pesados, colorantes y otros contaminantes. Modificadas químicamente, también atrapan contaminantes orgánicos.",s:"Algunos filtros cerámicos de arcilla cocida se usan para potabilizar agua en zonas sin red de abastecimiento."},
-   en:{n:"Water treatment",a:"Bentonite, sepiolite, palygorskite and modified clays",t:"Clays help suspended dirt to clump and settle, and they hold heavy metals, dyes and other pollutants on their surface. When chemically modified, they also trap organic pollutants.",s:"Some fired-clay ceramic filters are used to make water drinkable in places without a water supply."}},
-  {id:"derrames",x:722,y:228,apl:"absorbentes",m:["sepiolita","palygorskita"],
-   dib:'<ellipse cx="722" cy="252" rx="62" ry="12" fill="#2a2b2e"/><g fill="#d8b56a"><circle cx="700" cy="248" r="3"/><circle cx="716" cy="252" r="3"/><circle cx="734" cy="247" r="3"/><circle cx="748" cy="253" r="3"/><circle cx="708" cy="256" r="3"/></g>',
-   es:{n:"Derrames de aceite y gasóleo",a:"Sepiolita y palygorskita",t:"Los granulados de estas arcillas fibrosas absorben aceites, combustibles y otros líquidos derramados en talleres, carreteras e industrias, y facilitan su recogida.",s:"Sus partículas en forma de fibra tienen canales internos que actúan como diminutas esponjas."},
-   en:{n:"Oil and diesel spills",a:"Sepiolite and palygorskite",t:"Granules of these fibrous clays absorb oils, fuels and other liquids spilled in workshops, on roads and in industry, and make them easy to collect.",s:"Their fibre-shaped particles have internal channels that act as tiny sponges."}},
-  {id:"azulmaya",x:648,y:48,apl:"azulmaya",m:["palygorskita"],
-   dib:'<rect x="660" y="40" width="120" height="110" rx="4" fill="#e8dcc4" stroke="#b49c7c" stroke-width="2"/><path d="M690 130v-40q0-14 12-18l-4-10h20l-4 10q12 4 12 18v40z" fill="#3f7fb3"/><circle cx="710" cy="56" r="9" fill="#3f7fb3"/><path d="M745 60h20M745 75h24M745 90h18" stroke="#c0623a" stroke-width="4"/>',
-   es:{n:"Azul maya",a:"Palygorskita con añil",t:"Los mayas calentaban palygorskita con añil y obtenían un azul intenso: las moléculas del colorante quedan protegidas dentro de los canales de la arcilla. Por eso ha resistido siglos de clima tropical en murales y esculturas.",s:"Se considera uno de los primeros nanocompuestos de la historia."},
-   en:{n:"Maya blue",a:"Palygorskite with indigo",t:"The Maya heated palygorskite with indigo to obtain an intense blue: the dye molecules are protected inside the clay's channels. That is why it has survived centuries of tropical climate on murals and sculptures.",s:"It is considered one of the first nanocomposites in history."}}
- ]}
-],
-cifras:[
- {v:"2 µm", es:"Tamaño máximo de una partícula de arcilla: unas cuarenta veces más fina que un cabello.", en:"Maximum size of a clay particle: about forty times finer than a hair."},
- {v:"≈ 750 m²", es:"Superficie de un gramo de montmorillonita, contando sus láminas: casi tres pistas de tenis.", en:"Surface area of one gram of montmorillonite, counting its layers: almost three tennis courts."},
- {v:"× 10", es:"La bentonita sódica puede hinchar más de diez veces su volumen al mojarse.", en:"Sodium bentonite can swell to more than ten times its volume when wet."},
- {v:"> 1200 °C", es:"Temperatura a la que se cuecen la porcelana y la loza sanitaria.", en:"Temperature at which porcelain and sanitaryware are fired."},
- {v:"+1000 años", en_v:"1,000+ years", es:"Tiempo que lleva resistiendo el azul maya en los murales, gracias a la palygorskita.", en:"How long Maya blue has lasted on murals, thanks to palygorskite."},
- {v:"1", es:"Dureza del talco en la escala de Mohs: el mineral más blando, se raya con la uña.", en:"Hardness of talc on the Mohs scale: the softest mineral, scratched with a fingernail."}
-],
-dia:[
- {h:"07:00", o:"bano/inodoro", es:"Te levantas y usas el inodoro y el lavabo: porcelana sanitaria hecha de caolín y arcillas de bola.", en:"You get up and use the toilet and washbasin: sanitaryware made from kaolin and ball clays."},
- {h:"07:30", o:"cocina/vajilla", es:"Desayunas en una taza de loza o porcelana.", en:"You have breakfast from an earthenware or porcelain cup."},
- {h:"08:15", o:"motor/catalizador", es:"Vas en coche o autobús: el catalizador limpia los gases gracias a un panal cerámico de caolín y talco.", en:"You go by car or bus: the catalytic converter cleans the exhaust thanks to a ceramic honeycomb of kaolin and talc."},
- {h:"09:00", o:"ciudad/ladrillos", es:"Llegas a un edificio de ladrillo y hormigón: arcilla cocida y cemento hecho con arcilla.", en:"You arrive at a brick and concrete building: fired clay, and cement made with clay."},
- {h:"11:00", o:"motor/revista", es:"Hojeas una revista: su papel brillante lleva caolín.", en:"You leaf through a magazine: its glossy paper contains kaolin."},
- {h:"14:00", o:"cocina/aceite", es:"Comes: el aceite de girasol se refinó con arcillas y el vino se clarificó con bentonita.", en:"Lunch: the sunflower oil was refined with clays and the wine was clarified with bentonite."},
- {h:"18:00", o:"mascota/arena", es:"Cambias la arena del gato: bentonita o sepiolita.", en:"You change the cat litter: bentonite or sepiolite."},
- {h:"22:00", o:"bano/mascarilla", es:"Antes de dormir, una mascarilla facial de arcilla y unos polvos de talco.", en:"Before bed, a clay face mask and some talc powder."}
-],
-porArcilla:[
- {m:"caolinita", es:{n:"Caolín (caolinita)",u:"Porcelana y vajilla, sanitarios, papel de revistas, pinturas, plásticos y caucho, catalizadores de coche, cosmética y medicamentos."}, en:{n:"Kaolin (kaolinite)",u:"Porcelain and tableware, sanitaryware, magazine paper, paints, plastics and rubber, car catalytic converters, cosmetics and medicines."}},
- {m:"montmorillonita", es:{n:"Bentonita (montmorillonita)",u:"Arena para gatos, clarificado del vino, refinado de aceites, túneles y sondeos, vertederos y residuos radiactivos, fundición, piensos, cremas y geles."}, en:{n:"Bentonite (montmorillonite)",u:"Cat litter, wine clarification, oil refining, tunnels and drilling, landfills and radioactive waste, foundry, animal feed, creams and gels."}},
- {m:"sepiolita", es:{n:"Sepiolita",u:"Arena para gatos, absorbentes de derrames, piensos, pinturas, refinado de aceites y espuma de mar para pipas."}, en:{n:"Sepiolite",u:"Cat litter, spill absorbents, animal feed, paints, oil refining and meerschaum for pipes."}},
- {m:"palygorskita", es:{n:"Palygorskita",u:"Absorbentes y arena para gatos, antidiarreicos, pinturas y espesantes, refinado de aceites y el azul maya."}, en:{n:"Palygorskite",u:"Absorbents and cat litter, antidiarrhoeals, paints and thickeners, oil refining and Maya blue."}},
- {m:"illita", es:{n:"Arcillas comunes (illita)",u:"Ladrillos, tejas, azulejos y baldosas, cazuelas, botijos y macetas, cemento y arcilla expandida."}, en:{n:"Common clays (illite)",u:"Bricks, roof tiles, wall and floor tiles, casseroles, water jugs and flowerpots, cement and expanded clay."}},
- {m:"talco", es:{n:"Talco",u:"Polvos y maquillaje, comprimidos, plásticos de coche, papel, pinturas y catalizadores."}, en:{n:"Talc",u:"Powders and make-up, tablets, car plastics, paper, paints and catalytic converters."}},
- {m:"vermiculita", es:{n:"Vermiculita",u:"Sustratos para plantas y semilleros, aislamiento térmico y protección contra el fuego."}, en:{n:"Vermiculite",u:"Potting mixes and seedlings, thermal insulation and fire protection."}},
- {m:"hectorita", es:{n:"Hectorita",u:"Esmalte de uñas, cosméticos, pinturas y espesantes; algunas arcillas con litio son fuente de este metal."}, en:{n:"Hectorite",u:"Nail polish, cosmetics, paints and thickeners; some lithium-bearing clays are a source of this metal."}},
- {m:"halloysita", es:{n:"Halloysita",u:"Porcelana fina y, en investigación, nanotubos para liberar fármacos y reforzar materiales."}, en:{n:"Halloysite",u:"Fine porcelain and, under research, nanotubes for drug release and reinforcing materials."}}
-]
+ "escenas": [
+  {
+   "id": "energia",
+   "es": "Energía e industria",
+   "en": "Energy and industry",
+   "icono": "<path d=\"M14 58L22 10h4l8 48\"/><path d=\"M16 44h16M18 30h12M20 18h8\"/><path d=\"M40 58V34h16v24M44 34v-8h8v8\"/>",
+   "fondo": "<rect width=\"800\" height=\"206\" fill=\"#eef2f4\"/><path d=\"M0 200Q100 194 200 200T400 200T600 198T800 200V250H0Z\" fill=\"#9e8468\"/><path d=\"M0 200Q100 194 200 200T400 200T600 198T800 200V250H0Z\" fill=\"url(#pdot)\"/><path d=\"M0 250H800V300H0Z\" fill=\"#c9b58f\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M0 250H800V300H0Z\" fill=\"url(#pdot)\"/><path d=\"M0 340H800V400H0Z\" fill=\"#c7b088\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M0 340H800V400H0Z\" fill=\"url(#pdot)\"/><path d=\"M0 400H800V460H0Z\" fill=\"#b0a99f\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M0 400H800V460H0Z\" fill=\"url(#pgran)\"/><path d=\"M0 200Q100 194 200 200T400 200T600 198T800 200\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/>",
+   "items": [
+    {
+     "id": "sello",
+     "x": 740,
+     "y": 290,
+     "lx": 700,
+     "ly": 322,
+     "apl": "barreras",
+     "m": [
+      "illita",
+      "montmorillonita"
+     ],
+     "es": {
+      "n": "Almacenamiento geológico de CO₂",
+      "a": "Rocas arcillosas (lutitas) como roca sello",
+      "t": "Para almacenar CO₂ bajo tierra se inyecta en rocas porosas profundas cubiertas por capas de arcilla compactada. Sus poros son tan finos que el gas no puede atravesarlas: la arcilla actúa como una tapa natural durante miles de años.",
+      "s": "En el proyecto Sleipner, en el mar del Norte, se inyecta CO₂ desde 1996 en una arenisca sellada por una potente capa de arcillas."
+     },
+     "en": {
+      "n": "Geological CO₂ storage",
+      "a": "Clay-rich rocks (shales) as caprock",
+      "t": "To store CO₂ underground it is injected into deep porous rocks capped by layers of compacted clay. Their pores are so fine that the gas cannot pass through: the clay acts as a natural lid for thousands of years.",
+      "s": "At the Sleipner project in the North Sea, CO₂ has been injected since 1996 into a sandstone sealed by a thick clay layer."
+     },
+     "dib": "<path d=\"M0 300H800V340H0Z\" fill=\"#8f8a80\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M0 300H800V340H0Z\" fill=\"url(#pshale)\"/><path d=\"M470 344Q520 338 560 341T650 344Q680 352 676 372Q600 382 520 378Q470 374 470 358Z\" fill=\"#c9d6e3\" fill-opacity=\".9\" stroke=\"#4b7398\" stroke-width=\"1\"/><rect x=\"556\" y=\"190\" width=\"8\" height=\"10\" fill=\"#c9ced2\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M560 200V352\" stroke=\"#4b7398\" stroke-width=\"3\"/><path d=\"M500 352V346M497 349l3-4 3 4\" fill=\"none\" stroke=\"#4b7398\" stroke-width=\"1\"/><path d=\"M600 352V346M597 349l3-4 3 4\" fill=\"none\" stroke=\"#4b7398\" stroke-width=\"1\"/><path d=\"M640 352V346M637 349l3-4 3 4\" fill=\"none\" stroke=\"#4b7398\" stroke-width=\"1\"/>"
+    },
+    {
+     "id": "sondeo",
+     "x": 60,
+     "y": 50,
+     "lx": 104,
+     "ly": 74,
+     "apl": "perforacion",
+     "m": [
+      "montmorillonita"
+     ],
+     "es": {
+      "n": "Lodos de perforación",
+      "a": "Bentonita",
+      "t": "En los sondeos de petróleo, gas, agua o geotermia se bombea un lodo de bentonita por el interior de la tubería. Enfría la broca, sube los detritos a la superficie, equilibra la presión del terreno y forma en la pared del pozo una película fina que evita pérdidas de fluido.",
+      "s": "El lodo es tixotrópico: si se detiene el bombeo, se convierte en gel y mantiene los detritos en suspensión en lugar de dejarlos caer al fondo."
+     },
+     "en": {
+      "n": "Drilling muds",
+      "a": "Bentonite",
+      "t": "In oil, gas, water and geothermal wells a bentonite mud is pumped down the drill pipe. It cools the bit, carries the cuttings to the surface, balances the formation pressure and forms a thin cake on the borehole wall that prevents fluid loss.",
+      "s": "The mud is thixotropic: if pumping stops it turns into a gel and keeps the cuttings suspended instead of letting them fall to the bottom."
+     },
+     "dib": "<rect x=\"106\" y=\"200\" width=\"8\" height=\"200\" fill=\"#a69d8d\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M110 200V396\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M110 240l-2-5h4z\" fill=\"#3b3733\"/><path d=\"M110 300l-2-5h4z\" fill=\"#3b3733\"/><path d=\"M110 360l-2-5h4z\" fill=\"#3b3733\"/><path d=\"M104 260l-2 5h4zM116 260l-2 5h4z\" fill=\"#6f675b\"/><path d=\"M104 330l-2 5h4zM116 330l-2 5h4z\" fill=\"#6f675b\"/><path d=\"M80 200L104 70H116L140 200\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M100.3 90H119.7\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M96.6 110H123.4\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M92.9 130H127.1\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M89.2 150H130.8\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M85.5 170H134.5\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M81.8 190H138.2\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M104.0 70L119.7 90\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M100.3 90L123.4 110\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M96.6 110L127.1 130\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M92.9 130L130.8 150\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M89.2 150L134.5 170\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M85.5 170L138.2 190\" stroke=\"#3b3733\" stroke-width=\".8\"/><rect x=\"70\" y=\"196\" width=\"80\" height=\"6\" fill=\"#c9ced2\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"100\" y=\"62\" width=\"20\" height=\"8\" fill=\"#c9ced2\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"158\" y=\"186\" width=\"70\" height=\"14\" fill=\"#a69d8d\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"158\" y=\"186\" width=\"70\" height=\"14\" fill=\"url(#pwave)\"/><path d=\"M150 192H158\" stroke=\"#8d9398\" stroke-width=\"3\"/>"
+    },
+    {
+     "id": "fcc",
+     "x": 540,
+     "y": 40,
+     "lx": 500,
+     "ly": 52,
+     "apl": "catalisis",
+     "m": [
+      "caolinita"
+     ],
+     "es": {
+      "n": "Catalizadores de refinería",
+      "a": "Caolín calcinado (metacaolín) transformado en zeolita",
+      "t": "El craqueo catalítico rompe las moléculas pesadas del petróleo para obtener gasolina y otros combustibles. Una parte importante de sus catalizadores se fabrica con microesferas de caolín calcinado, dentro de las cuales se hace crecer zeolita Y, el componente activo.",
+      "s": "Estas microesferas, de unas decenas de micras, circulan como un fluido entre el reactor y el regenerador miles de veces."
+     },
+     "en": {
+      "n": "Refinery catalysts",
+      "a": "Calcined kaolin (metakaolin) converted into zeolite",
+      "t": "Catalytic cracking breaks heavy petroleum molecules to obtain petrol and other fuels. A large share of its catalysts is made from calcined kaolin microspheres inside which zeolite Y, the active component, is grown.",
+      "s": "These microspheres, a few tens of microns across, circulate like a fluid between the reactor and the regenerator thousands of times."
+     },
+     "dib": "<rect x=\"258\" y=\"72\" width=\"26\" height=\"128\" rx=\"8\" fill=\"#c9ced2\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><line x1=\"258\" y1=\"92\" x2=\"284\" y2=\"92\" stroke=\"#3b3733\" stroke-width=\".8\"/><line x1=\"258\" y1=\"108\" x2=\"284\" y2=\"108\" stroke=\"#3b3733\" stroke-width=\".8\"/><line x1=\"258\" y1=\"124\" x2=\"284\" y2=\"124\" stroke=\"#3b3733\" stroke-width=\".8\"/><line x1=\"258\" y1=\"140\" x2=\"284\" y2=\"140\" stroke=\"#3b3733\" stroke-width=\".8\"/><line x1=\"258\" y1=\"156\" x2=\"284\" y2=\"156\" stroke=\"#3b3733\" stroke-width=\".8\"/><line x1=\"258\" y1=\"172\" x2=\"284\" y2=\"172\" stroke=\"#3b3733\" stroke-width=\".8\"/><line x1=\"258\" y1=\"188\" x2=\"284\" y2=\"188\" stroke=\"#3b3733\" stroke-width=\".8\"/><rect x=\"300\" y=\"96\" width=\"18\" height=\"104\" rx=\"5\" fill=\"#c9ced2\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"328\" y=\"118\" width=\"44\" height=\"82\" rx=\"10\" fill=\"#c9ced2\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M318 110H340V118M318 180H328\" fill=\"none\" stroke=\"#8d9398\" stroke-width=\"4\"/><rect x=\"380\" y=\"60\" width=\"10\" height=\"140\" fill=\"#b9b4ad\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M385 56q-4-10 4-16t2-14\" fill=\"none\" stroke=\"#9aa0a5\" stroke-width=\"1.4\"/><clipPath id=\"cFc\"><circle cx=\"450\" cy=\"95\" r=\"62\"/></clipPath><circle cx=\"450\" cy=\"95\" r=\"62\" fill=\"#fff\"/><g clip-path=\"url(#cFc)\"><rect x=\"380\" y=\"30\" width=\"140\" height=\"130\" fill=\"#f1efe9\"/><circle cx=\"420\" cy=\"70\" r=\"20\" fill=\"#e4ddcf\" stroke=\"#3b3733\" stroke-width=\"1.1\"/><path d=\"M412.0 63.0l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M426.0 60.0l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M420 74.0l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M429.0 72.0l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M413.0 75.0l3 3-3 3-3-3z\" fill=\"#7b8288\"/><circle cx=\"468\" cy=\"64\" r=\"16\" fill=\"#e4ddcf\" stroke=\"#3b3733\" stroke-width=\"1.1\"/><path d=\"M461.6 57.8l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M472.8 55.4l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M468 66.6l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M475.2 65.0l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M462.4 67.4l3 3-3 3-3-3z\" fill=\"#7b8288\"/><circle cx=\"444\" cy=\"112\" r=\"22\" fill=\"#e4ddcf\" stroke=\"#3b3733\" stroke-width=\"1.1\"/><path d=\"M435.2 104.6l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M450.6 101.3l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M444 116.7l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M453.9 114.5l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M436.3 117.8l3 3-3 3-3-3z\" fill=\"#7b8288\"/><circle cx=\"492\" cy=\"108\" r=\"15\" fill=\"#e4ddcf\" stroke=\"#3b3733\" stroke-width=\"1.1\"/><path d=\"M486.0 102.0l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M496.5 99.75l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M492 110.25l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M498.75 108.75l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M486.75 111.0l3 3-3 3-3-3z\" fill=\"#7b8288\"/><circle cx=\"404\" cy=\"128\" r=\"13\" fill=\"#e4ddcf\" stroke=\"#3b3733\" stroke-width=\"1.1\"/><path d=\"M398.8 122.4l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M407.9 120.45l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M404 129.55l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M409.85 128.25l3 3-3 3-3-3z\" fill=\"#7b8288\"/><path d=\"M399.45 130.2l3 3-3 3-3-3z\" fill=\"#7b8288\"/></g><circle cx=\"450\" cy=\"95\" r=\"62\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.6\"/><circle cx=\"352\" cy=\"130\" r=\"8\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><line x1=\"352\" y1=\"130\" x2=\"392\" y2=\"110\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/>"
+    },
+    {
+     "id": "litio",
+     "x": 660,
+     "y": 150,
+     "lx": 690,
+     "ly": 204,
+     "apl": "litio",
+     "m": [
+      "hectorita",
+      "illita"
+     ],
+     "es": {
+      "n": "Baterías de litio",
+      "a": "Arcillas con litio (esmectitas e illitas)",
+      "t": "Algunos depósitos de arcilla de origen volcánico concentran litio. Se investigan y desarrollan como nueva fuente de este metal, imprescindible para las baterías de móviles y coches eléctricos.",
+      "s": "Uno de los mayores recursos de litio de Estados Unidos, en Nevada, está en arcillas depositadas dentro de una antigua caldera volcánica."
+     },
+     "en": {
+      "n": "Lithium batteries",
+      "a": "Lithium-bearing clays (smectites and illites)",
+      "t": "Some clay deposits of volcanic origin concentrate lithium. They are being investigated and developed as a new source of this metal, which is essential for phone and electric-car batteries.",
+      "s": "One of the largest lithium resources in the United States, in Nevada, lies in clays deposited inside an ancient volcanic caldera."
+     },
+     "dib": "<path d=\"M640 200L660 214H680L692 224H732L744 214H764L780 200Z\" fill=\"#cbb79a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M660 214H764M680 224H744\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M640 200L660 214L680 214L692 224\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"700\" y=\"170\" width=\"44\" height=\"30\" fill=\"#e2ddd4\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M700 170l22-12 22 12\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/>"
+    }
+   ]
+  },
+  {
+   "id": "materiales",
+   "es": "Materiales avanzados",
+   "en": "Advanced materials",
+   "icono": "<circle cx=\"22\" cy=\"22\" r=\"14\"/><path d=\"M14 18h16M12 24h14M16 30h12\"/><path d=\"M38 40l10-6 10 6v12l-10 6-10-6z\"/>",
+   "fondo": "<rect width=\"800\" height=\"460\" fill=\"#f6f4f0\"/><rect x=\"10.0\" y=\"10.0\" width=\"253.3\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/><rect x=\"273.3\" y=\"10.0\" width=\"253.3\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/><rect x=\"536.7\" y=\"10.0\" width=\"253.3\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/><rect x=\"10.0\" y=\"235.0\" width=\"253.3\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/><rect x=\"273.3\" y=\"235.0\" width=\"253.3\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/><rect x=\"536.7\" y=\"235.0\" width=\"253.3\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/>",
+   "items": [
+    {
+     "id": "nanocompuesto",
+     "x": 32,
+     "y": 32,
+     "lx": 70,
+     "ly": 138,
+     "apl": "nanocompuestos",
+     "m": [
+      "montmorillonita"
+     ],
+     "es": {
+      "n": "Nanocompuestos polímero-arcilla",
+      "a": "Montmorillonita modificada (organoarcilla)",
+      "t": "Si las láminas de arcilla, de solo un nanómetro de espesor, se separan y se reparten dentro de un plástico, unos pocos gramos por cada cien bastan para hacerlo más rígido, más resistente al calor y menos permeable a los gases.",
+      "s": "Una de las primeras piezas de nanocompuesto de arcilla, una cubierta de nailon del motor, se instaló en un coche japonés a comienzos de los años noventa."
+     },
+     "en": {
+      "n": "Polymer-clay nanocomposites",
+      "a": "Modified montmorillonite (organoclay)",
+      "t": "If clay layers, just one nanometre thick, are separated and spread through a plastic, a few per cent is enough to make it stiffer, more heat-resistant and less permeable to gases.",
+      "s": "One of the first clay nanocomposite parts, a nylon engine cover, was fitted to a Japanese car in the early 1990s."
+     },
+     "dib": "<path d=\"M40.0 160.0l8-22q5-8 14-9l36-3q18-17 36-21l52-2q16 0 26 10l20 15 22 5q9 2 9 11v16Z\" fill=\"#d3d9de\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"78.0\" cy=\"162.0\" r=\"15\" fill=\"#3d3a37\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"206.0\" cy=\"162.0\" r=\"15\" fill=\"#3d3a37\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"192.0\" y=\"128.0\" width=\"40\" height=\"14\" rx=\"3\" fill=\"#c9a27a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><clipPath id=\"cNa\"><circle cx=\"210.0\" cy=\"62.0\" r=\"40\"/></clipPath><circle cx=\"210.0\" cy=\"62.0\" r=\"40\" fill=\"#fff\"/><g clip-path=\"url(#cNa)\"><rect x=\"160.0\" y=\"20.0\" width=\"110\" height=\"110\" fill=\"#efe7dc\"/><line x1=\"184.9\" y1=\"78.7\" x2=\"197.9\" y2=\"79.3\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"221.3\" y1=\"35.2\" x2=\"231.3\" y2=\"36.6\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"184.4\" y1=\"51.2\" x2=\"202.3\" y2=\"51.0\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"237.8\" y1=\"74.0\" x2=\"252.8\" y2=\"71.8\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"220.1\" y1=\"107.4\" x2=\"234.2\" y2=\"108.8\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"222.4\" y1=\"35.5\" x2=\"238.5\" y2=\"36.1\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"188.7\" y1=\"32.9\" x2=\"205.6\" y2=\"32.7\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"227.0\" y1=\"107.7\" x2=\"242.4\" y2=\"110.5\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"198.9\" y1=\"100.9\" x2=\"212.2\" y2=\"103.3\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"243.6\" y1=\"39.4\" x2=\"254.6\" y2=\"38.1\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"249.4\" y1=\"69.9\" x2=\"264.4\" y2=\"68.6\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"209.3\" y1=\"64.5\" x2=\"222.1\" y2=\"65.0\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"110.0\" x2=\"230.2\" y2=\"112.8\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"239.5\" y1=\"120.3\" x2=\"254.7\" y2=\"118.1\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"238.8\" y1=\"116.6\" x2=\"256.1\" y2=\"117.1\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"225.9\" y1=\"48.7\" x2=\"242.6\" y2=\"49.3\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"187.4\" y1=\"34.0\" x2=\"203.9\" y2=\"37.4\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"171.4\" y1=\"103.0\" x2=\"184.5\" y2=\"101.1\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"188.1\" y1=\"100.8\" x2=\"204.8\" y2=\"97.6\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"217.5\" y1=\"34.6\" x2=\"233.2\" y2=\"33.5\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"242.4\" y1=\"116.8\" x2=\"256.2\" y2=\"119.7\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"190.6\" y1=\"38.4\" x2=\"205.1\" y2=\"35.5\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"180.4\" y1=\"67.8\" x2=\"195.1\" y2=\"65.6\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"167.7\" y1=\"106.9\" x2=\"180.0\" y2=\"109.3\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"243.9\" y1=\"63.9\" x2=\"257.5\" y2=\"64.1\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"220.7\" y1=\"83.2\" x2=\"235.2\" y2=\"84.0\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"248.0\" y1=\"75.0\" x2=\"261.4\" y2=\"76.3\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"182.5\" y1=\"57.0\" x2=\"200.3\" y2=\"57.2\" stroke=\"#4f4a44\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></g><circle cx=\"210.0\" cy=\"62.0\" r=\"40\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.6\"/><circle cx=\"212.0\" cy=\"135.0\" r=\"8\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><line x1=\"212.0\" y1=\"135.0\" x2=\"210.0\" y2=\"102.0\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/>"
+    },
+    {
+     "id": "barrera",
+     "x": 295.3,
+     "y": 32,
+     "lx": 323.3,
+     "ly": 90,
+     "apl": "nanocompuestos",
+     "m": [],
+     "es": {
+      "n": "Barreras contra los gases",
+      "a": "Nanoláminas de arcilla en un recubrimiento",
+      "t": "Las láminas de arcilla, alineadas en una película, obligan a las moléculas de gas a dar un largo rodeo (camino tortuoso). Así se fabrican envases que conservan mejor los alimentos y recubrimientos que retienen el aire.",
+      "s": "Una pelota de tenis con el núcleo recubierto de nanoarcilla mantiene su presión y su bote durante más tiempo que una pelota normal."
+     },
+     "en": {
+      "n": "Gas barriers",
+      "a": "Clay nanoplatelets in a coating",
+      "t": "Clay platelets aligned in a film force gas molecules to take a long detour (tortuous path). This is how packaging that keeps food fresher and coatings that hold air are made.",
+      "s": "A tennis ball whose core is coated with nanoclay keeps its pressure and bounce for longer than a standard ball."
+     },
+     "dib": "<circle cx=\"353.33333333333337\" cy=\"130.0\" r=\"52\" fill=\"#d9e36a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"353.33333333333337\" cy=\"130.0\" r=\"40\" fill=\"#5b5753\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"353.33333333333337\" cy=\"130.0\" r=\"35\" fill=\"#fff\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"353.33333333333337\" cy=\"130.0\" r=\"37.5\" fill=\"none\" stroke=\"#5f86a8\" stroke-width=\"2.4\" stroke-dasharray=\"4 1.5\"/><path d=\"M303.33333333333337 112.0q22 18 0 40M403.33333333333337 112.0q-22 18 0 40\" fill=\"none\" stroke=\"#f4f2ee\" stroke-width=\"2\"/><rect x=\"423.33333333333337\" y=\"50.0\" width=\"100\" height=\"110\" fill=\"#f6f6f2\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><line x1=\"429.33333333333337\" y1=\"68.0\" x2=\"469.33333333333337\" y2=\"68.0\" stroke=\"#4f4a44\" stroke-width=\"3\"/><line x1=\"477.33333333333337\" y1=\"68.0\" x2=\"517.3333333333334\" y2=\"68.0\" stroke=\"#4f4a44\" stroke-width=\"3\"/><line x1=\"453.33333333333337\" y1=\"90.0\" x2=\"493.33333333333337\" y2=\"90.0\" stroke=\"#4f4a44\" stroke-width=\"3\"/><line x1=\"429.33333333333337\" y1=\"112.0\" x2=\"469.33333333333337\" y2=\"112.0\" stroke=\"#4f4a44\" stroke-width=\"3\"/><line x1=\"477.33333333333337\" y1=\"112.0\" x2=\"517.3333333333334\" y2=\"112.0\" stroke=\"#4f4a44\" stroke-width=\"3\"/><line x1=\"453.33333333333337\" y1=\"134.0\" x2=\"493.33333333333337\" y2=\"134.0\" stroke=\"#4f4a44\" stroke-width=\"3\"/><path d=\"M429.33333333333337 56.0V62.0H463.33333333333337V80.0H459.33333333333337V102.0H477.33333333333337V124.0H475.33333333333337V154.0\" fill=\"none\" stroke=\"#b84a3a\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/>"
+    },
+    {
+     "id": "ignifugo",
+     "x": 558.7,
+     "y": 32,
+     "lx": 588.7,
+     "ly": 82,
+     "apl": "nanocompuestos",
+     "m": [
+      "montmorillonita"
+     ],
+     "es": {
+      "n": "Cables y plásticos ignífugos",
+      "a": "Organoarcillas",
+      "t": "Al arder un plástico con arcilla, las láminas forman en la superficie una costra carbonizada que frena la salida de gases combustibles y la entrada de calor. Se usan en cubiertas de cables eléctricos y otros plásticos técnicos para retrasar la propagación del fuego.",
+      "s": "Combinadas con otros retardantes, permiten reducir la cantidad de aditivos halogenados."
+     },
+     "en": {
+      "n": "Fire-retardant cables and plastics",
+      "a": "Organoclays",
+      "t": "When a plastic containing clay burns, the layers form a charred crust on the surface that slows the escape of flammable gases and the entry of heat. They are used in electrical cable sheaths and other engineering plastics to delay the spread of fire.",
+      "s": "Combined with other retardants, they help reduce the amount of halogenated additives."
+     },
+     "dib": "<circle cx=\"631.6666666666667\" cy=\"125.0\" r=\"60\" fill=\"#8a8580\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><clipPath id=\"cCb\"><circle cx=\"631.6666666666667\" cy=\"125.0\" r=\"58\"/></clipPath><g clip-path=\"url(#cCb)\"><line x1=\"610.6\" y1=\"94.0\" x2=\"614.0\" y2=\"79.2\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"630.4\" y1=\"110.1\" x2=\"640.8\" y2=\"110.3\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"579.3\" y1=\"122.8\" x2=\"582.3\" y2=\"112.6\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"619.8\" y1=\"165.2\" x2=\"626.9\" y2=\"156.8\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"638.8\" y1=\"176.6\" x2=\"652.6\" y2=\"171.9\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"677.4\" y1=\"80.3\" x2=\"690.7\" y2=\"69.9\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"589.1\" y1=\"77.7\" x2=\"595.9\" y2=\"88.2\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"589.6\" y1=\"136.9\" x2=\"603.5\" y2=\"131.0\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"633.8\" y1=\"81.1\" x2=\"640.1\" y2=\"72.7\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"645.5\" y1=\"115.4\" x2=\"657.5\" y2=\"118.7\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"619.9\" y1=\"98.2\" x2=\"633.1\" y2=\"107.8\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"600.8\" y1=\"126.6\" x2=\"606.2\" y2=\"139.7\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"653.7\" y1=\"110.0\" x2=\"660.1\" y2=\"93.4\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"617.1\" y1=\"153.5\" x2=\"628.3\" y2=\"153.1\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"573.1\" y1=\"141.7\" x2=\"588.8\" y2=\"145.3\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"665.5\" y1=\"102.2\" x2=\"680.4\" y2=\"106.8\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"639.0\" y1=\"111.9\" x2=\"641.9\" y2=\"128.4\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"624.6\" y1=\"140.0\" x2=\"633.0\" y2=\"146.2\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"641.4\" y1=\"184.4\" x2=\"654.3\" y2=\"174.1\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"614.1\" y1=\"144.2\" x2=\"624.2\" y2=\"142.9\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"591.7\" y1=\"79.0\" x2=\"598.6\" y2=\"86.8\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"588.3\" y1=\"91.2\" x2=\"593.5\" y2=\"103.3\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"583.0\" y1=\"112.7\" x2=\"588.1\" y2=\"126.1\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"660.9\" y1=\"166.6\" x2=\"672.7\" y2=\"163.4\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"612.1\" y1=\"175.1\" x2=\"620.2\" y2=\"159.4\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"590.1\" y1=\"95.8\" x2=\"602.0\" y2=\"95.2\" stroke=\"#2f2d2b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></g><circle cx=\"631.6666666666667\" cy=\"125.0\" r=\"44\" fill=\"#f0ede6\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"631.7\" cy=\"103.0\" r=\"15\" fill=\"#d8d3c8\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"631.7\" cy=\"103.0\" r=\"9\" fill=\"#b8773f\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"650.7\" cy=\"136.0\" r=\"15\" fill=\"#d8d3c8\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"650.7\" cy=\"136.0\" r=\"9\" fill=\"#b8773f\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"612.6\" cy=\"136.0\" r=\"15\" fill=\"#d8d3c8\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"612.6\" cy=\"136.0\" r=\"9\" fill=\"#b8773f\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M706.6666666666667 80.0h70v90h-70z\" fill=\"#5d5853\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M706.6666666666667 80.0h70v14h-70z\" fill=\"#2f2d2b\"/><path d=\"M716.6666666666667 80.0q-4-10 2-18\" fill=\"none\" stroke=\"#b87a3a\" stroke-width=\"1.4\"/><path d=\"M728.6666666666667 80.0q-4-10 2-18\" fill=\"none\" stroke=\"#b87a3a\" stroke-width=\"1.4\"/><path d=\"M740.6666666666667 80.0q-4-10 2-18\" fill=\"none\" stroke=\"#b87a3a\" stroke-width=\"1.4\"/><path d=\"M752.6666666666667 80.0q-4-10 2-18\" fill=\"none\" stroke=\"#b87a3a\" stroke-width=\"1.4\"/><path d=\"M764.6666666666667 80.0q-4-10 2-18\" fill=\"none\" stroke=\"#b87a3a\" stroke-width=\"1.4\"/>"
+    },
+    {
+     "id": "fibravidrio",
+     "x": 32,
+     "y": 257,
+     "lx": 90,
+     "ly": 299,
+     "apl": "ceramica",
+     "m": [
+      "caolinita"
+     ],
+     "es": {
+      "n": "Fibra de vidrio: palas eólicas y placas de circuito",
+      "a": "Caolín",
+      "t": "El caolín es uno de los ingredientes principales del vidrio tipo E, porque aporta sílice y alúmina. Con sus fibras se refuerzan las palas de los aerogeneradores, las placas de circuito impreso de los aparatos electrónicos, piezas de coche y materiales de construcción.",
+      "s": "Una placa de circuito impreso es, en esencia, tejido de fibra de vidrio impregnado de resina."
+     },
+     "en": {
+      "n": "Glass fibre: wind blades and circuit boards",
+      "a": "Kaolin",
+      "t": "Kaolin is one of the main ingredients of E-glass, because it provides silica and alumina. Its fibres reinforce wind-turbine blades, printed circuit boards in electronic devices, car parts and building materials.",
+      "s": "A printed circuit board is, essentially, glass-fibre fabric impregnated with resin."
+     },
+     "dib": "<path d=\"M76.0 440.0L78.0 315.0H82.0L84.0 440.0Z\" fill=\"#e9eaea\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M80.0 315.0l10.4 -59.1l5.9 1.0z\" fill=\"#fbfbfa\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M80.0 315.0l46.0 38.6l-3.9 4.6z\" fill=\"#fbfbfa\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M80.0 315.0l-56.4 20.5l-2.1 -5.6z\" fill=\"#fbfbfa\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"80.0\" cy=\"315.0\" r=\"6\" fill=\"#c9ced2\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"160.0\" y=\"345.0\" width=\"100\" height=\"70\" fill=\"#3f6b4f\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M166.0 355.0H210.0V361.0\" fill=\"none\" stroke=\"#c9a24b\" stroke-width=\"1\"/><path d=\"M166.0 365.0H210.0V371.0\" fill=\"none\" stroke=\"#c9a24b\" stroke-width=\"1\"/><path d=\"M166.0 375.0H210.0V381.0\" fill=\"none\" stroke=\"#c9a24b\" stroke-width=\"1\"/><path d=\"M166.0 385.0H210.0V391.0\" fill=\"none\" stroke=\"#c9a24b\" stroke-width=\"1\"/><path d=\"M166.0 395.0H210.0V401.0\" fill=\"none\" stroke=\"#c9a24b\" stroke-width=\"1\"/><rect x=\"218.0\" y=\"357.0\" width=\"30\" height=\"24\" fill=\"#2f2d2b\"/><path d=\"M160.0 415.0h100\" stroke=\"#e8e2cf\" stroke-width=\"3\"/><line x1=\"162.0\" y1=\"421.0\" x2=\"162.0\" y2=\"431.0\" stroke=\"#d9d3c0\" stroke-width=\"2\"/><line x1=\"169.0\" y1=\"421.0\" x2=\"169.0\" y2=\"431.0\" stroke=\"#d9d3c0\" stroke-width=\"2\"/><line x1=\"176.0\" y1=\"421.0\" x2=\"176.0\" y2=\"431.0\" stroke=\"#d9d3c0\" stroke-width=\"2\"/><line x1=\"183.0\" y1=\"421.0\" x2=\"183.0\" y2=\"431.0\" stroke=\"#d9d3c0\" stroke-width=\"2\"/><line x1=\"190.0\" y1=\"421.0\" x2=\"190.0\" y2=\"431.0\" stroke=\"#d9d3c0\" stroke-width=\"2\"/><line x1=\"197.0\" y1=\"421.0\" x2=\"197.0\" y2=\"431.0\" stroke=\"#d9d3c0\" stroke-width=\"2\"/><line x1=\"204.0\" y1=\"421.0\" x2=\"204.0\" y2=\"431.0\" stroke=\"#d9d3c0\" stroke-width=\"2\"/><line x1=\"211.0\" y1=\"421.0\" x2=\"211.0\" y2=\"431.0\" stroke=\"#d9d3c0\" stroke-width=\"2\"/><line x1=\"218.0\" y1=\"421.0\" x2=\"218.0\" y2=\"431.0\" stroke=\"#d9d3c0\" stroke-width=\"2\"/><line x1=\"225.0\" y1=\"421.0\" x2=\"225.0\" y2=\"431.0\" stroke=\"#d9d3c0\" stroke-width=\"2\"/><line x1=\"232.0\" y1=\"421.0\" x2=\"232.0\" y2=\"431.0\" stroke=\"#d9d3c0\" stroke-width=\"2\"/><line x1=\"239.0\" y1=\"421.0\" x2=\"239.0\" y2=\"431.0\" stroke=\"#d9d3c0\" stroke-width=\"2\"/><line x1=\"246.0\" y1=\"421.0\" x2=\"246.0\" y2=\"431.0\" stroke=\"#d9d3c0\" stroke-width=\"2\"/><line x1=\"253.0\" y1=\"421.0\" x2=\"253.0\" y2=\"431.0\" stroke=\"#d9d3c0\" stroke-width=\"2\"/>"
+    },
+    {
+     "id": "cordierita",
+     "x": 295.3,
+     "y": 257,
+     "lx": 333.3,
+     "ly": 299,
+     "apl": "ceramica",
+     "m": [
+      "caolinita",
+      "talco"
+     ],
+     "es": {
+      "n": "Catalizador del coche",
+      "a": "Caolín y talco (cordierita)",
+      "t": "El interior del catalizador es un panal cerámico de cordierita, que se fabrica cociendo caolín, talco y alúmina. Resiste los cambios bruscos de temperatura del tubo de escape y sirve de soporte a los metales que eliminan los gases contaminantes.",
+      "s": "Cada catalizador tiene miles de canales finísimos para que los gases toquen la mayor superficie posible."
+     },
+     "en": {
+      "n": "Car catalytic converter",
+      "a": "Kaolin and talc (cordierite)",
+      "t": "Inside the converter is a ceramic honeycomb of cordierite, made by firing kaolin, talc and alumina. It withstands the sudden temperature changes of the exhaust and carries the metals that remove polluting gases.",
+      "s": "Each converter has thousands of very fine channels so that the gases touch as much surface as possible."
+     },
+     "dib": "<path d=\"M313.33333333333337 295.0h120a20 50 0 0 1 0 100h-120z\" fill=\"#e9e5dc\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><ellipse cx=\"313.33333333333337\" cy=\"345.0\" rx=\"20\" ry=\"50\" fill=\"#e9ebec\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><clipPath id=\"cMo\"><ellipse cx=\"313.33333333333337\" cy=\"345.0\" rx=\"20\" ry=\"50\"/></clipPath><rect x=\"291.33333333333337\" y=\"293.0\" width=\"44\" height=\"104\" fill=\"url(#phex)\" clip-path=\"url(#cMo)\"/><clipPath id=\"cCe\"><circle cx=\"469.33333333333337\" cy=\"305.0\" r=\"50\"/></clipPath><circle cx=\"469.33333333333337\" cy=\"305.0\" r=\"50\" fill=\"#fff\"/><g clip-path=\"url(#cCe)\"><rect x=\"423.33333333333337\" y=\"245.0\" width=\"120\" height=\"120\" fill=\"#f0f1f2\"/><rect x=\"429.33333333333337\" y=\"251.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"429.33333333333337\" y=\"273.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"429.33333333333337\" y=\"295.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"429.33333333333337\" y=\"317.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"429.33333333333337\" y=\"339.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"451.33333333333337\" y=\"251.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"451.33333333333337\" y=\"273.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"451.33333333333337\" y=\"295.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"451.33333333333337\" y=\"317.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"451.33333333333337\" y=\"339.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"473.33333333333337\" y=\"251.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"473.33333333333337\" y=\"273.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"473.33333333333337\" y=\"295.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"473.33333333333337\" y=\"317.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"473.33333333333337\" y=\"339.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"495.33333333333337\" y=\"251.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"495.33333333333337\" y=\"273.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"495.33333333333337\" y=\"295.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"495.33333333333337\" y=\"317.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"495.33333333333337\" y=\"339.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"517.3333333333334\" y=\"251.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"517.3333333333334\" y=\"273.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"517.3333333333334\" y=\"295.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"517.3333333333334\" y=\"317.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/><rect x=\"517.3333333333334\" y=\"339.0\" width=\"17\" height=\"17\" fill=\"#fff\" stroke=\"#6d7277\" stroke-width=\"2.2\"/></g><circle cx=\"469.33333333333337\" cy=\"305.0\" r=\"50\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.6\"/><circle cx=\"313.33333333333337\" cy=\"335.0\" r=\"10\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><line x1=\"313.33333333333337\" y1=\"335.0\" x2=\"421.33333333333337\" y2=\"319.0\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/>"
+    },
+    {
+     "id": "aisladores",
+     "x": 558.7,
+     "y": 257,
+     "lx": 638.7,
+     "ly": 297,
+     "apl": "ceramica",
+     "m": [
+      "caolinita",
+      "illita"
+     ],
+     "es": {
+      "n": "Aisladores de alta tensión",
+      "a": "Caolín y arcillas de bola (porcelana eléctrica)",
+      "t": "Los aisladores que sujetan los cables de las líneas eléctricas son de porcelana: caolín, arcillas plásticas, feldespato y alúmina cocidos a alta temperatura. El resultado no conduce la electricidad, resiste esfuerzos mecánicos y aguanta la intemperie durante décadas.",
+      "s": "La forma de disco con faldones alarga el camino que tendría que recorrer una descarga por la superficie mojada."
+     },
+     "en": {
+      "n": "High-voltage insulators",
+      "a": "Kaolin and ball clays (electrical porcelain)",
+      "t": "The insulators that hold power-line cables are made of porcelain: kaolin, plastic clays, feldspar and alumina fired at high temperature. The result does not conduct electricity, withstands mechanical loads and lasts outdoors for decades.",
+      "s": "The disc shape with skirts lengthens the path a discharge would have to travel over the wet surface."
+     },
+     "dib": "<path d=\"M556.6666666666667 265.0H776.6666666666667\" stroke=\"#7b7f83\" stroke-width=\"6\"/><path d=\"M666.6666666666667 268.0V283.0\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M636.6666666666667 293.0Q666.6666666666667 279.0 696.6666666666667 293.0Q666.6666666666667 301.0 636.6666666666667 293.0Z\" fill=\"#a9634a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 293.0v10\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M636.6666666666667 311.0Q666.6666666666667 297.0 696.6666666666667 311.0Q666.6666666666667 319.0 636.6666666666667 311.0Z\" fill=\"#a9634a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 311.0v10\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M636.6666666666667 329.0Q666.6666666666667 315.0 696.6666666666667 329.0Q666.6666666666667 337.0 636.6666666666667 329.0Z\" fill=\"#a9634a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 329.0v10\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M636.6666666666667 347.0Q666.6666666666667 333.0 696.6666666666667 347.0Q666.6666666666667 355.0 636.6666666666667 347.0Z\" fill=\"#a9634a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 347.0v10\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M636.6666666666667 365.0Q666.6666666666667 351.0 696.6666666666667 365.0Q666.6666666666667 373.0 636.6666666666667 365.0Z\" fill=\"#a9634a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 365.0v10\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M636.6666666666667 383.0Q666.6666666666667 369.0 696.6666666666667 383.0Q666.6666666666667 391.0 636.6666666666667 383.0Z\" fill=\"#a9634a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 383.0v10\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M636.6666666666667 401.0Q666.6666666666667 387.0 696.6666666666667 401.0Q666.6666666666667 409.0 636.6666666666667 401.0Z\" fill=\"#a9634a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 401.0v10\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M636.6666666666667 419.0Q666.6666666666667 405.0 696.6666666666667 419.0Q666.6666666666667 427.0 636.6666666666667 419.0Z\" fill=\"#a9634a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M666.6666666666667 419.0v10\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M666.6666666666667 427.0V439.0\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M576.6666666666667 441.0Q666.6666666666667 431.0 766.6666666666667 441.0\" fill=\"none\" stroke=\"#5b5753\" stroke-width=\"3\"/>"
+    }
+   ]
+  },
+  {
+   "id": "salud",
+   "es": "Biomedicina y salud",
+   "en": "Biomedicine and health",
+   "icono": "<path d=\"M10 40l20-20a8 8 0 0 1 12 12L22 52a8 8 0 0 1-12-12z\"/><path d=\"M20 30l12 12\"/><circle cx=\"48\" cy=\"16\" r=\"3\"/><circle cx=\"54\" cy=\"26\" r=\"2\"/>",
+   "fondo": "<rect width=\"800\" height=\"460\" fill=\"#f6f4f0\"/><rect x=\"10.0\" y=\"10.0\" width=\"253.3\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/><rect x=\"273.3\" y=\"10.0\" width=\"253.3\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/><rect x=\"536.7\" y=\"10.0\" width=\"253.3\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/><rect x=\"10.0\" y=\"235.0\" width=\"253.3\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/><rect x=\"273.3\" y=\"235.0\" width=\"253.3\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/><rect x=\"536.7\" y=\"235.0\" width=\"253.3\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/>",
+   "items": [
+    {
+     "id": "hemostatico",
+     "x": 32,
+     "y": 32,
+     "lx": 50,
+     "ly": 102,
+     "apl": "farmacia",
+     "m": [
+      "caolinita"
+     ],
+     "es": {
+      "n": "Apósitos hemostáticos",
+      "a": "Caolín",
+      "t": "Algunas gasas para hemorragias graves están impregnadas de caolín. Al contacto con la sangre, la arcilla activa el factor XII, la proteína que pone en marcha la coagulación, y el coágulo se forma mucho antes.",
+      "s": "Son el apósito de referencia en la atención a heridos de las fuerzas armadas de Estados Unidos."
+     },
+     "en": {
+      "n": "Haemostatic dressings",
+      "a": "Kaolin",
+      "t": "Some gauzes for severe bleeding are impregnated with kaolin. On contact with blood the clay activates factor XII, the protein that starts coagulation, and a clot forms much sooner.",
+      "s": "They are the reference dressing for treating casualties in the US armed forces."
+     },
+     "dib": "<rect x=\"30.0\" y=\"100.0\" width=\"110\" height=\"80\" fill=\"#f7f5ef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M30.0 106.0H140.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M30.0 114.0H140.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M30.0 122.0H140.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M30.0 130.0H140.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M30.0 138.0H140.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M30.0 146.0H140.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M30.0 154.0H140.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M30.0 162.0H140.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M30.0 170.0H140.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M30.0 178.0H140.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M36.0 100.0V180.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M44.0 100.0V180.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M52.0 100.0V180.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M60.0 100.0V180.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M68.0 100.0V180.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M76.0 100.0V180.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M84.0 100.0V180.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M92.0 100.0V180.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M100.0 100.0V180.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M108.0 100.0V180.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M116.0 100.0V180.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M124.0 100.0V180.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><path d=\"M132.0 100.0V180.0\" stroke=\"#d9d4c8\" stroke-width=\"1\"/><rect x=\"30.0\" y=\"100.0\" width=\"110\" height=\"80\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><clipPath id=\"cHe\"><circle cx=\"215.0\" cy=\"115.0\" r=\"58\"/></clipPath><circle cx=\"215.0\" cy=\"115.0\" r=\"58\" fill=\"#fff\"/><g clip-path=\"url(#cHe)\"><rect x=\"150.0\" y=\"50.0\" width=\"130\" height=\"130\" fill=\"#f6e9e6\"/><ellipse cx=\"160.0\" cy=\"70.0\" rx=\"9\" ry=\"5\" fill=\"#c4584e\" stroke=\"#8a2f28\" stroke-width=\"1\" transform=\"rotate(0 160.0 70.0)\"/><ellipse cx=\"197.0\" cy=\"123.0\" rx=\"9\" ry=\"5\" fill=\"#c4584e\" stroke=\"#8a2f28\" stroke-width=\"1\" transform=\"rotate(47 197.0 123.0)\"/><ellipse cx=\"234.0\" cy=\"76.0\" rx=\"9\" ry=\"5\" fill=\"#c4584e\" stroke=\"#8a2f28\" stroke-width=\"1\" transform=\"rotate(94 234.0 76.0)\"/><ellipse cx=\"161.0\" cy=\"129.0\" rx=\"9\" ry=\"5\" fill=\"#c4584e\" stroke=\"#8a2f28\" stroke-width=\"1\" transform=\"rotate(141 161.0 129.0)\"/><ellipse cx=\"198.0\" cy=\"82.0\" rx=\"9\" ry=\"5\" fill=\"#c4584e\" stroke=\"#8a2f28\" stroke-width=\"1\" transform=\"rotate(8 198.0 82.0)\"/><ellipse cx=\"235.0\" cy=\"135.0\" rx=\"9\" ry=\"5\" fill=\"#c4584e\" stroke=\"#8a2f28\" stroke-width=\"1\" transform=\"rotate(55 235.0 135.0)\"/><ellipse cx=\"162.0\" cy=\"88.0\" rx=\"9\" ry=\"5\" fill=\"#c4584e\" stroke=\"#8a2f28\" stroke-width=\"1\" transform=\"rotate(102 162.0 88.0)\"/><ellipse cx=\"199.0\" cy=\"141.0\" rx=\"9\" ry=\"5\" fill=\"#c4584e\" stroke=\"#8a2f28\" stroke-width=\"1\" transform=\"rotate(149 199.0 141.0)\"/><ellipse cx=\"236.0\" cy=\"94.0\" rx=\"9\" ry=\"5\" fill=\"#c4584e\" stroke=\"#8a2f28\" stroke-width=\"1\" transform=\"rotate(16 236.0 94.0)\"/><ellipse cx=\"163.0\" cy=\"147.0\" rx=\"9\" ry=\"5\" fill=\"#c4584e\" stroke=\"#8a2f28\" stroke-width=\"1\" transform=\"rotate(63 163.0 147.0)\"/><ellipse cx=\"200.0\" cy=\"100.0\" rx=\"9\" ry=\"5\" fill=\"#c4584e\" stroke=\"#8a2f28\" stroke-width=\"1\" transform=\"rotate(110 200.0 100.0)\"/><ellipse cx=\"237.0\" cy=\"153.0\" rx=\"9\" ry=\"5\" fill=\"#c4584e\" stroke=\"#8a2f28\" stroke-width=\"1\" transform=\"rotate(157 237.0 153.0)\"/><ellipse cx=\"164.0\" cy=\"106.0\" rx=\"9\" ry=\"5\" fill=\"#c4584e\" stroke=\"#8a2f28\" stroke-width=\"1\" transform=\"rotate(24 164.0 106.0)\"/><ellipse cx=\"201.0\" cy=\"159.0\" rx=\"9\" ry=\"5\" fill=\"#c4584e\" stroke=\"#8a2f28\" stroke-width=\"1\" transform=\"rotate(71 201.0 159.0)\"/><path d=\"M160.0 60.0q40 14 110 -8\" fill=\"none\" stroke=\"#e8d27a\" stroke-width=\"1.3\"/><path d=\"M160.0 82.0q40 14 110 -8\" fill=\"none\" stroke=\"#e8d27a\" stroke-width=\"1.3\"/><path d=\"M160.0 104.0q40 14 110 -8\" fill=\"none\" stroke=\"#e8d27a\" stroke-width=\"1.3\"/><path d=\"M160.0 126.0q40 14 110 -8\" fill=\"none\" stroke=\"#e8d27a\" stroke-width=\"1.3\"/><path d=\"M160.0 148.0q40 14 110 -8\" fill=\"none\" stroke=\"#e8d27a\" stroke-width=\"1.3\"/><path d=\"M160.0 170.0q40 14 110 -8\" fill=\"none\" stroke=\"#e8d27a\" stroke-width=\"1.3\"/><line x1=\"201.6\" y1=\"122.2\" x2=\"218.9\" y2=\"120.9\" stroke=\"#f1efe8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"124.5\" x2=\"221.5\" y2=\"124.8\" stroke=\"#f1efe8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"223.1\" y1=\"149.4\" x2=\"232.9\" y2=\"145.1\" stroke=\"#f1efe8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"169.6\" y1=\"155.4\" x2=\"178.5\" y2=\"142.7\" stroke=\"#f1efe8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"255.8\" y1=\"164.3\" x2=\"270.6\" y2=\"167.9\" stroke=\"#f1efe8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"176.5\" y1=\"67.3\" x2=\"185.0\" y2=\"56.0\" stroke=\"#f1efe8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"178.9\" y1=\"87.0\" x2=\"189.1\" y2=\"86.2\" stroke=\"#f1efe8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"202.3\" y1=\"150.6\" x2=\"215.8\" y2=\"154.7\" stroke=\"#f1efe8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"208.9\" y1=\"135.9\" x2=\"221.1\" y2=\"129.8\" stroke=\"#f1efe8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"257.2\" y1=\"166.0\" x2=\"272.3\" y2=\"173.1\" stroke=\"#f1efe8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"192.7\" y1=\"90.1\" x2=\"200.4\" y2=\"80.4\" stroke=\"#f1efe8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"233.5\" y1=\"106.0\" x2=\"249.8\" y2=\"102.1\" stroke=\"#f1efe8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/></g><circle cx=\"215.0\" cy=\"115.0\" r=\"58\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.6\"/><circle cx=\"120.0\" cy=\"140.0\" r=\"8\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><line x1=\"120.0\" y1=\"140.0\" x2=\"158.0\" y2=\"128.0\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/>"
+    },
+    {
+     "id": "biotinta",
+     "x": 295.3,
+     "y": 32,
+     "lx": 385.3,
+     "ly": 50,
+     "apl": "farmacia",
+     "m": [
+      "hectorita",
+      "halloysita"
+     ],
+     "es": {
+      "n": "Biotintas para impresión 3D de tejidos",
+      "a": "Laponita (hectorita sintética), montmorillonita y halloysita",
+      "t": "En la bioimpresión 3D se depositan capa a capa hidrogeles con células para fabricar andamios de tejido. Las nanoarcillas hacen que la tinta fluya al salir de la boquilla y conserve después su forma, la refuerzan y, en el caso del hueso, favorecen su formación.",
+      "s": "La laponita forma en agua una estructura en «castillo de naipes» que le da su comportamiento de gel."
+     },
+     "en": {
+      "n": "Bioinks for 3D tissue printing",
+      "a": "Laponite (synthetic hectorite), montmorillonite and halloysite",
+      "t": "In 3D bioprinting, cell-laden hydrogels are deposited layer by layer to build tissue scaffolds. Nanoclays make the ink flow out of the nozzle and then keep its shape, reinforce it and, for bone, help it to form.",
+      "s": "In water, Laponite forms a \"house of cards\" structure that gives it its gel behaviour."
+     },
+     "dib": "<rect x=\"383.33333333333337\" y=\"30.0\" width=\"40\" height=\"60\" rx=\"4\" fill=\"#c9ced2\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M395.33333333333337 90.0L403.33333333333337 114.0L411.33333333333337 90.0Z\" fill=\"#9aa0a5\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M313.33333333333337 160.0\" /><line x1=\"323.33333333333337\" y1=\"190.0\" x2=\"483.33333333333337\" y2=\"190.0\" stroke=\"#7fae9c\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"333.33333333333337\" y1=\"188.0\" x2=\"333.33333333333337\" y2=\"188.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"361.33333333333337\" y1=\"188.0\" x2=\"361.33333333333337\" y2=\"188.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"389.33333333333337\" y1=\"188.0\" x2=\"389.33333333333337\" y2=\"188.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"417.33333333333337\" y1=\"188.0\" x2=\"417.33333333333337\" y2=\"188.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"445.33333333333337\" y1=\"188.0\" x2=\"445.33333333333337\" y2=\"188.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"473.33333333333337\" y1=\"188.0\" x2=\"473.33333333333337\" y2=\"188.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"329.33333333333337\" y1=\"180.0\" x2=\"489.33333333333337\" y2=\"180.0\" stroke=\"#7fae9c\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"339.33333333333337\" y1=\"178.0\" x2=\"339.33333333333337\" y2=\"178.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"367.33333333333337\" y1=\"178.0\" x2=\"367.33333333333337\" y2=\"178.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"395.33333333333337\" y1=\"178.0\" x2=\"395.33333333333337\" y2=\"178.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"423.33333333333337\" y1=\"178.0\" x2=\"423.33333333333337\" y2=\"178.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"451.33333333333337\" y1=\"178.0\" x2=\"451.33333333333337\" y2=\"178.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"479.33333333333337\" y1=\"178.0\" x2=\"479.33333333333337\" y2=\"178.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"335.33333333333337\" y1=\"170.0\" x2=\"495.33333333333337\" y2=\"170.0\" stroke=\"#7fae9c\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"345.33333333333337\" y1=\"168.0\" x2=\"345.33333333333337\" y2=\"168.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"373.33333333333337\" y1=\"168.0\" x2=\"373.33333333333337\" y2=\"168.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"401.33333333333337\" y1=\"168.0\" x2=\"401.33333333333337\" y2=\"168.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"429.33333333333337\" y1=\"168.0\" x2=\"429.33333333333337\" y2=\"168.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"457.33333333333337\" y1=\"168.0\" x2=\"457.33333333333337\" y2=\"168.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"485.33333333333337\" y1=\"168.0\" x2=\"485.33333333333337\" y2=\"168.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"341.33333333333337\" y1=\"160.0\" x2=\"501.33333333333337\" y2=\"160.0\" stroke=\"#7fae9c\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"351.33333333333337\" y1=\"158.0\" x2=\"351.33333333333337\" y2=\"158.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"379.33333333333337\" y1=\"158.0\" x2=\"379.33333333333337\" y2=\"158.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"407.33333333333337\" y1=\"158.0\" x2=\"407.33333333333337\" y2=\"158.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"435.33333333333337\" y1=\"158.0\" x2=\"435.33333333333337\" y2=\"158.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"463.33333333333337\" y1=\"158.0\" x2=\"463.33333333333337\" y2=\"158.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"491.33333333333337\" y1=\"158.0\" x2=\"491.33333333333337\" y2=\"158.0\" stroke=\"#5f8f7c\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M403.33333333333337 114.0V160.0\" stroke=\"#7fae9c\" stroke-width=\"4\" stroke-dasharray=\"2 3\"/><clipPath id=\"cLa\"><circle cx=\"481.33333333333337\" cy=\"72.0\" r=\"34\"/></clipPath><circle cx=\"481.33333333333337\" cy=\"72.0\" r=\"34\" fill=\"#fff\"/><g clip-path=\"url(#cLa)\"><rect x=\"443.33333333333337\" y=\"34.0\" width=\"80\" height=\"80\" fill=\"#eef4f1\"/><ellipse cx=\"453.33333333333337\" cy=\"44.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(0 453.33333333333337 44.0)\"/><ellipse cx=\"482.33333333333337\" cy=\"85.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(61 482.33333333333337 85.0)\"/><ellipse cx=\"511.33333333333337\" cy=\"64.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(122 511.33333333333337 64.0)\"/><ellipse cx=\"478.33333333333337\" cy=\"105.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(3 478.33333333333337 105.0)\"/><ellipse cx=\"507.33333333333337\" cy=\"84.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(64 507.33333333333337 84.0)\"/><ellipse cx=\"474.33333333333337\" cy=\"63.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(125 474.33333333333337 63.0)\"/><ellipse cx=\"503.33333333333337\" cy=\"104.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(6 503.33333333333337 104.0)\"/><ellipse cx=\"470.33333333333337\" cy=\"83.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(67 470.33333333333337 83.0)\"/><ellipse cx=\"499.33333333333337\" cy=\"62.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(128 499.33333333333337 62.0)\"/><ellipse cx=\"466.33333333333337\" cy=\"103.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(9 466.33333333333337 103.0)\"/><ellipse cx=\"495.33333333333337\" cy=\"82.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(70 495.33333333333337 82.0)\"/><ellipse cx=\"462.33333333333337\" cy=\"61.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(131 462.33333333333337 61.0)\"/><ellipse cx=\"491.33333333333337\" cy=\"102.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(12 491.33333333333337 102.0)\"/><ellipse cx=\"458.33333333333337\" cy=\"81.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(73 458.33333333333337 81.0)\"/><ellipse cx=\"487.33333333333337\" cy=\"60.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(134 487.33333333333337 60.0)\"/><ellipse cx=\"454.33333333333337\" cy=\"101.0\" rx=\"9\" ry=\"2.2\" fill=\"#3b3733\" transform=\"rotate(15 454.33333333333337 101.0)\"/></g><circle cx=\"481.33333333333337\" cy=\"72.0\" r=\"34\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.6\"/>"
+    },
+    {
+     "id": "halloysita",
+     "x": 558.7,
+     "y": 32,
+     "lx": 600.7,
+     "ly": 100,
+     "apl": "farmacia",
+     "m": [
+      "halloysita"
+     ],
+     "es": {
+      "n": "Nanotubos para liberar fármacos",
+      "a": "Halloysita",
+      "t": "La halloysita es una arcilla que se enrolla formando nanotubos huecos. Su interior puede cargarse con fármacos, antisépticos o anticorrosivos que salen poco a poco por los extremos, lo que permite dosis más prolongadas y localizadas.",
+      "s": "Su cavidad interior mide unos 15 nanómetros, unas cinco mil veces menos que el grosor de un cabello."
+     },
+     "en": {
+      "n": "Nanotubes for drug release",
+      "a": "Halloysite",
+      "t": "Halloysite is a clay that rolls up into hollow nanotubes. Its interior can be loaded with drugs, antiseptics or anticorrosives that leave slowly through the ends, allowing longer and more localised doses.",
+      "s": "Its inner cavity is about 15 nanometres across, some five thousand times less than the thickness of a hair."
+     },
+     "dib": "<path d=\"M580.6 110.9L725.5 72.1A6 14 -15 0 1 732.7 99.1L587.8 137.9A6 14 -15 0 1 580.6 110.9Z\" fill=\"#e6ddd0\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M582.7 118.6L727.6 79.8M585.8 130.2L730.7 91.4\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><ellipse cx=\"729.1\" cy=\"85.6\" rx=\"6\" ry=\"14\" transform=\"rotate(-15 729.1 85.6)\" fill=\"#f6f1e8\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"593.9\" cy=\"121.8\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"605.5\" cy=\"118.7\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"617.1\" cy=\"115.6\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"628.7\" cy=\"112.5\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"640.2\" cy=\"109.4\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"651.8\" cy=\"106.3\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"663.4\" cy=\"103.2\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"675.0\" cy=\"100.1\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"686.6\" cy=\"97.0\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"698.2\" cy=\"93.9\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"709.8\" cy=\"90.8\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"721.4\" cy=\"87.7\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"747.6666666666667\" cy=\"74.0\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"757.6666666666667\" cy=\"68.0\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"753.6666666666667\" cy=\"82.0\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"765.6666666666667\" cy=\"76.0\" r=\"2.2\" fill=\"#b84a3a\"/><path d=\"M594.2 148.5L703.1 163.8A6 14 8 0 1 699.2 191.5L590.3 176.2A6 14 8 0 1 594.2 148.5Z\" fill=\"#e6ddd0\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M593.0 156.4L702.0 171.7M591.4 168.3L700.3 183.6\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><ellipse cx=\"701.1\" cy=\"177.7\" rx=\"6\" ry=\"14\" transform=\"rotate(8 701.1 177.7)\" fill=\"#f6f1e8\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"602.1\" cy=\"163.7\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"614.0\" cy=\"165.4\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"625.9\" cy=\"167.1\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"637.8\" cy=\"168.7\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"649.6\" cy=\"170.4\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"661.5\" cy=\"172.1\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"673.4\" cy=\"173.8\" r=\"2.2\" fill=\"#b84a3a\"/><circle cx=\"685.3\" cy=\"175.4\" r=\"2.2\" fill=\"#b84a3a\"/>"
+    },
+    {
+     "id": "antidiarreico",
+     "x": 32,
+     "y": 257,
+     "lx": 66,
+     "ly": 319,
+     "apl": "farmacia",
+     "m": [
+      "montmorillonita",
+      "palygorskita",
+      "caolinita"
+     ],
+     "es": {
+      "n": "Antidiarreicos",
+      "a": "Esmectita (diosmectita), palygorskita y caolín",
+      "t": "Estas arcillas recubren la mucosa intestinal y retienen en su superficie agua, toxinas y algunos microorganismos. Por eso forman parte de medicamentos contra la diarrea que se toman en polvo disuelto en agua.",
+      "s": "El uso medicinal de las arcillas es muy antiguo: ya lo recogen textos de Mesopotamia, Egipto y la Grecia clásica."
+     },
+     "en": {
+      "n": "Antidiarrhoeals",
+      "a": "Smectite (diosmectite), palygorskite and kaolin",
+      "t": "These clays coat the intestinal lining and hold water, toxins and some microorganisms on their surface. That is why they are found in antidiarrhoeal medicines taken as a powder dissolved in water.",
+      "s": "The medicinal use of clays is very old: it already appears in texts from Mesopotamia, Egypt and classical Greece."
+     },
+     "dib": "<path d=\"M20.0 425.0V385.0Q32.0 295.0 44.0 385.0V385.0Q66.0 295.0 78.0 385.0V385.0Q100.0 295.0 112.0 385.0V385.0Q134.0 295.0 146.0 385.0V385.0Q168.0 295.0 180.0 385.0V385.0Q202.0 295.0 214.0 385.0V385.0Q236.0 295.0 248.0 385.0V385.0H260.0V425.0Z\" fill=\"#e8b9ae\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M20.0 381.0Q32.0 287.0 44.0 381.0Q66.0 287.0 78.0 381.0Q100.0 287.0 112.0 381.0Q134.0 287.0 146.0 381.0Q168.0 287.0 180.0 381.0Q202.0 287.0 214.0 381.0Q236.0 287.0 248.0 381.0\" fill=\"none\" stroke=\"#8a7a64\" stroke-width=\"5\" stroke-opacity=\".75\"/><path d=\"M20.0 425.0H260.0\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"50.0\" cy=\"275.0\" r=\"4\" fill=\"#7fa36b\"/><circle cx=\"80.0\" cy=\"285.0\" r=\"4\" fill=\"#7fa36b\"/><circle cx=\"110.0\" cy=\"295.0\" r=\"4\" fill=\"#7fa36b\"/><circle cx=\"140.0\" cy=\"275.0\" r=\"4\" fill=\"#7fa36b\"/><circle cx=\"170.0\" cy=\"285.0\" r=\"4\" fill=\"#7fa36b\"/><circle cx=\"200.0\" cy=\"295.0\" r=\"4\" fill=\"#7fa36b\"/><circle cx=\"230.0\" cy=\"275.0\" r=\"4\" fill=\"#7fa36b\"/>"
+    },
+    {
+     "id": "excipientes",
+     "x": 295.3,
+     "y": 257,
+     "lx": 339.3,
+     "ly": 295,
+     "apl": "farmacia",
+     "m": [
+      "talco",
+      "caolinita",
+      "montmorillonita"
+     ],
+     "es": {
+      "n": "Excipientes, cremas y geles",
+      "a": "Talco, caolín, bentonita y hectorita",
+      "t": "Muchos comprimidos llevan minerales que ayudan a fabricarlos: el talco hace que el polvo fluya y no se pegue a las máquinas, y algunas arcillas sirven de relleno o ayudan a que la pastilla se deshaga. En agua, las esmectitas forman redes que espesan cremas, geles y suspensiones.",
+      "s": "Las arcillas también se estudian para liberar fármacos poco a poco, guardándolos entre sus láminas."
+     },
+     "en": {
+      "n": "Excipients, creams and gels",
+      "a": "Talc, kaolin, bentonite and hectorite",
+      "t": "Many tablets contain minerals that help to make them: talc makes the powder flow and stops it sticking to the machines, and some clays act as fillers or help the tablet break up. In water, smectites form networks that thicken creams, gels and suspensions.",
+      "s": "Clays are also studied for releasing drugs slowly by storing them between their layers."
+     },
+     "dib": "<path d=\"M303.33333333333337 355.0a70 26 0 0 1 140 0v20a70 26 0 0 1 -140 0z\" fill=\"#fbfbf8\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><ellipse cx=\"373.33333333333337\" cy=\"355.0\" rx=\"70\" ry=\"26\" fill=\"#fff\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M303.33333333333337 367.0a70 26 0 0 0 140 0\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><rect x=\"463.33333333333337\" y=\"325.0\" width=\"58\" height=\"70\" rx=\"6\" fill=\"#eef3ef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"459.33333333333337\" y=\"315.0\" width=\"66\" height=\"14\" rx=\"3\" fill=\"#7d8f87\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><clipPath id=\"cTa\"><circle cx=\"378.33333333333337\" cy=\"295.0\" r=\"42\"/></clipPath><circle cx=\"378.33333333333337\" cy=\"295.0\" r=\"42\" fill=\"#fff\"/><g clip-path=\"url(#cTa)\"><rect x=\"333.33333333333337\" y=\"255.0\" width=\"90\" height=\"90\" fill=\"#fff\"/><circle cx=\"339.33333333333337\" cy=\"261.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"362.33333333333337\" cy=\"292.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"385.33333333333337\" cy=\"323.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"408.33333333333337\" cy=\"274.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"351.33333333333337\" cy=\"305.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"374.33333333333337\" cy=\"336.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"397.33333333333337\" cy=\"287.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"340.33333333333337\" cy=\"318.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"363.33333333333337\" cy=\"269.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"386.33333333333337\" cy=\"300.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"409.33333333333337\" cy=\"331.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"352.33333333333337\" cy=\"282.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"375.33333333333337\" cy=\"313.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"398.33333333333337\" cy=\"264.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"341.33333333333337\" cy=\"295.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"364.33333333333337\" cy=\"326.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"387.33333333333337\" cy=\"277.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"410.33333333333337\" cy=\"308.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"353.33333333333337\" cy=\"339.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"376.33333333333337\" cy=\"290.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"399.33333333333337\" cy=\"321.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><circle cx=\"342.33333333333337\" cy=\"272.0\" r=\"5\" fill=\"#d8cfbf\" stroke=\"#8a7d6b\" stroke-width=\".8\"/><line x1=\"344.0\" y1=\"315.6\" x2=\"359.1\" y2=\"314.7\" stroke=\"#5a564f\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"347.4\" y1=\"323.1\" x2=\"363.8\" y2=\"323.7\" stroke=\"#5a564f\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"374.0\" y1=\"280.7\" x2=\"383.4\" y2=\"277.1\" stroke=\"#5a564f\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"379.2\" y1=\"271.1\" x2=\"391.2\" y2=\"260.0\" stroke=\"#5a564f\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"349.9\" y1=\"257.8\" x2=\"364.0\" y2=\"268.9\" stroke=\"#5a564f\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"403.8\" y1=\"311.6\" x2=\"412.9\" y2=\"306.9\" stroke=\"#5a564f\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"369.9\" y1=\"272.4\" x2=\"386.4\" y2=\"266.1\" stroke=\"#5a564f\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"348.7\" y1=\"320.3\" x2=\"352.7\" y2=\"330.5\" stroke=\"#5a564f\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"368.2\" y1=\"304.4\" x2=\"380.9\" y2=\"303.9\" stroke=\"#5a564f\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"347.0\" y1=\"268.7\" x2=\"359.5\" y2=\"257.3\" stroke=\"#5a564f\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"396.7\" y1=\"268.8\" x2=\"404.8\" y2=\"284.6\" stroke=\"#5a564f\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"392.8\" y1=\"316.6\" x2=\"404.6\" y2=\"325.4\" stroke=\"#5a564f\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"342.6\" y1=\"304.3\" x2=\"353.7\" y2=\"291.9\" stroke=\"#5a564f\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"406.0\" y1=\"333.4\" x2=\"418.4\" y2=\"328.6\" stroke=\"#5a564f\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></g><circle cx=\"378.33333333333337\" cy=\"295.0\" r=\"42\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.6\"/>"
+    },
+    {
+     "id": "peloide",
+     "x": 558.7,
+     "y": 257,
+     "lx": 596.7,
+     "ly": 359,
+     "apl": "farmacia",
+     "m": [
+      "montmorillonita",
+      "illita"
+     ],
+     "es": {
+      "n": "Barros terapéuticos (peloides)",
+      "a": "Arcillas mezcladas con agua mineromedicinal y maduradas",
+      "t": "En los balnearios se aplican barros calientes sobre la piel. Las arcillas retienen bien el calor y lo ceden poco a poco, lo que ayuda a relajar músculos y articulaciones. Su preparación y control son objeto de investigación científica.",
+      "s": "Los barros pueden «madurar» durante meses en contacto con el agua del manantial antes de usarse."
+     },
+     "en": {
+      "n": "Therapeutic muds (peloids)",
+      "a": "Clays mixed with mineral spring water and matured",
+      "t": "In spas, warm muds are applied to the skin. Clays hold heat well and release it slowly, which helps to relax muscles and joints. Their preparation and quality control are the subject of scientific research.",
+      "s": "Muds may \"mature\" for months in contact with the spring water before use."
+     },
+     "dib": "<path d=\"M556.6666666666667 345.0H776.6666666666667V375.0Q776.6666666666667 411.0 742.6666666666667 411.0H590.6666666666667Q556.6666666666667 411.0 556.6666666666667 375.0Z\" fill=\"#fcfcfa\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M568.6666666666667 359.0H764.6666666666667V375.0Q764.6666666666667 399.0 740.6666666666667 399.0H592.6666666666667Q568.6666666666667 399.0 568.6666666666667 375.0Z\" fill=\"#7b6853\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M568.6666666666667 359.0H764.6666666666667V375.0Q764.6666666666667 399.0 740.6666666666667 399.0H592.6666666666667Q568.6666666666667 399.0 568.6666666666667 375.0Z\" fill=\"url(#pdot)\"/><path d=\"M616.6666666666667 349.0q-4-8 0-16t0-16\" fill=\"none\" stroke=\"#b07a5a\" stroke-width=\"1.3\"/><path d=\"M666.6666666666667 349.0q-4-8 0-16t0-16\" fill=\"none\" stroke=\"#b07a5a\" stroke-width=\"1.3\"/><path d=\"M716.6666666666667 349.0q-4-8 0-16t0-16\" fill=\"none\" stroke=\"#b07a5a\" stroke-width=\"1.3\"/><rect x=\"732.6666666666667\" y=\"295.0\" width=\"7\" height=\"70\" rx=\"3.5\" fill=\"#fcfcfa\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"736.1666666666667\" cy=\"369.0\" r=\"6\" fill=\"#b84a3a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M736.1666666666667 311.0V365.0\" stroke=\"#b84a3a\" stroke-width=\"2.5\"/>"
+    }
+   ]
+  },
+  {
+   "id": "ambiente",
+   "es": "Medio ambiente",
+   "en": "Environment",
+   "icono": "<path d=\"M4 26q14-6 28 0t28 0\"/><path d=\"M4 26v30h56V26\"/><path d=\"M32 26v16\"/><rect x=\"27\" y=\"42\" width=\"10\" height=\"10\" rx=\"2\"/>",
+   "fondo": "<rect width=\"800\" height=\"230\" fill=\"#eef2f4\"/><path d=\"M0 222Q100 214 200 222T400 222T600 220T800 222V262H0Z\" fill=\"#9e8468\"/><path d=\"M0 222Q100 214 200 222T400 222T600 220T800 222V262H0Z\" fill=\"url(#pdot)\"/><path d=\"M0 262H800V322H0Z\" fill=\"#b9a283\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M0 262H800V322H0Z\" fill=\"url(#ph)\"/><path d=\"M0 322H800V460H0Z\" fill=\"#b0a99f\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M0 322H800V460H0Z\" fill=\"url(#pgran)\"/><path d=\"M0 222Q100 214 200 222T400 222T600 220T800 222\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M0 282q50-3 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0\" fill=\"none\" stroke=\"#4b7398\" stroke-width=\"1\" stroke-dasharray=\"6 3\"/><path d=\"M60 274h12l-6 7z\" fill=\"#4b7398\"/>",
+   "items": [
+    {
+     "id": "vertedero",
+     "x": 155,
+     "y": 128,
+     "lx": 155,
+     "ly": 166,
+     "apl": "ingenieria",
+     "m": [
+      "montmorillonita"
+     ],
+     "es": {
+      "n": "Vertederos y balsas",
+      "a": "Bentonita",
+      "t": "El fondo de los vertederos y de muchas balsas se impermeabiliza con capas de bentonita, que al mojarse se hincha y cierra el paso al agua. Así se evita que los líquidos contaminados lleguen a las aguas subterráneas.",
+      "s": "Hay láminas fabricadas con una capa de bentonita entre dos geotextiles que se extienden como una alfombra."
+     },
+     "en": {
+      "n": "Landfills and ponds",
+      "a": "Bentonite",
+      "t": "The base of landfills and many ponds is sealed with bentonite layers, which swell when wet and block the passage of water. This stops polluted liquids from reaching groundwater.",
+      "s": "There are liners made of a bentonite layer between two geotextiles that are rolled out like a carpet."
+     },
+     "dib": "<path d=\"M40 222L82 270H228L270 222\" fill=\"none\" stroke=\"#8a7f6e\" stroke-width=\"7\"/><path d=\"M44 218L84 264H226L266 218\" fill=\"none\" stroke=\"#2f2d2b\" stroke-width=\"1.6\"/><path d=\"M48 218L86 260H224L262 218Q155 140 48 218Z\" fill=\"#9d9384\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M48 218L86 260H224L262 218Q155 140 48 218Z\" fill=\"url(#ph2)\"/><path d=\"M48 218Q155 140 262 218\" fill=\"none\" stroke=\"#6f8f64\" stroke-width=\"5\"/><circle cx=\"155\" cy=\"257\" r=\"4\" fill=\"#fff\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/>"
+    },
+    {
+     "id": "residuos",
+     "x": 624,
+     "y": 334,
+     "lx": 598,
+     "ly": 356,
+     "apl": "barreras",
+     "m": [
+      "montmorillonita"
+     ],
+     "es": {
+      "n": "Residuos radiactivos",
+      "a": "Bentonita",
+      "t": "En los almacenamientos geológicos profundos, los contenedores de residuos de alta actividad se rodean de bentonita compactada. Al hidratarse, sella los huecos, frena el paso del agua y retiene los elementos radiactivos durante miles de años.",
+      "s": "Investigadores españoles, entre ellos socios de la SEA, llevan décadas estudiando el comportamiento de estas barreras de bentonita."
+     },
+     "en": {
+      "n": "Radioactive waste",
+      "a": "Bentonite",
+      "t": "In deep geological repositories, high-level waste canisters are surrounded by compacted bentonite. As it takes up water it seals the gaps, slows water flow and retains radioactive elements for thousands of years.",
+      "s": "Spanish researchers, including SEA members, have studied the behaviour of these bentonite barriers for decades."
+     },
+     "dib": "<rect x=\"394\" y=\"222\" width=\"12\" height=\"160\" fill=\"#dcd8d1\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"330\" y=\"382\" width=\"160\" height=\"34\" fill=\"#dcd8d1\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"396\" y=\"416\" width=\"28\" height=\"40\" fill=\"#c9ad83\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"396\" y=\"416\" width=\"28\" height=\"40\" fill=\"url(#pdot)\"/><rect x=\"404\" y=\"422\" width=\"12\" height=\"28\" rx=\"2\" fill=\"#b8773f\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><clipPath id=\"cKb\"><circle cx=\"560\" cy=\"398\" r=\"52\"/></clipPath><circle cx=\"560\" cy=\"398\" r=\"52\" fill=\"#fff\"/><g clip-path=\"url(#cKb)\"><rect x=\"500\" y=\"340\" width=\"120\" height=\"120\" fill=\"#b3aca2\"/><rect x=\"500\" y=\"340\" width=\"120\" height=\"120\" fill=\"url(#pgran)\"/><circle cx=\"560\" cy=\"398\" r=\"34\" fill=\"#c9ad83\"/><circle cx=\"560\" cy=\"398\" r=\"34\" fill=\"url(#pdot)\"/><circle cx=\"560\" cy=\"398\" r=\"16\" fill=\"#b8773f\" stroke=\"#3b3733\" stroke-width=\"1.2\"/><circle cx=\"560\" cy=\"398\" r=\"11\" fill=\"#8d9398\"/></g><circle cx=\"560\" cy=\"398\" r=\"52\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.6\"/><circle cx=\"410\" cy=\"436\" r=\"9\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><line x1=\"410\" y1=\"436\" x2=\"508\" y2=\"404\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/>"
+    },
+    {
+     "id": "agua",
+     "x": 495,
+     "y": 150,
+     "lx": 495,
+     "ly": 190,
+     "apl": "agua",
+     "m": [
+      "montmorillonita",
+      "sepiolita",
+      "palygorskita"
+     ],
+     "es": {
+      "n": "Depuración del agua",
+      "a": "Bentonita, sepiolita, palygorskita y arcillas modificadas",
+      "t": "Las arcillas ayudan a que la suciedad en suspensión se agrupe y se deposite, y en su superficie retienen metales pesados, colorantes y otros contaminantes. Modificadas químicamente, también atrapan contaminantes orgánicos.",
+      "s": "Algunos filtros cerámicos de arcilla cocida se usan para potabilizar agua en zonas sin red de abastecimiento."
+     },
+     "en": {
+      "n": "Water treatment",
+      "a": "Bentonite, sepiolite, palygorskite and modified clays",
+      "t": "Clays help suspended dirt to clump and settle, and they hold heavy metals, dyes and other pollutants on their surface. When chemically modified, they also trap organic pollutants.",
+      "s": "Some fired-clay ceramic filters are used to make water drinkable in places without a water supply."
+     },
+     "dib": "<path d=\"M430 190H560V232L525 258H465L430 232Z\" fill=\"#bcd3e0\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M442 240L465 254H525L548 240Z\" fill=\"#9b8d76\"/><path d=\"M430 190H560V232L525 258H465L430 232Z\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"452\" cy=\"204\" r=\"1.6\" fill=\"#8c7d64\"/><circle cx=\"476\" cy=\"214\" r=\"2\" fill=\"#8c7d64\"/><circle cx=\"502\" cy=\"206\" r=\"1.5\" fill=\"#8c7d64\"/><circle cx=\"520\" cy=\"222\" r=\"2.2\" fill=\"#8c7d64\"/><circle cx=\"546\" cy=\"210\" r=\"1.7\" fill=\"#8c7d64\"/><circle cx=\"466\" cy=\"228\" r=\"2.4\" fill=\"#8c7d64\"/><circle cx=\"494\" cy=\"234\" r=\"2.6\" fill=\"#8c7d64\"/><circle cx=\"530\" cy=\"234\" r=\"2.2\" fill=\"#8c7d64\"/><path d=\"M410 196H430\" stroke=\"#8d9398\" stroke-width=\"5\"/>"
+    },
+    {
+     "id": "liberacion",
+     "x": 700,
+     "y": 160,
+     "lx": 700,
+     "ly": 206,
+     "apl": "agricultura",
+     "m": [
+      "montmorillonita",
+      "sepiolita"
+     ],
+     "es": {
+      "n": "Fitosanitarios de liberación controlada",
+      "a": "Organoarcillas y arcillas fibrosas",
+      "t": "Si un herbicida o un plaguicida se fija en una arcilla modificada, se libera en el suelo poco a poco. Así actúa durante más tiempo, hace falta menos producto y se reduce su arrastre hacia los ríos y las aguas subterráneas.",
+      "s": "Grupos de investigación españoles, con socios de la SEA, han sido pioneros en estas formulaciones."
+     },
+     "en": {
+      "n": "Controlled-release agrochemicals",
+      "a": "Organoclays and fibrous clays",
+      "t": "If a herbicide or pesticide is bound to a modified clay, it is released into the soil gradually. It works for longer, less product is needed and less of it is washed into rivers and groundwater.",
+      "s": "Spanish research groups, including SEA members, have pioneered these formulations."
+     },
+     "dib": "<path d=\"M620 222V204M620 212q-6-2-8-8q6 0 8 6M620 208q6-4 9-3q-3 6-9 6\" fill=\"none\" stroke=\"#6f8f64\" stroke-width=\"1.3\"/><path d=\"M638 222V204M638 212q-6-2-8-8q6 0 8 6M638 208q6-4 9-3q-3 6-9 6\" fill=\"none\" stroke=\"#6f8f64\" stroke-width=\"1.3\"/><path d=\"M656 222V204M656 212q-6-2-8-8q6 0 8 6M656 208q6-4 9-3q-3 6-9 6\" fill=\"none\" stroke=\"#6f8f64\" stroke-width=\"1.3\"/><path d=\"M674 222V204M674 212q-6-2-8-8q6 0 8 6M674 208q6-4 9-3q-3 6-9 6\" fill=\"none\" stroke=\"#6f8f64\" stroke-width=\"1.3\"/><path d=\"M692 222V204M692 212q-6-2-8-8q6 0 8 6M692 208q6-4 9-3q-3 6-9 6\" fill=\"none\" stroke=\"#6f8f64\" stroke-width=\"1.3\"/><path d=\"M710 222V204M710 212q-6-2-8-8q6 0 8 6M710 208q6-4 9-3q-3 6-9 6\" fill=\"none\" stroke=\"#6f8f64\" stroke-width=\"1.3\"/><path d=\"M728 222V204M728 212q-6-2-8-8q6 0 8 6M728 208q6-4 9-3q-3 6-9 6\" fill=\"none\" stroke=\"#6f8f64\" stroke-width=\"1.3\"/><path d=\"M746 222V204M746 212q-6-2-8-8q6 0 8 6M746 208q6-4 9-3q-3 6-9 6\" fill=\"none\" stroke=\"#6f8f64\" stroke-width=\"1.3\"/><path d=\"M764 222V204M764 212q-6-2-8-8q6 0 8 6M764 208q6-4 9-3q-3 6-9 6\" fill=\"none\" stroke=\"#6f8f64\" stroke-width=\"1.3\"/><path d=\"M782 222V204M782 212q-6-2-8-8q6 0 8 6M782 208q6-4 9-3q-3 6-9 6\" fill=\"none\" stroke=\"#6f8f64\" stroke-width=\"1.3\"/><circle cx=\"630\" cy=\"238\" r=\"2.6\" fill=\"#d8bd86\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"630\" cy=\"238\" r=\"7\" fill=\"none\" stroke=\"#c9a24b\" stroke-width=\".8\" stroke-dasharray=\"1.5 1.5\"/><circle cx=\"668\" cy=\"244\" r=\"2.6\" fill=\"#d8bd86\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"668\" cy=\"244\" r=\"7\" fill=\"none\" stroke=\"#c9a24b\" stroke-width=\".8\" stroke-dasharray=\"1.5 1.5\"/><circle cx=\"702\" cy=\"236\" r=\"2.6\" fill=\"#d8bd86\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"702\" cy=\"236\" r=\"7\" fill=\"none\" stroke=\"#c9a24b\" stroke-width=\".8\" stroke-dasharray=\"1.5 1.5\"/><circle cx=\"740\" cy=\"246\" r=\"2.6\" fill=\"#d8bd86\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"740\" cy=\"246\" r=\"7\" fill=\"none\" stroke=\"#c9a24b\" stroke-width=\".8\" stroke-dasharray=\"1.5 1.5\"/><circle cx=\"776\" cy=\"238\" r=\"2.6\" fill=\"#d8bd86\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"776\" cy=\"238\" r=\"7\" fill=\"none\" stroke=\"#c9a24b\" stroke-width=\".8\" stroke-dasharray=\"1.5 1.5\"/>"
+    },
+    {
+     "id": "derrames",
+     "x": 336,
+     "y": 172,
+     "lx": 336,
+     "ly": 206,
+     "apl": "absorbentes",
+     "m": [
+      "sepiolita",
+      "palygorskita"
+     ],
+     "es": {
+      "n": "Derrames de aceite y gasóleo",
+      "a": "Sepiolita y palygorskita",
+      "t": "Los granulados de estas arcillas fibrosas absorben aceites, combustibles y otros líquidos derramados en talleres, carreteras e industrias, y facilitan su recogida.",
+      "s": "Sus partículas en forma de fibra tienen canales internos que actúan como diminutas esponjas."
+     },
+     "en": {
+      "n": "Oil and diesel spills",
+      "a": "Sepiolite and palygorskite",
+      "t": "Granules of these fibrous clays absorb oils, fuels and other liquids spilled in workshops, on roads and in industry, and make them easy to collect.",
+      "s": "Their fibre-shaped particles have internal channels that act as tiny sponges."
+     },
+     "dib": "<rect x=\"290\" y=\"214\" width=\"96\" height=\"8\" fill=\"#6b6864\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><ellipse cx=\"336\" cy=\"212\" rx=\"34\" ry=\"4\" fill=\"#2f2d2b\"/><circle cx=\"316\" cy=\"208\" r=\"2.2\" fill=\"#d8bd86\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"326\" cy=\"206\" r=\"2.2\" fill=\"#d8bd86\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"338\" cy=\"207\" r=\"2.2\" fill=\"#d8bd86\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"350\" cy=\"208\" r=\"2.2\" fill=\"#d8bd86\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"332\" cy=\"210\" r=\"2.2\" fill=\"#d8bd86\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"344\" cy=\"210\" r=\"2.2\" fill=\"#d8bd86\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"322\" cy=\"211\" r=\"2.2\" fill=\"#d8bd86\" stroke=\"#3b3733\" stroke-width=\".8\"/>"
+    }
+   ]
+  },
+  {
+   "id": "ciencia",
+   "es": "Ciencia y espacio",
+   "en": "Science and space",
+   "icono": "<circle cx=\"28\" cy=\"32\" r=\"16\"/><path d=\"M8 40q20 10 46-8\"/><circle cx=\"52\" cy=\"14\" r=\"4\"/><path d=\"M20 26h4M30 36h6\"/>",
+   "fondo": "<rect width=\"800\" height=\"460\" fill=\"#f6f4f0\"/><rect x=\"10.0\" y=\"10.0\" width=\"385.0\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/><rect x=\"405.0\" y=\"10.0\" width=\"385.0\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/><rect x=\"10.0\" y=\"235.0\" width=\"385.0\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/><rect x=\"405.0\" y=\"235.0\" width=\"385.0\" height=\"215.0\" fill=\"#fff\" stroke=\"#cfc8bc\" stroke-width=\"1\"/>",
+   "items": [
+    {
+     "id": "marte",
+     "x": 373,
+     "y": 32,
+     "lx": 240,
+     "ly": 162,
+     "apl": null,
+     "m": [
+      "montmorillonita",
+      "saponita",
+      "nontronita"
+     ],
+     "es": {
+      "n": "Arcillas en Marte",
+      "a": "Esmectitas (saponita, nontronita, montmorillonita)",
+      "t": "Los vehículos que exploran Marte han encontrado arcillas en antiguos lagos y deltas. Como las arcillas se forman en presencia de agua, demuestran que el planeta fue húmedo y quizá habitable. El laboratorio a bordo del Curiosity identifica los minerales por difracción de rayos X, la misma técnica que puedes probar en esta web.",
+      "s": "Las arcillas conservan bien la materia orgánica, por eso son un objetivo prioritario en la búsqueda de rastros de vida."
+     },
+     "en": {
+      "n": "Clays on Mars",
+      "a": "Smectites (saponite, nontronite, montmorillonite)",
+      "t": "The rovers exploring Mars have found clays in ancient lakes and deltas. Because clays form in the presence of water, they show that the planet was wet and perhaps habitable. The laboratory on board Curiosity identifies minerals by X-ray diffraction, the same technique you can try on this website.",
+      "s": "Clays preserve organic matter well, which makes them a priority target in the search for traces of life."
+     },
+     "dib": "<rect x=\"10.0\" y=\"10.0\" width=\"385.0\" height=\"215.0\" fill=\"#e9cdb5\"/><path d=\"M10.0 120.0Q125.5 110.0 221.75000000000003 122.0T395.0 118.0V225.0H10.0Z\" fill=\"#c98e6b\" opacity=\".9\"/><path d=\"M10.0 134.0Q125.5 124.0 221.75000000000003 136.0T395.0 132.0V225.0H10.0Z\" fill=\"#b87a58\" opacity=\".9\"/><path d=\"M10.0 148.0Q125.5 138.0 221.75000000000003 150.0T395.0 146.0V225.0H10.0Z\" fill=\"#c99273\" opacity=\".9\"/><path d=\"M10.0 162.0Q125.5 152.0 221.75000000000003 164.0T395.0 160.0V225.0H10.0Z\" fill=\"#a96d4f\" opacity=\".9\"/><path d=\"M10.0 176.0Q125.5 166.0 221.75000000000003 178.0T395.0 174.0V225.0H10.0Z\" fill=\"#bf8463\" opacity=\".9\"/><path d=\"M10.0 190.0Q125.5 180.0 221.75000000000003 192.0T395.0 188.0V225.0H10.0Z\" fill=\"#9e6347\" opacity=\".9\"/><path d=\"M10.0 204.0Q125.5 194.0 221.75000000000003 206.0T395.0 202.0V225.0H10.0Z\" fill=\"#b07455\" opacity=\".9\"/><path d=\"M40.0 120.0L130.0 50.0L200.0 110.0L250.0 80.0L395.0 115.0V130.0H40.0Z\" fill=\"#d6a588\" opacity=\".8\"/><rect x=\"160.0\" y=\"160.0\" width=\"80\" height=\"22\" rx=\"3\" fill=\"#e8e6e2\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M224.0 160.0V130.0\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"216.0\" y=\"120.0\" width=\"18\" height=\"10\" fill=\"#d0d0cc\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M170.0 160.0l-12-8h30z\" fill=\"#cfcfca\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"168.0\" cy=\"194.0\" r=\"9\" fill=\"#5b5753\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"200.0\" cy=\"194.0\" r=\"9\" fill=\"#5b5753\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"232.0\" cy=\"194.0\" r=\"9\" fill=\"#5b5753\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M168.0 182.0V188.0M200.0 182.0V188.0M232.0 182.0V188.0\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"26.0\" y=\"26.0\" width=\"120\" height=\"70\" fill=\"#fff\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M34.0 88.0H140.0M34.0 88.0V32.0\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M36.0 86.0L44.0 82.0L48.0 50.0L52.0 82.0L74.0 83.0L78.0 70.0L82.0 83.0L102.0 80.0L106.0 62.0L110.0 81.0L138.0 84.0\" fill=\"none\" stroke=\"#b84a3a\" stroke-width=\"1.4\"/>"
+    },
+    {
+     "id": "origenvida",
+     "x": 427,
+     "y": 32,
+     "lx": 495,
+     "ly": 122,
+     "apl": "catalisis",
+     "m": [
+      "montmorillonita"
+     ],
+     "es": {
+      "n": "El origen de la vida",
+      "a": "Montmorillonita",
+      "t": "En el laboratorio, la montmorillonita cataliza la unión de nucleótidos y forma cadenas de ARN de hasta unos 50 eslabones, algo que en agua sola no ocurre. Por eso las arcillas son candidatas a haber participado en la química que precedió a la vida.",
+      "s": "La montmorillonita también acelera la formación de vesículas, precursoras de las membranas celulares."
+     },
+     "en": {
+      "n": "The origin of life",
+      "a": "Montmorillonite",
+      "t": "In the laboratory, montmorillonite catalyses the joining of nucleotides and forms RNA chains of up to about 50 units, something that does not happen in water alone. That is why clays are candidates for a role in the chemistry that preceded life.",
+      "s": "Montmorillonite also speeds up the formation of vesicles, precursors of cell membranes."
+     },
+     "dib": "<rect x=\"445.0\" y=\"140.0\" width=\"300\" height=\"10\" fill=\"#d9c9b0\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"445.0\" y=\"160.0\" width=\"300\" height=\"10\" fill=\"#d9c9b0\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"445.0\" y=\"180.0\" width=\"300\" height=\"10\" fill=\"#d9c9b0\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"465.0\" cy=\"128.0\" r=\"5.5\" fill=\"#5f86a8\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"481.0\" cy=\"126.1\" r=\"5.5\" fill=\"#b84a3a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"497.0\" cy=\"125.0\" r=\"5.5\" fill=\"#c9a24b\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"513.0\" cy=\"125.4\" r=\"5.5\" fill=\"#6f8f64\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"529.0\" cy=\"127.0\" r=\"5.5\" fill=\"#5f86a8\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"545.0\" cy=\"129.1\" r=\"5.5\" fill=\"#b84a3a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"561.0\" cy=\"130.6\" r=\"5.5\" fill=\"#c9a24b\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"577.0\" cy=\"130.9\" r=\"5.5\" fill=\"#6f8f64\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"593.0\" cy=\"129.9\" r=\"5.5\" fill=\"#5f86a8\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"609.0\" cy=\"127.9\" r=\"5.5\" fill=\"#b84a3a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"625.0\" cy=\"126.0\" r=\"5.5\" fill=\"#c9a24b\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"641.0\" cy=\"125.0\" r=\"5.5\" fill=\"#6f8f64\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"657.0\" cy=\"125.4\" r=\"5.5\" fill=\"#5f86a8\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"673.0\" cy=\"127.0\" r=\"5.5\" fill=\"#b84a3a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"689.0\" cy=\"129.1\" r=\"5.5\" fill=\"#c9a24b\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"705.0\" cy=\"130.6\" r=\"5.5\" fill=\"#6f8f64\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"721.0\" cy=\"130.9\" r=\"5.5\" fill=\"#5f86a8\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"737.0\" cy=\"129.9\" r=\"5.5\" fill=\"#b84a3a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M465.0 128.0L465.0 128.0L481.0 126.1L497.0 125.0L513.0 125.4L529.0 127.0L545.0 129.1L561.0 130.6L577.0 130.9L593.0 129.9L609.0 127.9L625.0 126.0L641.0 125.0L657.0 125.4L673.0 127.0L689.0 129.1L705.0 130.6L721.0 130.9L737.0 129.9\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1\"/><circle cx=\"735.0\" cy=\"80.0\" r=\"5\" fill=\"#6f8f64\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"753.0\" cy=\"66.0\" r=\"5\" fill=\"#5f86a8\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"721.0\" cy=\"56.0\" r=\"5\" fill=\"#c9a24b\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/>"
+    },
+    {
+     "id": "azulmaya",
+     "x": 373,
+     "y": 257,
+     "lx": 335,
+     "ly": 297,
+     "apl": "azulmaya",
+     "m": [
+      "palygorskita"
+     ],
+     "es": {
+      "n": "Azul maya",
+      "a": "Palygorskita con añil",
+      "t": "Los mayas calentaban palygorskita con añil y obtenían un azul intenso: las moléculas del colorante quedan protegidas dentro de los canales de la arcilla. Por eso ha resistido siglos de clima tropical en murales y esculturas.",
+      "s": "Se considera uno de los primeros nanocompuestos de la historia."
+     },
+     "en": {
+      "n": "Maya blue",
+      "a": "Palygorskite with indigo",
+      "t": "The Maya heated palygorskite with indigo to obtain an intense blue: the dye molecules are protected inside the clay's channels. That is why it has survived centuries of tropical climate on murals and sculptures.",
+      "s": "It is considered one of the first nanocomposites in history."
+     },
+     "dib": "<path d=\"M30.0 435.0V275.0L50.0 263.0L80.0 271.0L110.0 259.0L140.0 269.0L160.0 263.0V435.0Z\" fill=\"#e9dfcb\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M40.0 285.0H150.0V395.0H40.0Z\" fill=\"#3c7bae\" fill-opacity=\".85\"/><path d=\"M54.0 301.0h24v24h-24zM94.0 301.0h40v10h-40zM94.0 321.0h24v10h-24zM54.0 345.0h80v8h-80zM54.0 365.0h52v12h-52z\" fill=\"#e9dfcb\" opacity=\".85\"/><clipPath id=\"cMy\"><circle cx=\"300.0\" cy=\"345.0\" r=\"64\"/></clipPath><circle cx=\"300.0\" cy=\"345.0\" r=\"64\" fill=\"#fff\"/><g clip-path=\"url(#cMy)\"><rect x=\"240.0\" y=\"275.0\" width=\"150\" height=\"140\" fill=\"#f4efe4\"/><rect x=\"248.0\" y=\"283.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><rect x=\"248.0\" y=\"317.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><rect x=\"248.0\" y=\"351.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><rect x=\"248.0\" y=\"385.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><rect x=\"284.0\" y=\"283.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><rect x=\"284.0\" y=\"317.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><rect x=\"284.0\" y=\"351.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><rect x=\"284.0\" y=\"385.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><rect x=\"320.0\" y=\"283.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><rect x=\"320.0\" y=\"317.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><rect x=\"320.0\" y=\"351.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><rect x=\"320.0\" y=\"385.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><rect x=\"356.0\" y=\"283.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><rect x=\"356.0\" y=\"317.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><rect x=\"356.0\" y=\"351.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><rect x=\"356.0\" y=\"385.0\" width=\"26\" height=\"20\" fill=\"#fff\" stroke=\"#8a7a64\" stroke-width=\"3\"/><path d=\"M254.0 293.0h14\" stroke=\"#2f5f8f\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M290.0 327.0h14\" stroke=\"#2f5f8f\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M326.0 293.0h14\" stroke=\"#2f5f8f\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M362.0 361.0h14\" stroke=\"#2f5f8f\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M254.0 361.0h14\" stroke=\"#2f5f8f\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M326.0 395.0h14\" stroke=\"#2f5f8f\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M290.0 395.0h14\" stroke=\"#2f5f8f\" stroke-width=\"3.2\" stroke-linecap=\"round\"/></g><circle cx=\"300.0\" cy=\"345.0\" r=\"64\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.6\"/><circle cx=\"130.0\" cy=\"335.0\" r=\"9\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><line x1=\"130.0\" y1=\"335.0\" x2=\"238.0\" y2=\"339.0\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/>"
+    },
+    {
+     "id": "paleoclima",
+     "x": 768,
+     "y": 257,
+     "lx": 465,
+     "ly": 295,
+     "apl": null,
+     "m": [
+      "caolinita",
+      "illita",
+      "clorita",
+      "montmorillonita"
+     ],
+     "es": {
+      "n": "Archivos del clima del pasado",
+      "a": "Caolinita, illita, clorita y esmectitas",
+      "t": "Qué arcillas se forman depende del clima: la caolinita abunda en climas cálidos y húmedos; la illita y la clorita, en climas fríos o secos. Analizando las arcillas de los sondeos de sedimentos marinos o lacustres capa a capa, se reconstruyen los cambios del clima de millones de años.",
+      "s": "Por eso la difracción de rayos X de arcillas es una herramienta habitual en paleoclimatología."
+     },
+     "en": {
+      "n": "Archives of past climate",
+      "a": "Kaolinite, illite, chlorite and smectites",
+      "t": "Which clays form depends on climate: kaolinite is abundant in warm, humid climates; illite and chlorite in cold or dry ones. By analysing the clays in marine or lake sediment cores layer by layer, climate changes over millions of years can be reconstructed.",
+      "s": "This is why X-ray diffraction of clays is a routine tool in palaeoclimatology."
+     },
+     "dib": "<rect x=\"445.0\" y=\"255.0\" width=\"40\" height=\"190\" rx=\"4\" fill=\"#cdbca0\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"445.0\" y=\"255.0\" width=\"40\" height=\"9\" fill=\"#b3a084\"/><rect x=\"445.0\" y=\"274.0\" width=\"40\" height=\"12\" fill=\"#d9cbb4\"/><rect x=\"445.0\" y=\"293.0\" width=\"40\" height=\"15\" fill=\"#a8957a\"/><rect x=\"445.0\" y=\"312.0\" width=\"40\" height=\"9\" fill=\"#c7b597\"/><rect x=\"445.0\" y=\"331.0\" width=\"40\" height=\"12\" fill=\"#9e8b70\"/><rect x=\"445.0\" y=\"350.0\" width=\"40\" height=\"15\" fill=\"#d3c3a8\"/><rect x=\"445.0\" y=\"369.0\" width=\"40\" height=\"9\" fill=\"#b6a387\"/><rect x=\"445.0\" y=\"388.0\" width=\"40\" height=\"12\" fill=\"#a39074\"/><rect x=\"445.0\" y=\"407.0\" width=\"40\" height=\"15\" fill=\"#cfbea2\"/><rect x=\"445.0\" y=\"426.0\" width=\"40\" height=\"9\" fill=\"#ad9a7e\"/><rect x=\"445.0\" y=\"255.0\" width=\"40\" height=\"190\" rx=\"4\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M525.0 255.0V445.0H765.0\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M525.0 255.0h-5\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M525.0 293.0h-5\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M525.0 331.0h-5\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M525.0 369.0h-5\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M525.0 407.0h-5\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M525.0 445.0h-5\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M600.0 257.0 L632.2 266.4 L628.6 275.8 L623.4 285.2 L635.8 294.6 L624.5 304.0 L584.9 313.4 L568.2 322.8 L577.3 332.2 L570.4 341.6 L561.6 351.0 L589.7 360.4 L624.7 369.8 L626.0 379.2 L622.5 388.6 L638.1 398.0 L632.9 407.4 L594.8 416.8 L573.7 426.2 L579.7 435.6 L571.1 445.0\" fill=\"none\" stroke=\"#b84a3a\" stroke-width=\"1.8\"/><path d=\"M485.0 295.0H525.0M485.0 385.0H525.0\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/>"
+    }
+   ]
+  },
+  {
+   "id": "ingenieria",
+   "es": "Ingeniería y construcción",
+   "en": "Engineering and construction",
+   "icono": "<path d=\"M4 30h56\"/><path d=\"M4 30v26h56V30\"/><circle cx=\"40\" cy=\"44\" r=\"9\"/><path d=\"M14 12v18M10 12h8M14 18h-6\"/>",
+   "fondo": "<rect width=\"800\" height=\"300\" fill=\"#eef2f4\"/><path d=\"M0 306H800V344H0Z\" fill=\"#9e8468\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M0 306H800V344H0Z\" fill=\"url(#pdot)\"/><path d=\"M0 344H800V402H0Z\" fill=\"#b9a283\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M0 344H800V402H0Z\" fill=\"url(#ph)\"/><path d=\"M0 402H800V460H0Z\" fill=\"#b0a99f\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M0 402H800V460H0Z\" fill=\"url(#pgran)\"/><rect y=\"300\" width=\"800\" height=\"6\" fill=\"#8c8984\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/>",
+   "items": [
+    {
+     "id": "ladrillos",
+     "x": 150,
+     "y": 66,
+     "lx": 150,
+     "ly": 104,
+     "apl": "estructural",
+     "m": [
+      "illita"
+     ],
+     "es": {
+      "n": "Ladrillos y tejas",
+      "a": "Arcillas comunes (illita, con cuarzo, carbonatos y óxidos de hierro)",
+      "t": "Se moldean o extruyen con arcilla húmeda y se cuecen hacia 900–1000 °C. Al cocerse, las partículas se sueldan y la pieza gana resistencia; su color rojo procede del hierro. Las tejas se hacen más compactas para que no pase el agua ni las rompan las heladas.",
+      "s": "Los ladrillos de adobe, sin cocer, se usan desde hace unos 10 000 años; los cocidos, desde hace unos 5000."
+     },
+     "en": {
+      "n": "Bricks and roof tiles",
+      "a": "Common clays (illite, with quartz, carbonates and iron oxides)",
+      "t": "They are moulded or extruded from damp clay and fired at about 900–1000 °C. On firing the particles fuse and the piece gains strength; its red colour comes from iron. Roof tiles are made more compact so that water does not pass and frost does not crack them.",
+      "s": "Unfired mud bricks have been used for about 10,000 years; fired ones for about 5,000."
+     },
+     "dib": "<path d=\"M34 174L150 102L266 174Z\" fill=\"#b0603f\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M34 174L150 102L266 174Z\" fill=\"url(#pteja)\"/><path d=\"M28 176H272\" stroke=\"#3b3733\" stroke-width=\"2\"/><rect x=\"50\" y=\"176\" width=\"200\" height=\"124\" fill=\"url(#pbrick)\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"78\" y=\"198\" width=\"46\" height=\"52\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M101 198V250M78 224H124\" stroke=\"#3b3733\" stroke-width=\".8\"/><rect x=\"160\" y=\"222\" width=\"40\" height=\"78\" fill=\"#8a6a52\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M44 300H256V318H44Z\" fill=\"#cfccc6\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M44 300H256V318H44Z\" fill=\"url(#pconc)\"/>"
+    },
+    {
+     "id": "cemento",
+     "x": 330,
+     "y": 30,
+     "lx": 346,
+     "ly": 60,
+     "apl": "cemento",
+     "m": [
+      "caolinita",
+      "illita"
+     ],
+     "es": {
+      "n": "Cemento y hormigón",
+      "a": "Arcillas (con caliza); arcillas calcinadas",
+      "t": "El cemento se fabrica cociendo caliza con arcilla, que aporta el silicio y el aluminio. Hoy se desarrollan cementos que sustituyen parte del clínker por arcilla caolinítica calcinada, con hasta un 40 % menos de emisiones de CO₂.",
+      "s": "La arcilla calcinada se comporta como las cenizas volcánicas que usaban los romanos para su hormigón."
+     },
+     "en": {
+      "n": "Cement and concrete",
+      "a": "Clays (with limestone); calcined clays",
+      "t": "Cement is made by firing limestone with clay, which provides silicon and aluminium. New cements replace part of the clinker with calcined kaolinitic clay, cutting CO₂ emissions by up to 40 %.",
+      "s": "Calcined clay behaves like the volcanic ash the Romans used in their concrete."
+     },
+     "dib": "<rect x=\"300\" y=\"62\" width=\"170\" height=\"238\" fill=\"url(#pconc)\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"316\" y=\"82\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"316\" y=\"132\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"316\" y=\"182\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"316\" y=\"232\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"356\" y=\"82\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"356\" y=\"132\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"356\" y=\"182\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"356\" y=\"232\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"396\" y=\"82\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"396\" y=\"132\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"396\" y=\"182\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"396\" y=\"232\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"436\" y=\"82\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"436\" y=\"132\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"436\" y=\"182\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"436\" y=\"232\" width=\"26\" height=\"30\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M300 120H470M300 170H470M300 220H470M300 270H470\" stroke=\"#3b3733\" stroke-width=\".8\"/><path d=\"M300 306H470V352H300Z\" fill=\"#cfccc6\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M300 306H470V352H300Z\" fill=\"url(#pconc)\"/><path d=\"M306 346H464M306 312H464\" stroke=\"#3b3733\" stroke-width=\".8\" stroke-dasharray=\"2 2\"/>"
+    },
+    {
+     "id": "aislante",
+     "x": 640,
+     "y": 50,
+     "lx": 622,
+     "ly": 70,
+     "apl": "aislamiento",
+     "m": [
+      "illita",
+      "vermiculita"
+     ],
+     "es": {
+      "n": "Aislantes ligeros",
+      "a": "Arcilla expandida y vermiculita",
+      "t": "Algunas arcillas, cocidas muy deprisa, se hinchan por los gases que se liberan dentro y forman bolitas huecas, ligeras y aislantes. Se usan en rellenos, hormigones ligeros, cubiertas y jardineras.",
+      "s": "Una bolita de arcilla expandida flota en el agua."
+     },
+     "en": {
+      "n": "Lightweight insulation",
+      "a": "Expanded clay and vermiculite",
+      "t": "Some clays, fired very quickly, swell with the gases released inside and form hollow, light, insulating pellets. They are used for fills, lightweight concrete, roofs and planters.",
+      "s": "A pellet of expanded clay floats on water."
+     },
+     "dib": "<rect x=\"300\" y=\"50\" width=\"170\" height=\"12\" fill=\"#e7dccd\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"306\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"314\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"322\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"330\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"338\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"346\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"354\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"362\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"370\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"378\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"386\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"394\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"402\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"410\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"418\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"426\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"434\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"442\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"450\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"458\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><circle cx=\"466\" cy=\"56\" r=\"3.2\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\".8\"/><clipPath id=\"cAi\"><circle cx=\"580\" cy=\"110\" r=\"50\"/></clipPath><circle cx=\"580\" cy=\"110\" r=\"50\" fill=\"#fff\"/><g clip-path=\"url(#cAi)\"><rect x=\"520\" y=\"50\" width=\"130\" height=\"130\" fill=\"#efe6da\"/><circle cx=\"556\" cy=\"96\" r=\"16\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"549.6\" cy=\"91.2\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"560.8\" cy=\"94.4\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"554.4\" cy=\"102.4\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"563.2\" cy=\"101.6\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"596\" cy=\"92\" r=\"14\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"590.4\" cy=\"87.8\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"600.2\" cy=\"90.6\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"594.6\" cy=\"97.6\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"602.3\" cy=\"96.9\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"576\" cy=\"128\" r=\"17\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"569.2\" cy=\"122.9\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"581.1\" cy=\"126.3\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"574.3\" cy=\"134.8\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"583.65\" cy=\"133.95\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"612\" cy=\"128\" r=\"12\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"607.2\" cy=\"124.4\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"615.6\" cy=\"126.8\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"610.8\" cy=\"132.8\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"617.4\" cy=\"132.2\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"548\" cy=\"136\" r=\"11\" fill=\"#a85e3a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"543.6\" cy=\"132.7\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"551.3\" cy=\"134.9\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"546.9\" cy=\"140.4\" r=\"1.3\" fill=\"#e3c3ab\"/><circle cx=\"552.95\" cy=\"139.85\" r=\"1.3\" fill=\"#e3c3ab\"/></g><circle cx=\"580\" cy=\"110\" r=\"50\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.6\"/><circle cx=\"458\" cy=\"56\" r=\"8\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><line x1=\"458\" y1=\"56\" x2=\"534\" y2=\"96\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/>"
+    },
+    {
+     "id": "pantalla",
+     "x": 470,
+     "y": 258,
+     "lx": 500,
+     "ly": 330,
+     "apl": "ingenieria",
+     "m": [
+      "montmorillonita"
+     ],
+     "es": {
+      "n": "Pantallas de cimentación",
+      "a": "Bentonita",
+      "t": "Para construir sótanos y aparcamientos junto a otros edificios se excavan zanjas profundas llenas de lodo de bentonita, que sostiene las paredes mientras se excava. Después el lodo se sustituye por hormigón, de abajo arriba, y queda un muro enterrado.",
+      "s": "El lodo se recicla: se desarena y se vuelve a usar en el siguiente panel."
+     },
+     "en": {
+      "n": "Diaphragm walls",
+      "a": "Bentonite",
+      "t": "To build basements and car parks next to other buildings, deep trenches are dug and filled with bentonite slurry, which supports the walls during excavation. The slurry is then replaced by concrete from the bottom up, leaving a buried wall.",
+      "s": "The slurry is recycled: it is desanded and reused in the next panel."
+     },
+     "dib": "<path d=\"M500 306H516V440H500Z\" fill=\"#a69d8d\"/><path d=\"M500 306H516V440H500Z\" fill=\"url(#pwave)\"/><path d=\"M500 306V440H516V306\" fill=\"none\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M496 290h24v10h-24z\" fill=\"#c9ced2\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M508 270V290\" stroke=\"#7b7f83\" stroke-width=\"2\"/>"
+    },
+    {
+     "id": "tuneladora",
+     "x": 746,
+     "y": 336,
+     "lx": 700,
+     "ly": 380,
+     "apl": "ingenieria",
+     "m": [
+      "montmorillonita"
+     ],
+     "es": {
+      "n": "Tuneladoras de lodo",
+      "a": "Bentonita",
+      "t": "Las tuneladoras de escudo de lodo mantienen frente a la rueda de corte una cámara llena de bentonita a presión. El lodo sostiene el frente de excavación en suelos blandos o bajo el nivel freático y transporta el terreno excavado por tubería hasta la superficie.",
+      "s": "Así se excavan túneles de metro y ferrocarril bajo ciudades y ríos sin provocar hundimientos."
+     },
+     "en": {
+      "n": "Slurry tunnel boring machines",
+      "a": "Bentonite",
+      "t": "Slurry-shield tunnel boring machines keep a chamber of pressurised bentonite in front of the cutting wheel. The slurry supports the excavation face in soft ground or below the water table and carries the excavated soil by pipe to the surface.",
+      "s": "This is how metro and railway tunnels are dug under cities and rivers without causing subsidence."
+     },
+     "dib": "<circle cx=\"680\" cy=\"400\" r=\"46\" fill=\"#cfccc6\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"634\" y=\"370\" width=\"166\" height=\"60\" fill=\"#d9d6d0\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"634\" cy=\"400\" r=\"32\" fill=\"#c9a24b\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><line x1=\"634\" y1=\"400\" x2=\"664.0\" y2=\"400.0\" stroke=\"#3b3733\" stroke-width=\"1.4\"/><line x1=\"634\" y1=\"400\" x2=\"655.2\" y2=\"421.2\" stroke=\"#3b3733\" stroke-width=\"1.4\"/><line x1=\"634\" y1=\"400\" x2=\"634.0\" y2=\"430.0\" stroke=\"#3b3733\" stroke-width=\"1.4\"/><line x1=\"634\" y1=\"400\" x2=\"612.8\" y2=\"421.2\" stroke=\"#3b3733\" stroke-width=\"1.4\"/><line x1=\"634\" y1=\"400\" x2=\"604.0\" y2=\"400.0\" stroke=\"#3b3733\" stroke-width=\"1.4\"/><line x1=\"634\" y1=\"400\" x2=\"612.8\" y2=\"378.8\" stroke=\"#3b3733\" stroke-width=\"1.4\"/><line x1=\"634\" y1=\"400\" x2=\"634.0\" y2=\"370.0\" stroke=\"#3b3733\" stroke-width=\"1.4\"/><line x1=\"634\" y1=\"400\" x2=\"655.2\" y2=\"378.8\" stroke=\"#3b3733\" stroke-width=\"1.4\"/><rect x=\"640\" y=\"376\" width=\"28\" height=\"48\" fill=\"#a69d8d\"/><rect x=\"640\" y=\"376\" width=\"28\" height=\"48\" fill=\"url(#pwave)\"/><path d=\"M700 386H790M700 414H790\" stroke=\"#7b7f83\" stroke-width=\"3\"/><path d=\"M780 386l-8-4v8zM708 414l8-4v8z\" fill=\"#7b7f83\"/>"
+    }
+   ]
+  },
+  {
+   "id": "hogar",
+   "es": "En casa",
+   "en": "At home",
+   "icono": "<path d=\"M8 30L32 10l24 20\"/><path d=\"M14 26v28h36V26\"/><path d=\"M27 54V40h10v14\"/>",
+   "fondo": "<rect width=\"300\" height=\"390\" fill=\"#eef1f1\"/><rect y=\"200\" width=\"300\" height=\"190\" fill=\"#e7eef0\"/><rect y=\"200\" width=\"300\" height=\"190\" fill=\"url(#ptile)\"/><rect x=\"300\" width=\"500\" height=\"290\" fill=\"#f3f1ec\"/><rect x=\"300\" y=\"196\" width=\"500\" height=\"94\" fill=\"#ebe6dd\"/><rect x=\"300\" y=\"196\" width=\"500\" height=\"94\" fill=\"url(#ptile)\"/><path d=\"M300 290H800V308H300Z\" fill=\"#d6cfc3\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M300 290H800V308H300Z\" fill=\"url(#ph)\"/><rect x=\"300\" y=\"308\" width=\"500\" height=\"152\" fill=\"#e4dccf\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><line x1=\"467\" y1=\"308\" x2=\"467\" y2=\"446\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><line x1=\"634\" y1=\"308\" x2=\"634\" y2=\"446\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect y=\"390\" width=\"300\" height=\"70\" fill=\"#e7e1d7\"/><line y1=\"390\" x2=\"300\" y2=\"390\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><line x1=\"300\" y1=\"0\" x2=\"300\" y2=\"460\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"168\" y=\"168\" width=\"120\" height=\"7\" fill=\"#cdbba0\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/>",
+   "items": [
+    {
+     "id": "porcelana",
+     "x": 81,
+     "y": 206,
+     "lx": 81,
+     "ly": 250,
+     "apl": "ceramica",
+     "m": [
+      "caolinita",
+      "illita"
+     ],
+     "es": {
+      "n": "Sanitarios y vajilla",
+      "a": "Caolín y arcillas de bola, con feldespato y cuarzo",
+      "t": "La porcelana sanitaria y la vajilla se moldean con pasta de arcilla y se cuecen por encima de 1200 °C. La arcilla da plasticidad y, al cocerse, forma cristales de mullita que dan resistencia; el caolín aporta la blancura.",
+      "s": "La palabra «caolín» viene de Gaoling, la colina china de la que salía la arcilla de la porcelana de Jingdezhen."
+     },
+     "en": {
+      "n": "Sanitaryware and tableware",
+      "a": "Kaolin and ball clays, with feldspar and quartz",
+      "t": "Sanitaryware and tableware are shaped from clay paste and fired above 1200 °C. Clay gives plasticity and, on firing, forms mullite crystals that add strength; kaolin gives whiteness.",
+      "s": "The word \"kaolin\" comes from Gaoling, the Chinese hill that supplied the clay for Jingdezhen porcelain."
+     },
+     "dib": "<rect x=\"30\" y=\"40\" width=\"110\" height=\"130\" rx=\"5\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M478 304L482 386\" fill=\"none\"/><path d=\"M64 304L68 386H94L98 304Z\" fill=\"#fcfcfa\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M10 250H152V258Q147 300 81 304Q15 300 10 258Z\" fill=\"#fcfcfa\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M24 258Q81 296 138 258\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><rect x=\"75\" y=\"222\" width=\"12\" height=\"30\" fill=\"#c9ced2\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M81 228h24v6h-18z\" fill=\"#c9ced2\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M306 288L312 284H392L398 288Z\" fill=\"#fcfcfa\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M306 283L312 279H392L398 283Z\" fill=\"#fcfcfa\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M306 278L312 274H392L398 278Z\" fill=\"#fcfcfa\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M306 273L312 269H392L398 273Z\" fill=\"#fcfcfa\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M306 268L312 264H392L398 268Z\" fill=\"#fcfcfa\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M316 262H388\" stroke=\"#5f86a8\" stroke-width=\"1.4\"/>"
+    },
+    {
+     "id": "cosmetica",
+     "x": 236,
+     "y": 70,
+     "lx": 236,
+     "ly": 98,
+     "apl": "farmacia",
+     "m": [
+      "talco",
+      "caolinita",
+      "hectorita"
+     ],
+     "es": {
+      "n": "Cosmética",
+      "a": "Caolín, talco, bentonita y hectorita",
+      "t": "Las mascarillas de arcilla absorben la grasa de la piel; el talco da tacto suave a polvos y maquillajes; y una pequeña cantidad de hectorita modificada hace que el esmalte de uñas sea espeso en el frasco y fluido al pintar.",
+      "s": "Las arcillas para cosmética deben cumplir límites estrictos de metales y microorganismos."
+     },
+     "en": {
+      "n": "Cosmetics",
+      "a": "Kaolin, talc, bentonite and hectorite",
+      "t": "Clay masks absorb oil from the skin; talc gives powders and make-up a smooth feel; and a little modified hectorite makes nail polish thick in the bottle and fluid when applied.",
+      "s": "Clays for cosmetics must meet strict limits for metals and microorganisms."
+     },
+     "dib": "<rect x=\"176\" y=\"134\" width=\"40\" height=\"34\" rx=\"4\" fill=\"#efeae1\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"172\" y=\"126\" width=\"48\" height=\"10\" rx=\"3\" fill=\"#8f9c8a\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"226\" y=\"100\" width=\"26\" height=\"68\" rx=\"5\" fill=\"#fcfcfa\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M226 104q13-14 26 0z\" fill=\"#c9ced2\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M262 168V144l5-5h14l5 5v24Z\" fill=\"#9b2f32\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"268\" y=\"112\" width=\"12\" height=\"27\" rx=\"2\" fill=\"#2f2d2b\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/>"
+    },
+    {
+     "id": "botijo",
+     "x": 475,
+     "y": 128,
+     "lx": 477,
+     "ly": 160,
+     "apl": "estructural",
+     "m": [
+      "illita"
+     ],
+     "es": {
+      "n": "Botijo",
+      "a": "Arcilla común poco cocida",
+      "t": "Su barro es poroso: el agua rezuma por las paredes y se evapora fuera. La evaporación roba calor, así que el agua de dentro se enfría varios grados por debajo de la temperatura del aire, sin electricidad.",
+      "s": "Su funcionamiento se ha estudiado con las ecuaciones de transferencia de calor y de masa en revistas de ingeniería química."
+     },
+     "en": {
+      "n": "Botijo (clay water jug)",
+      "a": "Lightly fired common clay",
+      "t": "Its clay is porous: water seeps through the walls and evaporates outside. Evaporation takes heat away, so the water inside cools several degrees below the air temperature, with no electricity.",
+      "s": "How it works has been studied with heat and mass transfer equations in chemical engineering journals."
+     },
+     "dib": "<path d=\"M454 186Q475 136 502 186\" fill=\"none\" stroke=\"#b78b63\" stroke-width=\"7\"/><path d=\"M475 184C518 184 532 226 530 252C528 284 506 290 475 290C444 290 422 284 420 252C418 226 432 184 475 184Z\" fill=\"#d6ae88\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M448 192L442 168H460L462 190Z\" fill=\"#d6ae88\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M500 192L518 158L525 162L508 196Z\" fill=\"#d6ae88\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M426 236H524\" stroke=\"#3b3733\" stroke-width=\".9\" stroke-dasharray=\"4 3\" fill=\"none\"/><path d=\"M536 226q5-5 10 0t10 0\" fill=\"none\" stroke=\"#6c8ea3\" stroke-width=\"1.1\"/><path d=\"M556 226l-4-3v6z\" fill=\"#6c8ea3\"/><path d=\"M536 252q5-5 10 0t10 0\" fill=\"none\" stroke=\"#6c8ea3\" stroke-width=\"1.1\"/><path d=\"M556 252l-4-3v6z\" fill=\"#6c8ea3\"/>"
+    },
+    {
+     "id": "vino",
+     "x": 598,
+     "y": 96,
+     "lx": 598,
+     "ly": 128,
+     "apl": "alimentos",
+     "m": [
+      "montmorillonita"
+     ],
+     "es": {
+      "n": "Vino (y zumos)",
+      "a": "Bentonita",
+      "t": "Antes de embotellar el vino se le añade bentonita: sus láminas, con carga negativa, atrapan las proteínas que podrían enturbiarlo. Luego la arcilla se deposita y se separa, y el vino queda limpio y estable.",
+      "s": "La bentonita no queda en el vino: se retira con los posos."
+     },
+     "en": {
+      "n": "Wine (and juices)",
+      "a": "Bentonite",
+      "t": "Before bottling, bentonite is added to wine: its negatively charged layers trap the proteins that could make it cloudy. The clay then settles and is removed, leaving the wine clear and stable.",
+      "s": "The bentonite does not stay in the wine: it is removed with the lees."
+     },
+     "dib": "<path d=\"M580 290V200Q580 186 588 178L592 150V128H604V150L608 178Q616 186 616 200V290Z\" fill=\"#5c2330\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"582\" y=\"222\" width=\"32\" height=\"34\" fill=\"#efe8da\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"591\" y=\"128\" width=\"14\" height=\"18\" fill=\"#3b1820\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M626 220Q626 254 646 258Q666 254 666 220Z\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M628 236Q631 252 646 255Q661 252 664 236Z\" fill=\"#7a2a3a\"/><path d=\"M646 258V286\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><ellipse cx=\"646\" cy=\"288\" rx=\"14\" ry=\"3\" fill=\"#e3ecef\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/>"
+    },
+    {
+     "id": "aceite",
+     "x": 719,
+     "y": 132,
+     "lx": 719,
+     "ly": 164,
+     "apl": "alimentos",
+     "m": [
+      "montmorillonita",
+      "palygorskita",
+      "sepiolita"
+     ],
+     "es": {
+      "n": "Aceites de semillas refinados",
+      "a": "Bentonita activada con ácido («tierras decolorantes»), palygorskita y sepiolita",
+      "t": "En el refinado de los aceites de girasol, soja o colza, la arcilla activada adsorbe pigmentos, jabones y restos metálicos que dan color y sabor indeseables. El aceite filtrado queda claro y más estable.",
+      "s": "Un gramo de estas arcillas tiene cientos de metros cuadrados de superficie donde se fijan las impurezas."
+     },
+     "en": {
+      "n": "Refined seed oils",
+      "a": "Acid-activated bentonite (\"bleaching earths\"), palygorskite and sepiolite",
+      "t": "When sunflower, soybean or rapeseed oil is refined, the activated clay adsorbs pigments, soaps and metal traces that cause unwanted colour and taste. The filtered oil is clear and more stable.",
+      "s": "One gram of these clays has hundreds of square metres of surface on which impurities are held."
+     },
+     "dib": "<path d=\"M700 290V212Q700 200 710 194V176H728V194Q738 200 738 212V290Z\" fill=\"#d5b64e\" fill-opacity=\".85\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"708\" y=\"164\" width=\"22\" height=\"12\" rx=\"2\" fill=\"#5d6c40\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"702\" y=\"232\" width=\"34\" height=\"30\" fill=\"#f1ecdf\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/>"
+    },
+    {
+     "id": "papel",
+     "x": 772,
+     "y": 176,
+     "lx": 772,
+     "ly": 212,
+     "apl": "papel",
+     "m": [
+      "caolinita"
+     ],
+     "es": {
+      "n": "Papel de revistas y libros",
+      "a": "Caolín",
+      "t": "El caolín rellena los huecos entre las fibras de celulosa y, aplicado como capa (estucado), da al papel brillo, blancura y una superficie lisa en la que la tinta no se corre. El papel de revista puede llevar una proporción importante de caolín.",
+      "s": "El papel es uno de los mayores consumidores de caolín del mundo."
+     },
+     "en": {
+      "n": "Magazine and book paper",
+      "a": "Kaolin",
+      "t": "Kaolin fills the gaps between cellulose fibres and, applied as a coating, gives paper gloss, whiteness and a smooth surface on which ink does not spread. Magazine paper can contain a large share of kaolin.",
+      "s": "Paper is one of the world's largest consumers of kaolin."
+     },
+     "dib": "<rect x=\"752\" y=\"214\" width=\"40\" height=\"76\" fill=\"#fcfcfa\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><rect x=\"757\" y=\"222\" width=\"30\" height=\"24\" fill=\"#c98a66\"/><path d=\"M757 254h28M757 262h22M757 270h26\" stroke=\"#3b3733\" stroke-width=\".8\"/>"
+    },
+    {
+     "id": "arena",
+     "x": 225,
+     "y": 320,
+     "lx": 225,
+     "ly": 352,
+     "apl": "absorbentes",
+     "m": [
+      "montmorillonita",
+      "sepiolita",
+      "palygorskita"
+     ],
+     "es": {
+      "n": "Arena para gatos",
+      "a": "Bentonita, sepiolita y palygorskita",
+      "t": "La bentonita, al mojarse, hincha y forma terrones fáciles de retirar (arena aglomerante). La sepiolita y la palygorskita absorben líquidos y olores en sus canales internos sin deshacerse.",
+      "s": "España, con la sepiolita de Madrid y Toledo, es el primer productor mundial de sepiolita."
+     },
+     "en": {
+      "n": "Cat litter",
+      "a": "Bentonite, sepiolite and palygorskite",
+      "t": "When wet, bentonite swells and forms clumps that are easy to remove (clumping litter). Sepiolite and palygorskite absorb liquids and odours in their internal channels without falling apart.",
+      "s": "Spain, with the sepiolite of Madrid and Toledo, is the world's leading sepiolite producer."
+     },
+     "dib": "<path d=\"M160 390L166 350H284L290 390Z\" fill=\"#c9d3da\" stroke=\"#3b3733\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M170 356H280L284 386H166Z\" fill=\"#e6dccb\"/><path d=\"M170 356H280L284 386H166Z\" fill=\"url(#pdot)\"/><ellipse cx=\"200\" cy=\"372\" rx=\"11\" ry=\"6\" fill=\"#c3b08c\" stroke=\"#3b3733\" stroke-width=\".8\"/><ellipse cx=\"250\" cy=\"378\" rx=\"9\" ry=\"5\" fill=\"#c3b08c\" stroke=\"#3b3733\" stroke-width=\".8\"/>"
+    }
+   ]
+  }
+ ],
+ "cifras": [
+  {
+   "v": "2 µm",
+   "es": "Tamaño máximo de una partícula de arcilla: unas cuarenta veces más fina que un cabello.",
+   "en": "Maximum size of a clay particle: about forty times finer than a hair."
+  },
+  {
+   "v": "≈ 750 m²",
+   "es": "Superficie de un gramo de montmorillonita, contando sus láminas: casi tres pistas de tenis.",
+   "en": "Surface area of one gram of montmorillonite, counting its layers: almost three tennis courts."
+  },
+  {
+   "v": "1 nm",
+   "es": "Espesor de una lámina de arcilla: la base de los nanocompuestos y de las biotintas para imprimir tejidos.",
+   "en": "Thickness of a clay layer: the basis of nanocomposites and of bioinks for printing tissues."
+  },
+  {
+   "v": "≈ 50",
+   "es": "Eslabones de las cadenas de ARN que se forman sobre montmorillonita en el laboratorio, una pista sobre el origen de la vida.",
+   "en": "Units in the RNA chains that form on montmorillonite in the laboratory, a clue to the origin of life."
+  },
+  {
+   "v": "× 10",
+   "es": "La bentonita sódica puede hinchar más de diez veces su volumen al mojarse: así sella vertederos y almacenes de residuos.",
+   "en": "Sodium bentonite can swell to more than ten times its volume when wet: this is how it seals landfills and waste repositories."
+  },
+  {
+   "v": "+1000 años",
+   "en_v": "1,000+ years",
+   "es": "Tiempo que lleva resistiendo el azul maya en los murales, gracias a la palygorskita.",
+   "en": "How long Maya blue has lasted on murals, thanks to palygorskite."
+  }
+ ],
+ "dia": [
+  {
+   "h": "07:00",
+   "o": "hogar/porcelana",
+   "es": "Te levantas y usas el lavabo: porcelana sanitaria hecha de caolín y arcillas de bola.",
+   "en": "You get up and use the washbasin: sanitaryware made from kaolin and ball clays."
+  },
+  {
+   "h": "08:00",
+   "o": "energia/fcc",
+   "es": "El autobús funciona con un combustible obtenido en la refinería con catalizadores fabricados a partir de caolín.",
+   "en": "The bus runs on fuel produced in a refinery with catalysts made from kaolin."
+  },
+  {
+   "h": "08:20",
+   "o": "ingenieria/tuneladora",
+   "es": "Coges el metro: su túnel se excavó con una tuneladora que sostenía el terreno con lodo de bentonita.",
+   "en": "You take the metro: its tunnel was dug by a boring machine that supported the ground with bentonite slurry."
+  },
+  {
+   "h": "09:00",
+   "o": "materiales/fibravidrio",
+   "es": "Enciendes el ordenador: sus placas de circuito están reforzadas con fibra de vidrio, y el vidrio lleva caolín.",
+   "en": "You switch on your computer: its circuit boards are reinforced with glass fibre, and the glass contains kaolin."
+  },
+  {
+   "h": "12:00",
+   "o": "materiales/aisladores",
+   "es": "La electricidad llega por líneas sujetas con aisladores de porcelana.",
+   "en": "Electricity arrives through lines held by porcelain insulators."
+  },
+  {
+   "h": "14:00",
+   "o": "hogar/aceite",
+   "es": "Comes: el aceite de girasol se refinó con arcillas y el vino se clarificó con bentonita.",
+   "en": "Lunch: the sunflower oil was refined with clays and the wine was clarified with bentonite."
+  },
+  {
+   "h": "19:00",
+   "o": "materiales/barrera",
+   "es": "Juegas al tenis con pelotas cuyo núcleo está recubierto de nanoarcilla para que no pierdan presión.",
+   "en": "You play tennis with balls whose core is coated with nanoclay so they keep their pressure."
+  },
+  {
+   "h": "22:00",
+   "o": "ciencia/marte",
+   "es": "Ves en las noticias que un vehículo en Marte ha analizado arcillas formadas en un antiguo lago.",
+   "en": "You see on the news that a rover on Mars has analysed clays formed in an ancient lake."
+  }
+ ],
+ "porArcilla": [
+  {
+   "m": "caolinita",
+   "es": {
+    "n": "Caolín (caolinita)",
+    "u": "Porcelana y sanitarios, catalizadores de refinería y de coche, fibra de vidrio, aisladores eléctricos, papel, apósitos hemostáticos, cosmética y medicamentos."
+   },
+   "en": {
+    "n": "Kaolin (kaolinite)",
+    "u": "Porcelain and sanitaryware, refinery and car catalysts, glass fibre, electrical insulators, paper, haemostatic dressings, cosmetics and medicines."
+   }
+  },
+  {
+   "m": "montmorillonita",
+   "es": {
+    "n": "Bentonita (montmorillonita)",
+    "u": "Lodos de perforación, tuneladoras y pantallas, sellado de vertederos y residuos radiactivos, nanocompuestos, plásticos ignífugos, clarificado del vino, arena para gatos y fármacos."
+   },
+   "en": {
+    "n": "Bentonite (montmorillonite)",
+    "u": "Drilling muds, tunnelling and diaphragm walls, sealing landfills and radioactive waste, nanocomposites, fire-retardant plastics, wine clarification, cat litter and medicines."
+   }
+  },
+  {
+   "m": "sepiolita",
+   "es": {
+    "n": "Sepiolita",
+    "u": "Absorbentes industriales y de derrames, arena para gatos, piensos, fitosanitarios de liberación controlada, pinturas y espuma de mar."
+   },
+   "en": {
+    "n": "Sepiolite",
+    "u": "Industrial and spill absorbents, cat litter, animal feed, controlled-release agrochemicals, paints and meerschaum."
+   }
+  },
+  {
+   "m": "palygorskita",
+   "es": {
+    "n": "Palygorskita",
+    "u": "Absorbentes, antidiarreicos, espesantes, refinado de aceites y el azul maya, uno de los primeros nanocompuestos de la historia."
+   },
+   "en": {
+    "n": "Palygorskite",
+    "u": "Absorbents, antidiarrhoeals, thickeners, oil refining and Maya blue, one of the earliest nanocomposites in history."
+   }
+  },
+  {
+   "m": "illita",
+   "es": {
+    "n": "Arcillas comunes (illita)",
+    "u": "Ladrillos, tejas y baldosas, cemento; las rocas arcillosas sellan los almacenes de CO₂ y registran el clima del pasado."
+   },
+   "en": {
+    "n": "Common clays (illite)",
+    "u": "Bricks, roof and floor tiles, cement; clay-rich rocks seal CO₂ stores and record past climate."
+   }
+  },
+  {
+   "m": "talco",
+   "es": {
+    "n": "Talco",
+    "u": "Catalizadores de coche (cordierita), plásticos técnicos, papel, pinturas, cosmética y comprimidos."
+   },
+   "en": {
+    "n": "Talc",
+    "u": "Car catalytic converters (cordierite), engineering plastics, paper, paints, cosmetics and tablets."
+   }
+  },
+  {
+   "m": "vermiculita",
+   "es": {
+    "n": "Vermiculita",
+    "u": "Aislamiento térmico y protección contra el fuego, y sustratos para cultivo."
+   },
+   "en": {
+    "n": "Vermiculite",
+    "u": "Thermal insulation and fire protection, and growing media."
+   }
+  },
+  {
+   "m": "hectorita",
+   "es": {
+    "n": "Hectorita",
+    "u": "Biotintas para impresión 3D de tejidos (laponita), espesantes y cosmética; algunas arcillas con litio son fuente de este metal."
+   },
+   "en": {
+    "n": "Hectorite",
+    "u": "Bioinks for 3D tissue printing (Laponite), thickeners and cosmetics; some lithium-bearing clays are a source of this metal."
+   }
+  },
+  {
+   "m": "halloysita",
+   "es": {
+    "n": "Halloysita",
+    "u": "Nanotubos para liberar fármacos y reforzar materiales, y porcelana fina."
+   },
+   "en": {
+    "n": "Halloysite",
+    "u": "Nanotubes for drug release and reinforcing materials, and fine porcelain."
+   }
+  }
+ ]
 };

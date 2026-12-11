@@ -625,19 +625,18 @@ details.aport .destacados{margin:.6rem 0 .4rem;font-size:var(--f-s)}
 
 /* Las arcillas en tu día a día */
 .cot-escenas{display:flex;gap:.5rem;overflow-x:auto;padding:.2rem 0 .8rem;margin-bottom:.6rem;scrollbar-width:thin}
-.cot-escenas button{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:.35rem;width:7.4rem;padding:.7rem .4rem .6rem;border:1px solid var(--sepiolita2);border-radius:12px;background:#fff;color:var(--tinta);font:inherit;font-size:var(--f-xs);font-weight:500;line-height:1.2;text-align:center;cursor:pointer}
-.cot-escenas button svg{width:46px;height:46px;background:var(--terracota);border-radius:10px;padding:4px}
-.cot-escenas button[aria-selected="true"]{border-color:var(--terracota);box-shadow:0 0 0 2px var(--terracota) inset;background:#fbf6f1}
+.cot-escenas button{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:.35rem;width:7.6rem;padding:.75rem .4rem .6rem;border:1px solid var(--sepiolita2);border-radius:10px;background:#fff;color:var(--tinta);font:inherit;font-size:var(--f-xs);font-weight:500;line-height:1.2;text-align:center;cursor:pointer}
+.cot-escenas button svg,.cot-portada-iconos svg{width:40px;height:40px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;color:var(--terracota2)}
+.cot-escenas button[aria-selected="true"]{border-color:var(--grafito);box-shadow:0 0 0 1px var(--grafito) inset;background:var(--caolin)}
 .cot-escenas button:hover{border-color:var(--terracota)}
 .cot-panel{display:grid;grid-template-columns:1.55fr 1fr;gap:1.6rem;align-items:start}
-.cot-lienzo svg{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--sepiolita)}
+.cot-lienzo svg{display:block;width:100%;height:auto;border-radius:4px;border:1px solid #cfc8bc;background:#fff}
 .cot-obj,.cot-num{cursor:pointer}
-.cot-obj:hover,.cot-obj.activo{filter:drop-shadow(0 0 6px rgba(143,63,34,.55))}
+.cot-obj{transition:opacity .2s}.cot-lienzo.sel .cot-obj:not(.activo){opacity:.5}.cot-lienzo.sel .cot-obj:not(.activo):hover{opacity:.85}
 .cot-obj:focus{outline:none}.cot-obj:focus-visible{filter:drop-shadow(0 0 6px #1c1d1f)}
-.cot-num circle{fill:var(--terracota);stroke:#fff;stroke-width:3}
-.cot-num text{fill:#fff;font:600 16px var(--sans)}
-.cot-num.activo circle{fill:var(--grafito)}
-@media (prefers-reduced-motion:no-preference){.cot-num:not(.activo) circle{animation:cotlatido 2.4s ease-in-out infinite}@keyframes cotlatido{50%{stroke-width:6;stroke:#f3d9c9}}}
+.cot-num line{stroke:#3b3733;stroke-width:.9}.cot-num .pt{fill:#3b3733}.cot-num .bo{fill:#fff;stroke:#3b3733;stroke-width:1.3}
+.cot-num text{fill:#3b3733;font:600 13px var(--sans)}
+.cot-num.activo .bo{fill:var(--terracota2);stroke:var(--terracota2)}.cot-num.activo text{fill:#fff}.cot-num.activo line{stroke:var(--terracota2);stroke-width:1.4}.cot-num.activo .pt{fill:var(--terracota2)}
 .cot-ficha{background:#fff;border:1px solid var(--sepiolita);border-radius:12px;padding:1.2rem 1.3rem;min-height:14rem}
 .cot-ficha h2{margin-bottom:.4rem}
 .cot-arcilla{color:var(--terracota2)}
@@ -669,9 +668,9 @@ details.aport .destacados{margin:.6rem 0 .4rem;font-size:var(--f-s)}
 .cot-portada .envoltorio{display:grid;grid-template-columns:1fr 1.1fr;gap:2rem;align-items:center}
 .cot-portada-iconos{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem}
 .cot-portada-iconos a{display:flex;flex-direction:column;align-items:center;gap:.35rem;text-align:center;font-size:var(--f-xs);font-weight:500;color:var(--tinta);text-decoration:none;line-height:1.2}
-.cot-portada-iconos svg{width:64px;height:64px;background:var(--terracota);border-radius:14px;padding:6px;transition:transform .2s}
-.cot-portada-iconos a:hover svg{transform:translateY(-3px)}
+.cot-portada-iconos svg{width:56px;height:56px;background:#fff;border:1px solid var(--sepiolita2);border-radius:12px;padding:8px;transition:border-color .2s}
+.cot-portada-iconos a:hover svg{border-color:var(--terracota)}
 @media (max-width:900px){.cot-panel,.cot-portada .envoltorio{grid-template-columns:1fr}.cot-cifras{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.cot-portada-iconos{grid-template-columns:repeat(4,1fr)}.cot-portada-iconos svg{width:52px;height:52px}.cot-escenas button{width:6.4rem}}
+@media (max-width:560px){.cot-portada-iconos{grid-template-columns:repeat(4,1fr)}.cot-portada-iconos svg{width:48px;height:48px}.cot-escenas button{width:6.4rem}}
 .cot-aviso a{display:inline-block;background:#f3e6dc;border-radius:999px;padding:.5rem 1rem;font-weight:500;text-decoration:none;color:var(--terracota2)}
 .cot-aviso a:hover{background:var(--sepiolita)}
