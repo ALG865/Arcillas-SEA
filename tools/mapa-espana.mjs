@@ -94,6 +94,7 @@ s += `<text x="${IX + 10}" y="${IY + 17}" font-family="Instrument Sans, Arial, s
 const src = fs.readFileSync(DATOS, 'utf8');
 globalThis.window = {}; (0, eval)(src);
 const M = window.MAPA;
+for (const k in M.lugares) if (!LL[k] && M.lugares[k].ll) LL[k] = M.lugares[k].ll;   // los lugares añadidos después llevan su ll en datos-mapa.js
 const faltan = Object.keys(M.lugares).filter(k => !LL[k]);
 if (faltan.length) { console.error('Faltan coordenadas de:', faltan.join(', ')); process.exit(1); }
 const xy = {};
@@ -101,6 +102,7 @@ for (const k in LL) { const [x, y] = proj([LL[k][1], LL[k][0]]); xy[k] = [+x.toF
 // Separación mínima entre puntos de radio 10: si dos quedan a menos de 21 px, se apartan lo justo (1–2 km)
 for (let it = 0; it < 30; it++) { const ks0 = Object.keys(xy); for (let i = 0; i < ks0.length; i++) for (let j = i + 1; j < ks0.length; j++) { const a = xy[ks0[i]], b = xy[ks0[j]]; const dx = b[0] - a[0], dy = b[1] - a[1], d = Math.hypot(dx, dy); if (d < 21.5) { const m = (21.5 - d) / 2 / d; a[0] -= dx * m; a[1] -= dy * m; b[0] += dx * m; b[1] += dy * m; } } }
 for (const k in xy) xy[k] = [+xy[k][0].toFixed(1), +xy[k][1].toFixed(1)];
+for (const k in xy) { const [x0, y0] = proj([LL[k][1], LL[k][0]]); const d = Math.hypot(xy[k][0] - x0, xy[k][1] - y0); if (d > 3) console.log('desplazado', k, d.toFixed(1), 'px'); }
 // Comprobar solapes
 const ks = Object.keys(xy); let sol = [];
 for (let i = 0; i < ks.length; i++) for (let j = i + 1; j < ks.length; j++) { const d = Math.hypot(xy[ks[i]][0] - xy[ks[j]][0], xy[ks[i]][1] - xy[ks[j]][1]); if (d < 24) sol.push(`${ks[i]}–${ks[j]} ${d.toFixed(1)}`); }
