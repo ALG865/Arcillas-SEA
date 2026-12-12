@@ -111,5 +111,7 @@ console.log('solapes (<24 px):', sol.join('; ') || 'ninguno');
 M.W = W; M.H = H; M.fondo = s; delete M.peninsula; delete M.islas; delete M.vecinos;
 for (const k in M.lugares) { M.lugares[k].xy = xy[k]; M.lugares[k].ll = LL[k]; }
 const cab = '/* Mapa de España (IGN y Natural Earth, proyección cónica conforme) y yacimientos y explotaciones de arcilla.\n   El fondo y las posiciones (xy) se generan con tools/mapa-espana.mjs a partir de la latitud y longitud de cada lugar (ll).\n   Para añadir un lugar: escribe su ll aquí y en LL de tools/mapa-espana.mjs, y vuelve a ejecutarlo. */\n';
-fs.writeFileSync(DATOS, cab + 'window.MAPA=' + JSON.stringify(M) + ';\n');
+// Se conservan todas las demás variables del archivo (por ejemplo window.MANO, las muestras de mano)
+const otras = Object.keys(window).filter(k => k !== 'MAPA').map(k => 'window.' + k + '=' + JSON.stringify(window[k]) + ';\n').join('');
+fs.writeFileSync(DATOS, cab + 'window.MAPA=' + JSON.stringify(M) + ';\n' + otras);
 console.log('tamaño', fs.statSync(DATOS).size, 'fondo', s.length);
