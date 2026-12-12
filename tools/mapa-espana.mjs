@@ -21,7 +21,7 @@ const LL = {
   orera: [41.308, -1.461],
   bercimuel: [41.399, -3.567],
   torrejonrubio: [39.755, -5.976],
-  gata: [36.891, -2.126],         // Níjar
+  gata: [36.84, -2.06],           // Cabo de Gata: entre los yacimientos de Cortijo de Archidona, Los Trancos y Morrón de Mateo (Níjar)
   cuevas: [37.323, -1.815],
   vimianzo: [43.095, -9.037],
   burela: [43.618, -7.347],       // Burela y Foz
