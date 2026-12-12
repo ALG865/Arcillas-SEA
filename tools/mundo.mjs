@@ -1,8 +1,14 @@
+// Mapa del mundo con recuadro de Europa. Uso: cd /tmp/mapas && node /ruta/tools/mundo.mjs
+// (necesita world-atlas, d3-geo, topojson-client y topojson-simplify en el directorio actual)
 import fs from 'fs';
-import {feature} from 'topojson-client';
-import {geoNaturalEarth1, geoPath} from 'd3-geo';
-const topo=JSON.parse(fs.readFileSync('node_modules/world-atlas/land-110m.json'));
-const land=feature(topo,topo.objects.land);
+import {createRequire} from 'module';
+const require=createRequire(process.cwd()+'/');
+const {feature,mesh}=require('topojson-client');
+const {presimplify,simplify,quantile}=require('topojson-simplify');
+const {geoNaturalEarth1,geoConicConformal,geoPath,geoGraticule}=require('d3-geo');
+const T0=require('world-atlas/countries-50m.json');
+const P0=presimplify(JSON.parse(JSON.stringify(T0)));const T=simplify(P0,quantile(P0,0.06));
+const land=feature(T,T.objects.land), borders=mesh(T,T.objects.countries,(a,b)=>a!==b);
 const W=1000,H=520;
 const proj=geoNaturalEarth1().fitExtent([[5,5],[W-5,H-5]],{type:"Sphere"});
 const path=geoPath(proj).digits(1);
@@ -11,8 +17,8 @@ const P=[
  ["cornualles","caolin",-4.8,50.4,"Caolín: Cornualles (Reino Unido)","Kaolin: Cornwall (UK)"],
  ["devon","caolin",-3.7,50.6,"Arcillas de bola (ball clays): Devon (Reino Unido)","Ball clays: Devon (UK)"],
  ["georgia","caolin",-82.9,32.9,"Caolín: Georgia (EE. UU.)","Kaolin: Georgia (USA)"],
- ["para","caolin",-48.0,-1.8,"Caolín: Pará (Brasil)","Kaolin: Pará (Brazil)"],
- ["charentes","caolin",-0.2,45.7,"Caolín: Charentes (Francia)","Kaolin: Charentes (France)"],
+ ["para","caolin",-47.5,-2.56,"Caolín: Pará (Brasil)","Kaolin: Pará (Brazil)"],
+ ["charentes","caolin",-0.23,45.18,"Caolín: Charentes (Francia)","Kaolin: Charentes (France)"],
  ["sedlec","caolin",12.9,50.2,"Caolín: Sedlec, Karlovy Vary (Chequia)","Kaolin: Sedlec, Karlovy Vary (Czechia)"],
  ["westerwald","caolin",7.9,50.5,"Arcillas de bola: Westerwald (Alemania)","Ball clays: Westerwald (Germany)"],
  ["gaoling","caolin",117.4,29.4,"Caolín: Gaoling, Jingdezhen (China), que da nombre al mineral","Kaolin: Gaoling, Jingdezhen (China), which gave the mineral its name"],
@@ -52,7 +58,7 @@ const P=[
  ["yucatan","fibrosa",-89.55,20.45,"Palygorskita: Ticul y Sacalum, Yucatán (México), la del azul maya","Palygorskite: Ticul and Sacalum, Yucatán (Mexico), used in Maya Blue"],
  ["dragon","halloysita",-112.1,39.95,"Halloysita: Dragon Mine, Utah (EE. UU.)","Halloysite: Dragon Mine, Utah (USA)"],
  ["matauri","halloysita",173.9,-35.0,"Halloysita: Matauri Bay (Nueva Zelanda)","Halloysite: Matauri Bay (New Zealand)"],
- ["dunino","halloysita",16.3,51.2,"Halloysita: Dunino (Polonia)","Halloysite: Dunino (Poland)"],
+ ["dunino","halloysita",16.05,51.18,"Halloysita: Dunino (Polonia)","Halloysite: Dunino (Poland)"],
  ["balikesir","halloysita",27.9,39.6,"Halloysita: Balıkesir (Turquía)","Halloysite: Balıkesir (Turkey)"],
  ["palabora","otros",31.1,-24.0,"Vermiculita: Palabora (Sudáfrica)","Vermiculite: Phalaborwa (South Africa)"],
  ["libby","otros",-115.55,48.4,"Vermiculita: Libby, Montana (EE. UU.), cerrada","Vermiculite: Libby, Montana (USA), closed"],
@@ -63,7 +69,39 @@ const P=[
  ["yuli","otros",86.26,41.35,"Vermiculita: Yuli, Xinjiang (China)","Vermiculite: Yuli, Xinjiang (China)"],
  ["sonora","otros",-109.1,29.8,"Arcillas con litio: Bacadéhuachi, Sonora (México)","Lithium clays: Bacadéhuachi, Sonora (Mexico)"]
 ];
-const pts=P.map(p=>{const [x,y]=proj([p[2],p[3]]);return {id:p[0],t:p[1],xy:[+x.toFixed(1),+y.toFixed(1)],es:p[4],en:p[5]};});
-const esf=path({type:"Sphere"});
-fs.writeFileSync('/home/claude/arcillas-sea/2-ACTUALIZABLE/datos-mundo.js','/* Mapa del mundo (Natural Earth 110m, proyección Natural Earth) y yacimientos de arcillas de referencia. Generado por tools/mundo.mjs. */\nwindow.MUNDO_MAPA='+JSON.stringify({W,H,esfera:esf,tierra:path(land),puntos:pts})+';\n');
-console.log(fs.statSync('/home/claude/arcillas-sea/2-ACTUALIZABLE/datos-mundo.js').size);
+// Recuadro de Europa (en el Pacífico sur, abajo a la izquierda)
+const EU=[[-11,34],[36,58]];
+const IX=12,IY=268,IW=300,IH=228;
+const euBox={type:"Polygon",coordinates:[[[EU[0][0],EU[0][1]],[EU[1][0],EU[0][1]],[EU[1][0],EU[1][1]],[EU[0][0],EU[1][1]],[EU[0][0],EU[0][1]]]]};
+const pe=geoConicConformal().parallels([38,54]).rotate([-12,0]).fitExtent([[IX+4,IY+4],[IX+IW-4,IY+IH-4]],{type:"MultiPoint",coordinates:[[-11,34],[36,34],[36,58],[-11,58],[12,59],[12,34]]});
+pe.clipExtent([[IX,IY],[IX+IW,IY+IH]]);
+const pathE=geoPath(pe).digits(1);
+const P1=presimplify(JSON.parse(JSON.stringify(T0)));const T1=simplify(P1,quantile(P1,0.5));
+const landE=feature(T1,T1.objects.land), bordE=mesh(T1,T1.objects.countries,(a,b)=>a!==b);
+const enEU=p=>{const q=pe([p[2],p[3]]);return q&&q[0]>IX+8&&q[0]<IX+IW-8&&q[1]>IY+8&&q[1]<IY+IH-20;};
+const pts=P.map(p=>{const e=enEU(p);const [x,y]=(e?pe:proj)([p[2],p[3]]);return {id:p[0],t:p[1],xy:[+x.toFixed(1),+y.toFixed(1)],ll:[p[3],p[2]],eu:e?1:0,es:p[4],en:p[5]};});
+const FIJOS=['cornualles'];   // puntos que no se mueven (el otro se aparta entero), para que no caigan en el mar
+// Separación mínima de 10 px entre puntos (radio 4,5): si dos quedan más cerca, se apartan lo justo
+for(let it=0;it<40;it++)for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const a=pts[i],b=pts[j];if(a.eu!==b.eu)continue;const dx=b.xy[0]-a.xy[0],dy=b.xy[1]-a.xy[1],d=Math.hypot(dx,dy);if(d<10.2){const m=(10.2-d)/d, fa=FIJOS.includes(a.id)?0:FIJOS.includes(b.id)?1:.5, fb=1-fa;a.xy=[a.xy[0]-dx*m*fa,a.xy[1]-dy*m*fa];b.xy=[b.xy[0]+dx*m*fb,b.xy[1]+dy*m*fb];}}
+pts.forEach(q=>q.xy=[+q.xy[0].toFixed(1),+q.xy[1].toFixed(1)]);
+// solapes
+const S=[];for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){if(pts[i].eu!==pts[j].eu)continue;const d=Math.hypot(pts[i].xy[0]-pts[j].xy[0],pts[i].xy[1]-pts[j].xy[1]);if(d<10)S.push(pts[i].id+'-'+pts[j].id+' '+d.toFixed(1));}
+console.log('solapes <11 px:',S.join('; ')||'ninguno');
+const grat=geoGraticule().step([30,30])();
+let f='';
+f+=`<path d="${path({type:'Sphere'})}" fill="#e3edf2"/>`;
+f+=`<path d="${path(grat)}" fill="none" stroke="#d0dee5" stroke-width=".6"/>`;
+f+=`<path d="${path(land)}" fill="#e7dcc8" stroke="#a48e70" stroke-width=".5"/>`;
+f+=`<path d="${path(borders)}" fill="none" stroke="#c9b89c" stroke-width=".4"/>`;
+// Contorno, en el mapa grande, de la zona exacta que muestra el recuadro
+const marco=[];const N=40;for(let i=0;i<=N;i++)marco.push([IX+IW*i/N,IY]);for(let i=0;i<=N;i++)marco.push([IX+IW,IY+IH*i/N]);for(let i=0;i<=N;i++)marco.push([IX+IW*(1-i/N),IY+IH]);for(let i=0;i<=N;i++)marco.push([IX,IY+IH*(1-i/N)]);
+const zona={type:'LineString',coordinates:marco.map(p=>pe.invert(p))};
+f+=`<path d="${path(zona)}" fill="none" stroke="#7f95a1" stroke-width=".9" stroke-dasharray="3 2"/>`;
+f+=`<path d="${path({type:'Sphere'})}" fill="none" stroke="#b7c7cf" stroke-width=".8"/>`;
+// recuadro
+f+=`<rect x="${IX}" y="${IY}" width="${IW}" height="${IH}" fill="#e3edf2" stroke="#7f95a1" stroke-width="1"/>`;
+f+=`<g><path d="${pathE(geoGraticule().step([10,10])())}" fill="none" stroke="#d0dee5" stroke-width=".6"/><path d="${pathE(landE)}" fill="#e7dcc8" stroke="#a48e70" stroke-width=".6"/><path d="${pathE(bordE)}" fill="none" stroke="#c9b89c" stroke-width=".5"/></g>`;
+f+=`<rect x="${IX}" y="${IY}" width="${IW}" height="${IH}" fill="none" stroke="#7f95a1" stroke-width="1"/>`;
+f+=`<text x="${IX+8}" y="${IY+IH-8}" font-family="Instrument Sans, Arial, sans-serif" font-size="11" letter-spacing="1" fill="#6f8794">{{Europa y Mediterráneo|Europe and the Mediterranean}}</text>`;
+fs.writeFileSync(new URL('../2-ACTUALIZABLE/datos-mundo.js',import.meta.url).pathname,'/* Mapa del mundo (Natural Earth 50m, proyección Natural Earth) con recuadro de Europa, y yacimientos de arcillas de referencia (ll = latitud, longitud; eu = dibujado en el recuadro). Generado por tools/mundo.mjs. */\nwindow.MUNDO_MAPA='+JSON.stringify({W,H,fondo:f,puntos:pts})+';\n');
+console.log(fs.statSync(new URL('../2-ACTUALIZABLE/datos-mundo.js',import.meta.url).pathname).size);

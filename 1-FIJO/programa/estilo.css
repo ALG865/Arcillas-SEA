@@ -216,7 +216,7 @@ details.especialistas tr+tr th,details.especialistas tr+tr td{border-top:1px sol
 .mapa{display:grid;grid-template-columns:1.5fr 1fr;gap:1.4rem;align-items:start}
 .mapa svg{width:100%;height:auto;background:#fff;border:1px solid var(--sepiolita);border-radius:4px}
 .punto{cursor:pointer}.punto circle{transition:r .2s}
-.punto:hover circle,.punto.activo circle{r:21}
+.punto:hover circle:not(.zona),.punto.activo circle:not(.zona){r:14}
 .lista-mundo{columns:2;column-gap:2rem;padding-left:1.1rem}
 .lista-mundo li{break-inside:avoid;margin-bottom:.4rem}
 
@@ -368,8 +368,8 @@ footer li{margin:.3rem 0}
 /* Mapa del mundo */
 svg.mundo{width:100%;height:auto;display:block;margin-top:.8rem}
 .pmundo circle{cursor:pointer}
-.pmundo.activo circle{stroke:#1c1d1f;stroke-width:3}
-.pmundo:focus{outline:none}.pmundo:focus circle{stroke:#1c1d1f;stroke-width:3}
+.pmundo.activo circle:not(.zona){stroke:#1c1d1f;stroke-width:2.4}
+.pmundo:focus{outline:none}.pmundo:focus circle:not(.zona){stroke:#1c1d1f;stroke-width:2.4}
 .mapa-mundo{margin-top:.8rem}
 .mapa-mundo svg.mundo{margin-top:0}
 .lista-mundo2{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.5rem 2rem;margin-top:1.4rem}
