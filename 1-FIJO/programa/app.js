@@ -22,6 +22,8 @@ var lang="es";
 try{ var g=localStorage.getItem("sea-lang"); if(g==="en"||g==="es") lang=g; }catch(e){}
 if(/[?&]lang=en/.test(location.search)) lang="en";
 if(/[?&]lang=es/.test(location.search)) lang="es";
+/* Páginas por sección (es/<ruta>/, en/<ruta>/): fijan idioma y sección */
+if(window.SEA_LANG==="es"||window.SEA_LANG==="en"){ lang=window.SEA_LANG; try{ localStorage.setItem("sea-lang",lang); }catch(e){} }
 
 /* ---------------- textos de la interfaz ---------------- */
 var UI={
@@ -280,11 +282,14 @@ function leyenda(t,m){ var it={T:C.T,O:C.O,vac:C.vac,K:C.K,NaK:C.K,cat:C.cat,agu
 
 /* ---------------- 3D ---------------- */
 var visores=[];
+/* Quien pide «reducir movimiento» en su sistema no ve giros ni pases automáticos */
+function quietoMov(){ try{ return window.matchMedia("(prefers-reduced-motion: reduce)").matches; }catch(e){ return false; } }
 function crear3D(cont,id,opt){
   if(!cont) return null;
   function plano(){ cont.innerHTML='<div class="sin3d">'+dibujoMineral(minById(id)||minById("caolinita"))+'</div>'; return null; }
   if(!window.Visor3D||!window.THREE) return plano();
-  var v; try{ v=window.Visor3D(cont,opt||{}); }catch(e){ v=null; }
+  opt=opt||{}; if(quietoMov()) opt.autoRotate=false;
+  var v; try{ v=window.Visor3D(cont,opt); }catch(e){ v=null; }
   if(!v) return plano();
   v.poner(id,3); visores.push(v); return v;
 }
@@ -326,7 +331,7 @@ P.inicio=function(){
 '<section class="bloque"><div class="envoltorio"><h2>'+U("convTit")+'</h2><div class="convocatorias">'+port.map(tarjetaNoticia).join("")+
      '<div class="convocatoria"><span class="fecha">'+(lang==="es"?"Socios":"Membership")+'</span><h3>'+U("socioTit")+'</h3><p>'+U("socioE")+'</p><a href="#socio">'+U("hazte")+'</a></div>'+
    '</div><p style="margin-top:1.6rem"><a class="boton claro" href="#noticias">'+U("verNoticias")+'</a></p></div></section>'+
-   '<section class="bloque cot-portada"><div class="envoltorio"><div class="cot-portada-txt"><h2>'+(lang==="es"?"Las arcillas, detrás de la tecnología":"Clays behind technology")+'</h2><p class="entrada">'+(lang==="es"?"Más de "+Math.floor(cotTotal()/10)*10+" aplicaciones: catalizadores de refinería, lodos de perforación, nanocompuestos, apósitos hemostáticos, biotintas para imprimir tejidos, barreras para residuos radiactivos… y arcillas en Marte. Descubre dónde están.":"More than "+Math.floor(cotTotal()/10)*10+" uses: refinery catalysts, drilling muds, nanocomposites, haemostatic dressings, bioinks for printing tissues, barriers for radioactive waste… and clays on Mars. Find out where they are.")+'</p><a class="boton" href="#cotidianas">'+(lang==="es"?"Las arcillas en tu día a día":"Clays in your daily life")+'</a></div><div class="cot-portada-iconos">'+((window.COTIDIANAS||{}).escenas||[]).map(function(x){ return '<a href="#cotidianas/'+x.id+'"><svg viewBox="0 0 64 64" aria-hidden="true">'+x.icono+'</svg><span>'+esc(x[lang])+'</span></a>'; }).join("")+'</div></div></section>'+
+   '<section class="bloque cot-portada"><div class="envoltorio"><div class="cot-portada-txt"><h2>'+(lang==="es"?"Las arcillas, detrás de la tecnología":"Clays behind technology")+'</h2><p class="entrada" id="cot-frase">'+cotFrase()+'</p><a class="boton" href="#cotidianas">'+(lang==="es"?"Las arcillas en tu día a día":"Clays in your daily life")+'</a></div><div class="cot-portada-iconos">'+cotIconos()+'</div></div></section>'+
    bandaDia()+
    '<section class="bloque"><div class="envoltorio dos-col"><div><h2>'+U("lamTit")+'</h2><p class="lectura">'+U("lamTxt")+'</p><a class="boton claro" href="#estructura">'+U("verEstructura")+'</a></div><div><div class="lienzo3d" id="l3d"><span class="aviso">'+U("girar")+'</span></div></div></div></section>'+
    '<section class="bloque arena"><div class="envoltorio"><h2>'+U("histTit")+'</h2><p class="entrada">'+U("histE")+'</p><div class="historias">'+HISTORIAS.map(function(s,i){ var im=imgHistoria(s);
@@ -363,7 +368,7 @@ function heroe(){
   var ok=[],i=0;
   lista.forEach(function(d){ var img=new Image(); img.alt=""; img.onload=function(){ if(!document.body.contains(cont)) return; ok.push({img:img,d:d}); cont.appendChild(img); if(ok.length===1) mostrar(0); }; img.src=d.src; });
   function mostrar(k){ ok.forEach(function(o,j){ o.img.classList.toggle("ver",j===k); }); var o=ok[k]; if(o&&placa) placa.innerHTML='<b>'+esc(o.d.t)+'</b>'+esc(o.d.a)+'<br>'+esc(o.d.f); }
-  heroeTimer=setInterval(function(){ if(ok.length>1){ i=(i+1)%ok.length; mostrar(i); } },6000);
+  if(!quietoMov()) heroeTimer=setInterval(function(){ if(ok.length>1){ i=(i+1)%ok.length; mostrar(i); } },6000);
 }
 
 /* ---- historias ---- */
@@ -556,7 +561,7 @@ var COL_L={fibrosa:"#b88733",bentonita:"#8f3f22",caolin:"#ffffff",comun:"#6f97bd
 function mapaMundo(){ var W=window.MUNDO_MAPA, es=lang==="es", T={caolin:es?"Caolín y arcillas plásticas (ball clays)":"Kaolin and ball clays",bentonita:es?"Bentonita":"Bentonite",fibrosa:es?"Sepiolita y palygorskita":"Sepiolite and palygorskite",halloysita:es?"Halloysita":"Halloysite",talco:es?"Talco y pirofilita":"Talc and pyrophyllite",otros:es?"Otros filosilicatos":"Other phyllosilicates"};
   if(!W) return "";
   var pts=W.puntos.map(function(q){ return '<g class="pmundo" data-w="'+q.id+'" tabindex="0" role="button" aria-label="'+esc(es?q.es:q.en)+'"><circle class="zona" cx="'+q.xy[0]+'" cy="'+q.xy[1]+'" r="8" fill="#fff" fill-opacity="0"/><circle cx="'+q.xy[0]+'" cy="'+q.xy[1]+'" r="'+(W.fondo?4.5:6.5)+'" fill="'+COL_L[q.t]+'" stroke="'+(q.t==="caolin"?"#5d5248":"#fff")+'" stroke-width="1.3"><title>'+esc(es?q.es:q.en)+'</title></circle></g>'; }).join("");
-  var svg='<svg class="mundo" viewBox="0 0 '+W.W+' '+W.H+'" role="img" aria-label="'+U("mundo")+'">'+(W.fondo?W.fondo.replace(/\{\{([^|}]*)\|([^}]*)\}\}/g,function(_,a,b){ return es?a:b; }):'<path d="'+W.esfera+'" fill="#eaf0f3"/><path d="'+W.tierra+'" fill="#e4d9c6" stroke="#b49c7c" stroke-width=".6"/>')+pts+'</svg>';
+  var svg='<svg class="mundo" viewBox="0 0 '+W.W+' '+W.H+'" role="group" aria-label="'+U("mundo")+'">'+(W.fondo?W.fondo.replace(/\{\{([^|}]*)\|([^}]*)\}\}/g,function(_,a,b){ return es?a:b; }):'<path d="'+W.esfera+'" fill="#eaf0f3"/><path d="'+W.tierra+'" fill="#e4d9c6" stroke="#b49c7c" stroke-width=".6"/>')+pts+'</svg>';
   var ley='<div class="leyenda">'+Object.keys(T).map(function(k){ return '<span><i style="background:'+COL_L[k]+';border-radius:50%'+(k==="caolin"?';border:2px solid #5d5248':'')+'"></i>'+T[k]+'</span>'; }).join("")+'</div>';
   var lista='<div class="lista-mundo2">'+Object.keys(T).map(function(k){ var q=W.puntos.filter(function(x){return x.t===k;}); return '<details class="lm-g"><summary>'+T[k]+' <span>('+q.length+')</span></summary><ul>'+q.map(function(x){ var et=es?x.es:x.en, i=et.indexOf(": "), pre=i>0?et.slice(0,i):"", DEF={caolin:es?"Caolín":"Kaolin",bentonita:es?"Bentonita":"Bentonite",halloysita:es?"Halloysita":"Halloysite",talco:es?"Talco":"Talc"}; return '<li>'+(i>0&&pre!==DEF[k]?esc(et.slice(i+2))+' <span class="lm-min">– '+esc(pre.charAt(0).toLowerCase()+pre.slice(1))+'</span>':esc(i>0?et.slice(i+2):et))+'</li>'; }).join("")+'</ul></details>'; }).join("")+'</div>';
   return '<div class="mapa mapa-mundo"><div>'+svg+ley+'</div><div id="infoMundo"><p class="pequeno">'+(es?"Toca un punto del mapa para ver la información del yacimiento.":"Tap a point on the map to see information about the deposit.")+'</p></div></div>'+'<p class="pequeno">'+(es?"Situación: USGS, servicios geológicos nacionales y publicaciones científicas. "+W.puntos.length+" lugares. España se detalla en el mapa de España ("+Object.keys((window.MAPA||{}).lugares||{}).length+" lugares).":"Location: USGS, national geological surveys and scientific publications. "+W.puntos.length+" places. Spain is shown in detail on the map of Spain ("+Object.keys((window.MAPA||{}).lugares||{}).length+" places).")+'</p>'+lista; }
@@ -587,8 +592,8 @@ P.yacimientos=function(){
   function ver(k){ var p=M.lugares[k]; $$(".punto").forEach(function(g){ g.classList.toggle("activo",g.getAttribute("data-l")===k); });
     var ms=MINERALES.filter(function(m){ return m.espana&&m.espana.indexOf(k)>=0; });
     $("#info").innerHTML='<p class="pequeno">'+(p.estado==="pasado"?U("pasado"):U("hoy"))+'</p><h2 class="h3">'+esc(L(p).n)+'</h2><p>'+esc(L(p).t)+'</p>'+(ms.length?'<p>'+ms.map(function(m){ return '<a class="boton claro" style="margin:0 .4rem .4rem 0" href="#mineral/'+m.id+'">'+esc(L(m).n)+'</a>'; }).join("")+'</p>':''); }
-  $$(".punto").forEach(function(g){ g.onclick=function(){ ver(g.getAttribute("data-l")); }; g.onkeydown=function(e){ if(e.key==="Enter") ver(g.getAttribute("data-l")); }; });
-  $$(".pmundo").forEach(function(g){ g.onclick=function(){ verMundo(g.getAttribute("data-w")); }; g.onkeydown=function(e){ if(e.key==="Enter") verMundo(g.getAttribute("data-w")); }; });
+  $$(".punto").forEach(function(g){ g.onclick=function(){ ver(g.getAttribute("data-l")); }; g.onkeydown=function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); ver(g.getAttribute("data-l")); }; }; });
+  $$(".pmundo").forEach(function(g){ g.onclick=function(){ verMundo(g.getAttribute("data-w")); }; g.onkeydown=function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); verMundo(g.getAttribute("data-w")); }; }; });
   $$(".prod-serie").forEach(function(c){ $$("button",c).forEach(function(b){ b.onclick=function(){ $$("button",c).forEach(function(z){ z.classList.toggle("sel",z===b); }); var an=b.getAttribute("data-a"), kt=+b.getAttribute("data-v"), tot=c.closest(".prod-it").querySelector(".prod-total"), ul=b===c.lastElementChild; tot.innerHTML='<b>'+(ul?'':'≈ ')+fmtT(ul?+tot.getAttribute("data-t"):kt*1000)+' t</b> <span>'+(lang==="es"?"en ":"in ")+an+'</span>'; c.nextElementSibling.innerHTML=an+': <b>'+fmtT(kt)+' kt</b>'+(ul?'':(lang==="es"?' · el reparto por provincias es de '+tot.getAttribute("data-a"):' · the breakdown by province is for '+tot.getAttribute("data-a"))); }; }); });
   ver("vicalvaro");
 };
@@ -791,7 +796,7 @@ P.noticias=function(arg){
   vig.sort(function(a,b){ return (a.plazo||a.fecha)<(b.plazo||b.fecha)?-1:1; });
   main.innerHTML=cabezaPagina(navS("noticias"),U("notE"),migaSEA())+'<div class="envoltorio pagina-cuerpo">'+(vig.length?'<h2>'+U("proximas")+'</h2><div class="convocatorias">'+vig.map(tarjetaNoticia).join("")+'</div>':'')+(resto.length?'<h2 style="margin-top:2.25rem">'+U("anteriores")+'</h2><div class="convocatorias">'+resto.map(tarjetaNoticia).join("")+'</div>':'')+'<a class="caja-suscribir" href="#suscribirse"><i aria-hidden="true">✉</i><span><b>'+(lang==="es"?"Recibir las noticias por correo o en un lector (RSS)":"Get the news by email or in a feed reader (RSS)")+'</b><br>'+(lang==="es"?"Cada noticia o convocatoria nueva le llegará sola, sin tener que entrar en la web.":"Every new item or call will reach you automatically, without visiting the website.")+'</span></a></div>';
 };
-P.suscribirse=function(){ var es=lang==="es", url=new URL("2-ACTUALIZABLE/noticias.xml", location.href.split("#")[0]).href;
+P.suscribirse=function(){ var es=lang==="es", url=new URL("2-ACTUALIZABLE/noticias.xml", document.baseURI.split("#")[0]).href;
   main.innerHTML=cabezaPagina(es?"Recibir las noticias de la SEA":"Get the SEA news",es?"Sin tener que entrar en la web: cada noticia o convocatoria nueva le llega sola.":"Without visiting the website: every new item or call reaches you automatically.",migaSEA())+'<div class="envoltorio pagina-cuerpo lectura">'+
   '<h2>'+(es?"Por correo electrónico (lo más sencillo)":"By email (the simplest way)")+'</h2><ol>'+
   (es?'<li>Copie esta dirección: <code class="rss-url">'+esc(url)+'</code> <button type="button" class="boton claro rss-copiar">Copiar</button></li><li>Entre en un servicio gratuito de avisos por correo, como <a href="https://blogtrottr.com/" target="_blank" rel="noopener">Blogtrottr</a> o <a href="https://follow.it/" target="_blank" rel="noopener">follow.it</a>.</li><li>Pegue la dirección, escriba su correo y confirme la suscripción.</li></ol><p>Desde entonces recibirá un correo con el título y el enlace de cada noticia nueva. Puede darse de baja cuando quiera desde el propio correo.</p>'
@@ -802,7 +807,7 @@ P.suscribirse=function(){ var es=lang==="es", url=new URL("2-ACTUALIZABLE/notici
 };
 
 /* Contador de visitas (GoatCounter, sin cookies): cuenta cada página de la web, no solo la portada */
-window.seaContar=function(){ try{ if(!window.goatcounter||!window.goatcounter.count) return; var p=location.hash.replace(/^#\/?/,"")||"inicio"; window.goatcounter.count({path:"/"+p.split("/").slice(0,2).join("/"),title:document.title}); }catch(e){} };
+window.seaContar=function(){ try{ if(!window.goatcounter||!window.goatcounter.count) return; var p=location.hash.replace(/^#\/?/,"")||window.SEA_RUTA||"inicio"; window.goatcounter.count({path:"/"+p.split("/").slice(0,2).join("/"),title:document.title}); }catch(e){} };
 /* ---------------- LA SOCIEDAD ---------------- */
 P.sociedad=function(){
   var hf=SEA.historiaFotos;
@@ -922,7 +927,7 @@ P.socio=function(){
 };
 P.estatutos=function(){
   var resumenEN=lang==="en"?'<div class="convocatoria" style="margin-bottom:2.5rem"><p><strong>The Statutes of the Spanish Clay Society are only available in Spanish, which is the official, legally registered text.</strong> The summary below is for guidance only and has no legal value.</p><ul class="lectura" style="margin-top:.8rem"><li><b>Aims:</b> to promote, disseminate and organise research and scientific and technological development on clays, fostering links between research centres and industry and with clay societies abroad.</li><li><b>Registered office:</b> Andalusian Institute of Earth Sciences (IACT), Armilla (Granada).</li><li><b>Members:</b> ordinary members, institutional members (centres and companies), honorary members (proposed by the Board or ten members and approved by a two-thirds majority of the General Assembly) and student affiliates (without voting rights).</li><li><b>Governance:</b> the General Assembly, which meets at least once a year, and the Board: President, past President, Vice-President, Secretary, Treasurer and eight elected members. Any member who sits on the AIPEA Council is also a Board member.</li><li><b>Terms of office:</b> four years, with half of the Board renewed every two years.</li><li><b>Dissolution:</b> requires 75% of the members present or represented at an extraordinary General Assembly.</li></ul></div>':'';
-  main.innerHTML=cabezaPagina(navS("estatutos"),U("estatutosE"),migaSEA())+'<div class="envoltorio pagina-cuerpo">'+resumenEN+'<div class="texto-largo">'+L(SEA_TEXTOS.textos.estatutos)+'</div></div>';
+  main.innerHTML=cabezaPagina(navS("estatutos"),U("estatutosE"),migaSEA())+'<div class="envoltorio pagina-cuerpo">'+resumenEN+'<div class="texto-largo">'+L(SEA_TEXTOS.textos.estatutos).replace(/<h3>/g,'<h2 class="h3">').replace(/<\/h3>/g,"</h2>")+'</div></div>';
 };
 
 /* ---------------- cabecera, pie y rutas ---------------- */
@@ -1087,14 +1092,16 @@ function enlazarGlosario(id){ if(lang!=="es"||/^(glosario|buscar|legal|cuestiona
 
 function cabecera(){
   var c=$("#cabecera");
-  c.innerHTML='<div class="envoltorio"><a class="marca" href="#inicio">'+marcaSVG()+'<span><b>'+U("sea")+'</b><span>'+(lang==="es"?"Spanish Clay Society":"Sociedad Española de Arcillas")+'</span></span></a>'+
+  /* Enlace «Saltar al contenido» (teclado): lleva el foco al título de la página sin cambiar de sección */
+  c.onclick=function(e){ var a=e.target.closest(".saltar"); if(!a) return; e.preventDefault(); var t=$("h1",main)||main; t.setAttribute("tabindex","-1"); t.focus(); };
+  c.innerHTML='<a class="saltar" href="#contenido">'+(lang==="es"?"Saltar al contenido":"Skip to content")+'</a><div class="envoltorio"><a class="marca" href="#inicio">'+marcaSVG()+'<span><b>'+U("sea")+'</b><span>'+(lang==="es"?"Spanish Clay Society":"Sociedad Española de Arcillas")+'</span></span></a>'+
    '<nav class="menu" id="menu" aria-label="'+U("menu")+'">'+[["sociedad",U("sociedad")],["arcillas",U("arcillas")]].map(function(g){ return '<div class="grupo-menu"><button aria-expanded="false">'+g[1]+'</button><div class="desplegable">'+U("nav."+g[0]).map(function(x){ return '<a href="#'+x[0]+'">'+x[1]+'</a>'; }).join("")+'</div></div>'; }).join("")+
    '<a class="enlace-menu discreto" href="#socio">'+U("hazte")+'</a></nav>'+
    '<a class="lupa" href="#buscar" aria-label="'+(lang==="es"?"Buscar":"Search")+'" title="'+(lang==="es"?"Buscar":"Search")+'"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>'+
    '<div class="idioma" role="group" aria-label="Idioma / Language"><button data-lang="es" aria-pressed="'+(lang==="es")+'">ES</button><button data-lang="en" aria-pressed="'+(lang==="en")+'">EN</button></div><button id="abrirMenu" aria-expanded="false" aria-controls="menu">'+U("menu")+'</button></div>';
   $$(".grupo-menu>button",c).forEach(function(b){ b.onclick=function(e){ e.stopPropagation(); var g=b.parentNode, ab=!g.classList.contains("abierto"); $$(".grupo-menu",c).forEach(function(x){ x.classList.remove("abierto"); x.firstChild.setAttribute("aria-expanded","false"); }); if(ab){ g.classList.add("abierto"); b.setAttribute("aria-expanded","true"); } }; });
   $("#abrirMenu").onclick=function(){ var m=$("#menu"), ab=!m.classList.contains("abierto"); m.classList.toggle("abierto",ab); this.setAttribute("aria-expanded",ab); this.textContent=ab?U("cerrar"):U("menu"); };
-  $$("[data-lang]",c).forEach(function(b){ b.onclick=function(){ lang=b.getAttribute("data-lang"); try{ localStorage.setItem("sea-lang",lang); }catch(e){} cabecera(); pie(); ir(); }; });
+  $$("[data-lang]",c).forEach(function(b){ b.onclick=function(){ lang=b.getAttribute("data-lang"); try{ localStorage.setItem("sea-lang",lang); }catch(e){} if(window.SEA_RUTA&&!location.hash){ location.href=document.baseURI.split("#")[0]+lang+"/"+window.SEA_RUTA+"/"; return; } cabecera(); pie(); ir(); }; });
   ajustaCab();
 }
 /* Cabecera: si el nombre de la Sociedad no cabe junto a los botones (móvil, letra grande del sistema), se oculta a la vista y queda el logotipo */
@@ -1106,6 +1113,8 @@ function ajustaCab(){ var c=$("#cabecera"); if(!c) return; var env=c.querySelect
   if(choca) c.classList.add("compacta"); }
 window.addEventListener("resize",function(){ ajustaCab(); });
 if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){ ajustaCab(); });
+/* En las páginas por sección (con <base>), los enlaces internos #… cambian de sección sin recargar, igual que en la portada */
+if(window.SEA_RUTA) window.addEventListener("click",function(e){ var a=e.target.closest&&e.target.closest('a[href^="#"]'); if(!a||e.defaultPrevented||e.ctrlKey||e.metaKey||e.shiftKey) return; var h=a.getAttribute("href"); if(h.length<2) return; e.preventDefault(); location.hash=h; });
 document.addEventListener("click",function(e){
   if(!e.target.closest(".grupo-menu")) $$(".grupo-menu").forEach(function(x){ x.classList.remove("abierto"); });
   var v=e.target.closest("[data-ver]"); if(v){ verImagen(v.getAttribute("data-ver"),v.getAttribute("data-cap")); }
@@ -1113,20 +1122,42 @@ document.addEventListener("click",function(e){
 function pie(){
   $("#pie").innerHTML='<div class="estratos sobre-oscuro"></div><div class="envoltorio"><div><img src="1-FIJO/programa/logo-sea-negativo.png" alt="" width="72" height="72" style="margin-bottom:1rem"><h2 class="pie-h">'+U("sea")+'</h2><p>'+U("sobreSEA")+'</p><p>'+esc(SEA.sede)+'<br><a href="mailto:'+SEA.correo+'">'+SEA.correo+'</a></p><p class="pequeno" style="color:#8f897f">'+U("creditos")+'. '+U("credT")+'</p><p class="pequeno"><a href="#legal" style="color:#8f897f">'+(lang==="es"?"Aviso legal y privacidad":"Legal notice and privacy")+'</a> · <a href="#clay2027" style="color:#8f897f">CLAY 2027</a></p></div><div><h2 class="pie-h">'+U("sociedad")+'</h2><ul>'+U("nav.sociedad").map(function(x){ return '<li><a href="#'+x[0]+'">'+x[1]+'</a></li>'; }).join("")+'<li><a href="#socio">'+U("hazte")+'</a></li></ul></div><div><h2 class="pie-h">'+U("arcillas")+'</h2><ul>'+U("nav.arcillas").map(function(x){ return '<li><a href="#'+x[0]+'">'+x[1]+'</a></li>'; }).join("")+'</ul></div></div>';
 }
+/* Portada: bloque de «Un día con arcillas». Los datos de las láminas se cargan después de pintar la portada (cargaGrupo) */
+function cotFrase(){ var n=window.COTIDIANAS?Math.floor(cotTotal()/10)*10:0, es=lang==="es";
+  var t=es?"catalizadores de refinería, lodos de perforación, nanocompuestos, apósitos hemostáticos, biotintas para imprimir tejidos, barreras para residuos radiactivos… y arcillas en Marte. Descubre dónde están.":"refinery catalysts, drilling muds, nanocomposites, haemostatic dressings, bioinks for printing tissues, barriers for radioactive waste… and clays on Mars. Find out where they are.";
+  return n?(es?"Más de "+n+" aplicaciones: ":"More than "+n+" uses: ")+t:t.charAt(0).toUpperCase()+t.slice(1); }
+function cotIconos(){ return ((window.COTIDIANAS||{}).escenas||[]).map(function(x){ return '<a href="#cotidianas/'+x.id+'"><svg viewBox="0 0 64 64" aria-hidden="true">'+x.icono+'</svg><span>'+esc(x[lang])+'</span></a>'; }).join(""); }
+function completarInicio(){ if(!$("#cot-frase")) return;
+  $("#cot-frase").innerHTML=cotFrase(); $(".cot-portada-iconos").innerHTML=cotIconos();
+  var mi=$('.indice a[href="#cotidianas"] .mini, a[href="#cotidianas"] .mini'); if(mi) mi.innerHTML=indiceImg("cotidianas");
+  var l=$("#l3d"); if(l&&window.THREE&&window.Visor3D&&!l.querySelector("canvas")){ l.innerHTML='<span class="aviso">'+U("girar")+'</span>'; crear3D(l,"montmorillonita",{autoRotate:true}); } }
+/* Carga diferida: los datos más pesados se piden solo cuando una sección los necesita */
+var PEREZOSOS={"3d":["1-FIJO/programa/vendor-three.min.js","1-FIJO/programa/modelos3d.js"],cot:["2-ACTUALIZABLE/cotidianas.js","2-ACTUALIZABLE/cotidianas-catalogo.js"],mundo:["2-ACTUALIZABLE/datos-mundo.js","2-ACTUALIZABLE/datos-mundo-info.js"]};
+var NECESITA={estructura:["3d"],mineral:["3d","cot"],cotidianas:["cot"],yacimientos:["mundo","cot"]};
+var cargados={}, cargando={};
+function cargaGrupo(g){ if(cargados[g]) return Promise.resolve(); if(cargando[g]) return cargando[g];
+  var a=document.querySelector('script[src*="programa/app.js"]'), v=a?(a.getAttribute("src").split("?")[1]||""):"";
+  cargando[g]=PEREZOSOS[g].reduce(function(p,src){ return p.then(function(){ return new Promise(function(ok){ var e=document.createElement("script"); e.src=src+(v?"?"+v:""); e.onload=ok; e.onerror=ok; document.body.appendChild(e); }); }); },Promise.resolve()).then(function(){ cargados[g]=true; });
+  return cargando[g]; }
+function cargaTodo(){ return Object.keys(PEREZOSOS).reduce(function(p,g){ return p.then(function(){ return cargaGrupo(g); }); },Promise.resolve()); }
+var irVeces=0;
 function ir(){
-  var h=(location.hash||"#inicio").slice(1).split("?")[0], partes=h.split("/"), id=partes[0], arg=(id==="publicaciones"||id==="buscar"||id==="cotidianas")?partes.slice(1).join("/"):partes[1];
+  var h=(location.hash||(window.SEA_RUTA?"#"+window.SEA_RUTA:"")||"#inicio").slice(1).split("?")[0], partes=h.split("/"), id=partes[0], arg=(id==="publicaciones"||id==="buscar"||id==="cotidianas")?partes.slice(1).join("/"):partes[1];
   if(!P[id]) id="inicio";
   clearInterval(heroeTimer); limpiar3D();
   if(visor&&visor.open) visor.close();
   var m=$("#menu"); if(m){ m.classList.remove("abierto"); var b=$("#abrirMenu"); if(b){ b.setAttribute("aria-expanded","false"); b.textContent=U("menu"); } }
   $$(".grupo-menu").forEach(function(x){ x.classList.remove("abierto"); });
+  var falta=(NECESITA[id]||[]).filter(function(g){ return !cargados[g]; });
+  if(falta.length){ main.innerHTML='<div class="envoltorio pagina-cuerpo"><p class="cargando" role="status">'+(lang==="es"?"Cargando…":"Loading…")+'</p></div>'; var h0=location.hash; Promise.all(falta.map(cargaGrupo)).then(function(){ if(location.hash===h0) ir(); }); return; }
   P[id](arg);
   try{ enlazarGlosario(id); }catch(e){}
   try{ enlazarPersonas(id,arg); }catch(e){}
   $$("[data-ir]",main).forEach(function(b){ if(b.tagName!=="TR") b.onclick=function(){ location.hash=b.getAttribute("data-ir"); }; });
   $$(".desplegable a").forEach(function(a){ a.setAttribute("aria-current",a.getAttribute("href")==="#"+id?"page":"false"); });
   window.scrollTo(0,0);
-  var tit=$("h1",main); document.title=(id==="inicio"?"":(tit?tit.textContent+" | ":""))+U("sea");
+  var tit=$("h1",main);
+  if(irVeces++&&tit){ tit.setAttribute("tabindex","-1"); try{ tit.focus({preventScroll:true}); }catch(e){} } document.title=(id==="inicio"?"":(tit?tit.textContent+" | ":""))+U("sea");
   document.documentElement.lang=lang;
   var md=document.querySelector('meta[name="description"]'), ent=$(".entrada",main);
   if(md){ var dtxt=(id!=="inicio"&&ent)?ent.textContent:(lang==="es"?"Sociedad Española de Arcillas (SEA): el mundo de las arcillas para todos, y la sociedad científica que las estudia en España.":"Spanish Clay Society (SEA): the world of clays for everyone, and the scientific society that studies them in Spain."); md.setAttribute("content",dtxt.length>160?dtxt.slice(0,157).replace(/\s+\S*$/,"")+"…":dtxt); }
@@ -1135,6 +1166,7 @@ document.addEventListener("DOMContentLoaded",function(){
   /* Referencias: al final de cada página se añaden las obras de REFERENCIAS citadas en ella */
   Object.keys(P).forEach(function(k){ var f=P[k]; P[k]=function(){ var r=f.apply(this,arguments); try{ ponerRefs(); }catch(e){} return r; }; });
   main=$("main"); cabecera(); pie(); window.addEventListener("hashchange",ir); window.addEventListener("hashchange",function(){ window.seaContar(); }); ir();
+  Promise.all([cargaGrupo("3d"),cargaGrupo("cot")]).then(function(){ completarInicio(); return cargaGrupo("mundo"); });
   if("serviceWorker" in navigator&&location.protocol==="https:") navigator.serviceWorker.register("sw.js").catch(function(){});
 });
 })();

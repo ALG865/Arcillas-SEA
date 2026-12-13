@@ -16,6 +16,10 @@ La web es estática (HTML + JavaScript), en español y en inglés, y está en ht
 
 En la raíz están `index.html`, `sw.js`, `404.html`, `.htaccess` (redirecciones de las direcciones de la web antigua) y otros archivos del servidor: no los toques. Los enlaces a `estilo.css` y a los `.js` en `index.html` llevan `?v=N`, el mismo número que `sea-vN` en `sw.js`: así los navegadores descargan al momento la versión nueva. Solo cambia (los dos a la vez, el mismo número) cuando se modifique el programa (`1-FIJO`).
 
+Carpetas `es/` y `en/` y `sitemap.xml`: una página por sección (por ejemplo `es/mineral/sepiolita/`) con su título, descripción y un extracto del texto, para que los buscadores encuentren cada sección; al abrirla se carga la web completa en esa sección. Se generan solas con `tools/paginas.py` (no van en tu paquete): no las edites. Si añades una sección o cambias mucho un título, avisa de que conviene regenerarlas.
+
+Carga diferida: `cotidianas.js`, `cotidianas-catalogo.js`, `datos-mundo.js`, `datos-mundo-info.js` y el visor 3D no están en `index.html`; `app.js` los pide al abrir la sección que los usa. No los añadas a `index.html`.
+
 ## 2. Qué recibes
 
 - `web-SEA-para-Claude.zip`: este documento y todos los archivos de texto de `2-ACTUALIZABLE/` (los `.js` y `lista-imagenes.json`). No lleva imágenes ni PDF, que ya están en el servidor.
