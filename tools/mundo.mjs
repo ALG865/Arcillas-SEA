@@ -67,7 +67,27 @@ const P=[
  ["thacker","otros",-118.0,41.7,"Arcillas con litio: Thacker Pass, Nevada (EE. UU.)","Lithium clays: Thacker Pass, Nevada (USA)"],
  ["namekara","otros",34.17,0.98,"Vermiculita: Namekara (Uganda)","Vermiculite: Namekara (Uganda)"],
  ["yuli","otros",86.26,41.35,"Vermiculita: Yuli, Xinjiang (China)","Vermiculite: Yuli, Xinjiang (China)"],
- ["sonora","otros",-109.1,29.8,"Arcillas con litio: Bacadéhuachi, Sonora (México)","Lithium clays: Bacadéhuachi, Sonora (Mexico)"]
+ ["sonora","otros",-109.1,29.8,"Arcillas con litio: Bacadéhuachi, Sonora (México)","Lithium clays: Bacadéhuachi, Sonora (Mexico)"],
+ ["barqueiros", "caolin", -8.69, 41.48, "Caolín: Barqueiros y Alvarães, Minho (Portugal)", "Kaolin: Barqueiros and Alvarães, Minho (Portugal)"],
+ ["kemmlitz", "caolin", 13.04, 51.23, "Caolín: Kemmlitz, Sajonia (Alemania)", "Kaolin: Kemmlitz, Saxony (Germany)"],
+ ["abuzenima", "caolin", 33.3, 29.0, "Caolín: Abu Zenima, Sinaí (Egipto)", "Kaolin: Abu Zenima, Sinai (Egypt)"],
+ ["maoming", "caolin", 110.92, 21.66, "Caolín: Maoming, Guangdong (China)", "Kaolin: Maoming, Guangdong (China)"],
+ ["donbas", "caolin", 37.53, 48.62, "Arcillas de bola: Donbás (Ucrania)", "Ball clays: Donbas (Ukraine)"],
+ ["kardzhali", "bentonita", 25.37, 41.65, "Bentonita: Kardzhali, Ródope oriental (Bulgaria)", "Bentonite: Kardzhali, Eastern Rhodopes (Bulgaria)"],
+ ["chipre", "bentonita", 33.24, 34.73, "Bentonita: Pentakomo, Limasol (Chipre)", "Bentonite: Pentakomo, Limassol (Cyprus)"],
+ ["ponza", "bentonita", 12.94, 40.92, "Bentonita: Le Forna, isla de Ponza (Italia), cerrada", "Bentonite: Le Forna, Ponza island (Italy), closed"],
+ ["redhill", "bentonita", -0.13, 51.24, "Tierra de batán (fuller's earth): Redhill, Surrey (Reino Unido), cerrada", "Fuller's earth: Redhill, Surrey (UK), closed"],
+ ["semnan", "bentonita", 53.08, 35.62, "Bentonita: Aftar, Semnán (Irán)", "Bentonite: Aftar, Semnan (Iran)"],
+ ["jakasia", "bentonita", 91.09, 53.79, "Bentonita: 10.º Jútor, Jakasia (Rusia)", "Bentonite: 10th Khutor, Khakassia (Russia)"],
+ ["aberdeen", "bentonita", -88.52, 33.77, "Bentonita cálcica: Aberdeen, Mississippi (EE. UU.)", "Calcium bentonite: Aberdeen, Mississippi (USA)"],
+ ["debbagh", "halloysita", 7.27, 36.53, "Halloysita: Djebel Debbagh, Guelma (Argelia)", "Halloysite: Djebel Debbagh, Guelma (Algeria)"],
+ ["poochera", "halloysita", 134.84, -32.72, "Halloysita y caolín: Poochera, Australia Meridional", "Halloysite and kaolin: Poochera, South Australia"],
+ ["hadong", "halloysita", 127.75, 35.07, "Halloysita: Hadong-Sancheong (Corea del Sur)", "Halloysite: Hadong-Sancheong (South Korea)"],
+ ["sotkamo", "otros", 28.1, 64.06, "Talco: Sotkamo (Finlandia)", "Talc: Sotkamo (Finland)"],
+ ["rabenwald", "otros", 15.83, 47.33, "Talco: Rabenwald, Estiria (Austria)", "Talc: Rabenwald, Styria (Austria)"],
+ ["haicheng", "otros", 122.75, 40.85, "Talco: Haicheng, Liaoning (China)", "Talc: Haicheng, Liaoning (China)"],
+ ["montana", "otros", -111.8, 45.1, "Talco: suroeste de Montana (EE. UU.)", "Talc: south-western Montana (USA)"],
+ ["rajastan", "otros", 73.71, 24.58, "Talco: Udaipur, Rajastán (India)", "Talc: Udaipur, Rajasthan (India)"]
 ];
 // Recuadro de Europa (en el Pacífico sur, abajo a la izquierda)
 const EU=[[-11,34],[36,58]];
