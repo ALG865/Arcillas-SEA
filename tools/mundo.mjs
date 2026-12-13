@@ -87,7 +87,22 @@ const P=[
  ["rabenwald", "otros", 15.83, 47.33, "Talco: Rabenwald, Estiria (Austria)", "Talc: Rabenwald, Styria (Austria)"],
  ["haicheng", "otros", 122.75, 40.85, "Talco: Haicheng, Liaoning (China)", "Talc: Haicheng, Liaoning (China)"],
  ["montana", "otros", -111.8, 45.1, "Talco: suroeste de Montana (EE. UU.)", "Talc: south-western Montana (USA)"],
- ["rajastan", "otros", 73.71, 24.58, "Talco: Udaipur, Rajastán (India)", "Talc: Udaipur, Rajasthan (India)"]
+ ["rajastan", "otros", 73.71, 24.58, "Talco: Udaipur, Rajastán (India)", "Talc: Udaipur, Rajasthan (India)"],
+ ["ghassoul", "otros", -4.05, 33.1, "Ghassoul (estevensita): Jbel Rhassoul, Missour (Marruecos)", "Ghassoul (stevensite): Jbel Rhassoul, Missour (Morocco)"],
+ ["tamazert", "caolin", 6.3, 36.73, "Caolín: Tamazert, El Milia, Jijel (Argelia)", "Kaolin: Tamazert, El Milia, Jijel (Algeria)"],
+ ["kalabsha", "caolin", 32.2, 23.4, "Caolín: Wadi Kalabsha, Asuán (Egipto)", "Kaolin: Wadi Kalabsha, Aswan (Egypt)"],
+ ["kankara", "caolin", 7.41, 11.93, "Caolín: Kankara, Katsina (Nigeria)", "Kaolin: Kankara, Katsina (Nigeria)"],
+ ["pugu", "caolin", 39.1, -6.9, "Caolín: colinas de Pugu, Dar es Salaam (Tanzania)", "Kaolin: Pugu Hills, Dar es Salaam (Tanzania)"],
+ ["boane", "bentonita", 32.33, -26.04, "Bentonita: Boane, Maputo (Mozambique)", "Bentonite: Boane, Maputo (Mozambique)"],
+ ["grahamstown", "caolin", 26.53, -33.31, "Caolín: Makhanda (Grahamstown), Cabo Oriental (Sudáfrica)", "Kaolin: Makhanda (Grahamstown), Eastern Cape (South Africa)"],
+ ["kentucky", "caolin", -88.64, 36.74, "Arcillas de bola: oeste de Kentucky y Tennessee (EE. UU.)", "Ball clays: western Kentucky and Tennessee (USA)"],
+ ["goias", "otros", -50.37, -16.52, "Vermiculita: São Luís de Montes Belos, Goiás (Brasil)", "Vermiculite: São Luís de Montes Belos, Goiás (Brazil)"],
+ ["patagonia", "caolin", -68.5, -45.5, "Caolín: Chubut y Santa Cruz, Patagonia (Argentina)", "Kaolin: Chubut and Santa Cruz, Patagonia (Argentina)"],
+ ["seto", "caolin", 137.08, 35.22, "Arcillas de cerámica: Seto, Aichi (Japón)", "Ceramic clays: Seto, Aichi (Japan)"],
+ ["longyan", "caolin", 117.02, 25.08, "Caolín: Longyan, Fujian (China)", "Kaolin: Longyan, Fujian (China)"],
+ ["bidor", "caolin", 101.29, 4.11, "Caolín: Bidor y Tapah, Perak (Malasia)", "Kaolin: Bidor and Tapah, Perak (Malaysia)"],
+ ["bikaner", "caolin", 72.95, 27.83, "Arcillas de bola: Bikaner, Rajastán (India)", "Ball clays: Bikaner, Rajasthan (India)"],
+ ["pittong", "caolin", 143.48, -37.67, "Caolín: Pittong, Victoria (Australia)", "Kaolin: Pittong, Victoria (Australia)"]
 ];
 // Recuadro de Europa (en el Pacífico sur, abajo a la izquierda)
 const EU=[[-11,34],[36,58]];
