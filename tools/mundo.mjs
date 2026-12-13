@@ -110,7 +110,16 @@ const P=[
  ["clayton", "otros", -117.55, 37.75, "Arcillas con litio: Clayton Valley, Nevada (EE. UU.)", "Lithium clays: Clayton Valley, Nevada (USA)"],
  ["yunnan", "otros", 102.9, 24.9, "Arcillas con litio: centro de Yunnan (China)", "Lithium clays: central Yunnan (China)"],
  ["kirka", "otros", 30.53, 39.29, "Arcillas con litio: Kırka, Eskişehir (Turquía)", "Lithium clays: Kırka, Eskişehir (Turkey)"],
- ["asbestos", "otros", -71.95, 45.77, "Crisotilo (serpentina): Asbestos (Val-des-Sources), Quebec (Canadá), cerrada", "Chrysotile (serpentine): Asbestos (Val-des-Sources), Quebec (Canada), closed"]
+ ["asbestos", "otros", -71.95, 45.77, "Crisotilo (serpentina): Asbestos (Val-des-Sources), Quebec (Canadá), cerrada", "Chrysotile (serpentine): Asbestos (Val-des-Sources), Quebec (Canada), closed"],
+ ["texas", "bentonita", -97.37, 29.5, "Montmorillonita cálcica: condado de Gonzales, Texas (EE. UU.)", "Calcium montmorillonite: Gonzales County, Texas (USA)"],
+ ["cheto", "bentonita", -109.3, 35.2, "Montmorillonita «Cheto»: condado de Apache, Arizona (EE. UU.)", "«Cheto» montmorillonite: Apache County, Arizona (USA)"],
+ ["silverhill", "otros", -111.95, 45.85, "Illita: Silver Hill, Montana (EE. UU.)", "Illite: Silver Hill, Montana (USA)"],
+ ["uley", "otros", 135.6, -34.8, "Nontronita: mina Uley, Australia Meridional", "Nontronite: Uley mine, South Australia"],
+ ["ballarat", "otros", -117.22, 36.05, "Saponita: Ballarat, California (EE. UU.)", "Saponite: Ballarat, California (USA)"],
+ ["febex", "bentonita", -2.05, 36.95, "Bentonita FEBEX: Cortijo de Archidona, Serrata de Níjar (España)", "FEBEX bentonite: Cortijo de Archidona, Serrata de Níjar (Spain)"],
+ ["mitsuishi", "talco", 134.27, 34.85, "Pirofilita (roseki): Mitsuishi, Okayama (Japón)", "Pyrophyllite (roseki): Mitsuishi, Okayama (Japan)"],
+ ["carolina", "talco", -79.58, 35.43, "Pirofilita: Robbins y Glendon, Carolina del Norte (EE. UU.)", "Pyrophyllite: Robbins and Glendon, North Carolina (USA)"],
+ ["paraminas", "talco", -44.61, -19.86, "Pirofilita (agalmatolito): Pará de Minas, Minas Gerais (Brasil)", "Pyrophyllite (agalmatolite): Pará de Minas, Minas Gerais (Brazil)"]
 ];
 // Recuadro de Europa (en el Pacífico sur, abajo a la izquierda)
 const EU=[[-11,34],[36,58]];
