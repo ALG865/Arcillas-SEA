@@ -106,7 +106,10 @@ const P=[
  ["threesprings", "talco", 115.86, -29.51, "Talco: Three Springs, Australia Occidental", "Talc: Three Springs, Western Australia"],
  ["penhorwood", "talco", -82.0, 48.2, "Talco: Penhorwood, Ontario (Canadá)", "Talc: Penhorwood, Ontario (Canada)"],
  ["valchisone", "talco", 7.03, 44.95, "Talco: valles Chisone y Germanasca, Piamonte (Italia)", "Talc: Chisone and Germanasca valleys, Piedmont (Italy)"],
- ["nangarhar", "talco", 70.7, 34.2, "Talco: Nangarhar (Afganistán)", "Talc: Nangarhar (Afghanistan)"]
+ ["nangarhar", "talco", 70.7, 34.2, "Talco: Nangarhar (Afganistán)", "Talc: Nangarhar (Afghanistan)"],
+ ["clayton", "otros", -117.55, 37.75, "Arcillas con litio: Clayton Valley, Nevada (EE. UU.)", "Lithium clays: Clayton Valley, Nevada (USA)"],
+ ["yunnan", "otros", 102.9, 24.9, "Arcillas con litio: centro de Yunnan (China)", "Lithium clays: central Yunnan (China)"],
+ ["kirka", "otros", 30.53, 39.29, "Arcillas con litio: Kırka, Eskişehir (Turquía)", "Lithium clays: Kırka, Eskişehir (Turkey)"]
 ];
 // Recuadro de Europa (en el Pacífico sur, abajo a la izquierda)
 const EU=[[-11,34],[36,58]];
