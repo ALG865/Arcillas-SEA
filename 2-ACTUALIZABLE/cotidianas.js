@@ -738,7 +738,7 @@ window.COTIDIANAS={
      ],
      "es": {
       "n": "Aisladores de alta tensión",
-      "a": "Caolín y arcillas de bola (porcelana eléctrica)",
+      "a": "Caolín y arcillas plásticas (ball clays) (porcelana eléctrica)",
       "t": "Los aisladores que sujetan los cables de las líneas eléctricas son de porcelana: caolín, arcillas plásticas, feldespato y alúmina cocidos a alta temperatura. El resultado no conduce la electricidad, resiste esfuerzos mecánicos y aguanta la intemperie durante décadas.",
       "s": "La forma de disco con faldones alarga el camino que tendría que recorrer una descarga por la superficie mojada."
      },
@@ -1086,13 +1086,13 @@ window.COTIDIANAS={
      ],
      "es": {
       "n": "Tratamiento de intoxicaciones",
-      "a": "Bentonita y tierra de Fuller",
-      "t": "Tomadas por boca, la bentonita y la tierra de Fuller adsorben en el estómago e intestino algunos tóxicos y evitan que pasen a la sangre. Se han usado, por ejemplo, frente a la intoxicación por el herbicida paraquat. En los animales se usan para retener micotoxinas del pienso. En el dibujo, la arcilla retiene los tóxicos (puntos rojos) en el estómago."
+      "a": "Bentonita y tierra de batán (fuller's earth)",
+      "t": "Tomadas por boca, la bentonita y la tierra de batán (fuller's earth) adsorben en el estómago e intestino algunos tóxicos y evitan que pasen a la sangre. Se han usado, por ejemplo, frente a la intoxicación por el herbicida paraquat. En los animales se usan para retener micotoxinas del pienso. En el dibujo, la arcilla retiene los tóxicos (puntos rojos) en el estómago."
      },
      "en": {
       "n": "Treating poisoning",
-      "a": "Bentonite and Fuller's earth",
-      "t": "Taken by mouth, bentonite and Fuller's earth adsorb certain poisons in the stomach and intestine and stop them reaching the blood. They have been used, for example, against poisoning by the herbicide paraquat. In animals they are used to retain mycotoxins from feed. In the drawing, the clay holds the poisons (red dots) in the stomach."
+      "a": "Bentonite and fuller's earth",
+      "t": "Taken by mouth, bentonite and fuller's earth adsorb certain poisons in the stomach and intestine and stop them reaching the blood. They have been used, for example, against poisoning by the herbicide paraquat. In animals they are used to retain mycotoxins from feed. In the drawing, the clay holds the poisons (red dots) in the stomach."
      },
      "dib": "<g filter=\"url(#rsa7sh)\"><g transform=\"translate(405.0 160.0)\"><path d=\"M70 20V40Q70 52 58 60Q34 78 44 104Q56 128 92 124Q136 118 146 88Q152 64 128 56Q110 52 104 66Q98 80 84 72Q78 66 80 40V20Z\" fill=\"url(#rsa7rosa)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M58 92Q70 112 96 110\" stroke=\"#fff\" stroke-width=\"2.4\" opacity=\".4\" fill=\"none\"/><path d=\"M66 94h12\" stroke=\"#b08a62\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><circle cx=\"69\" cy=\"90.8\" r=\"1.8\" fill=\"#b8463a\"/><circle cx=\"75\" cy=\"90.8\" r=\"1.8\" fill=\"#b8463a\"/><path d=\"M92 100h12\" stroke=\"#b08a62\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><circle cx=\"95\" cy=\"96.8\" r=\"1.8\" fill=\"#b8463a\"/><circle cx=\"101\" cy=\"96.8\" r=\"1.8\" fill=\"#b8463a\"/><path d=\"M116 88h12\" stroke=\"#b08a62\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><circle cx=\"119\" cy=\"84.8\" r=\"1.8\" fill=\"#b8463a\"/><circle cx=\"125\" cy=\"84.8\" r=\"1.8\" fill=\"#b8463a\"/><path d=\"M80 108h12\" stroke=\"#b08a62\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><circle cx=\"83\" cy=\"104.8\" r=\"1.8\" fill=\"#b8463a\"/><circle cx=\"89\" cy=\"104.8\" r=\"1.8\" fill=\"#b8463a\"/><path d=\"M106 76h12\" stroke=\"#b08a62\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><circle cx=\"109\" cy=\"72.8\" r=\"1.8\" fill=\"#b8463a\"/><circle cx=\"115\" cy=\"72.8\" r=\"1.8\" fill=\"#b8463a\"/><circle cx=\"64\" cy=\"80\" r=\"1.8\" fill=\"#b8463a\"/><circle cx=\"134\" cy=\"100\" r=\"1.8\" fill=\"#b8463a\"/></g></g>"
     },
@@ -2243,7 +2243,7 @@ window.COTIDIANAS={
      ],
      "es": {
       "n": "Baldosas y azulejos",
-      "a": "Arcillas illíticas y caoliníticas (arcillas de bola)",
+      "a": "Arcillas illíticas y caoliníticas (ball clays)",
       "t": "Los suelos y revestimientos cerámicos se fabrican prensando polvo de arcilla y cociéndolo hacia 1100–1200 °C, con un esmalte vidriado encima. El gres porcelánico, casi sin poros, resiste heladas, manchas y desgaste.",
       "s": "España es uno de los mayores fabricantes de baldosas cerámicas del mundo; casi toda la producción se concentra en Castellón."
      },
@@ -2268,7 +2268,7 @@ window.COTIDIANAS={
      ],
      "es": {
       "n": "Sanitarios y vajilla",
-      "a": "Caolín y arcillas de bola, con feldespato y cuarzo",
+      "a": "Caolín y arcillas plásticas (ball clays), con feldespato y cuarzo",
       "t": "La porcelana sanitaria y la vajilla se moldean con pasta de arcilla y se cuecen por encima de 1200 °C. La arcilla da plasticidad y, al cocerse, forma cristales de mullita que dan resistencia; el caolín aporta la blancura.",
       "s": "La palabra «caolín» viene de Gaoling, la colina china de la que salía la arcilla de la porcelana de Jingdezhen."
      },
@@ -2613,7 +2613,7 @@ window.COTIDIANAS={
   {
    "h": "07:00",
    "o": "hogar/porcelana",
-   "es": "Te levantas y usas el lavabo: porcelana sanitaria hecha de caolín y arcillas de bola.",
+   "es": "Te levantas y usas el lavabo: porcelana sanitaria hecha de caolín y arcillas plásticas (ball clays).",
    "en": "You get up and use the washbasin: sanitaryware made from kaolin and ball clays."
   },
   {

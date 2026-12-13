@@ -165,7 +165,7 @@ window.COT_CATALOGO = {
    "l": "hogar/porcelana",
    "es": {
     "n": "Sanitarios",
-    "t": "Inodoros y lavabos de porcelana vitrificada, moldeados con barbotina de caolín y arcillas de bola."
+    "t": "Inodoros y lavabos de porcelana vitrificada, moldeados con barbotina de caolín y arcillas plásticas (ball clays)."
    },
    "en": {
     "n": "Sanitaryware",
@@ -733,7 +733,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Abatanado y limpieza de la lana",
-    "t": "La tierra de Fuller, uno de los primeros productos de limpieza industrial, se usó durante siglos para desengrasar y abatanar los tejidos de lana."
+    "t": "La tierra de batán (fuller's earth), uno de los primeros productos de limpieza industrial, se usó durante siglos para desengrasar y abatanar los tejidos de lana."
    },
    "en": {
     "n": "Fulling and cleaning wool",
@@ -1651,11 +1651,11 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Polvos y soportes de insecticidas",
-    "t": "Caolín, talco y tierras de Fuller sirven de soporte y diluyente para repartir bien los plaguicidas en polvo."
+    "t": "Caolín, talco y tierras de batán (fuller's earth) sirven de soporte y diluyente para repartir bien los plaguicidas en polvo."
    },
    "en": {
     "n": "Insecticide dusts and carriers",
-    "t": "Kaolin, talc and Fuller's earth act as carriers and diluents so that dusting pesticides spread evenly."
+    "t": "Kaolin, talc and fuller's earth act as carriers and diluents so that dusting pesticides spread evenly."
    }
   },
   {
@@ -1827,11 +1827,11 @@ window.COT_CATALOGO = {
    "l": "salud/intoxicaciones",
    "es": {
     "n": "Tratamiento de intoxicaciones",
-    "t": "La bentonita y la tierra de Fuller adsorben algunos tóxicos en el estómago; se han usado frente al herbicida paraquat."
+    "t": "La bentonita y la tierra de batán (fuller's earth) adsorben algunos tóxicos en el estómago; se han usado frente al herbicida paraquat."
    },
    "en": {
     "n": "Treating poisonings",
-    "t": "Bentonite and Fuller's earth adsorb some poisons in the stomach; they have been used against the herbicide paraquat."
+    "t": "Bentonite and fuller's earth adsorb some poisons in the stomach; they have been used against the herbicide paraquat."
    }
   },
   {
@@ -1890,7 +1890,7 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Descontaminación de la piel ante tóxicos químicos",
-    "t": "La tierra de Fuller se usa en polvos y pastas para descontaminar la piel y el equipo ante agentes químicos."
+    "t": "La tierra de batán (fuller's earth) se usa en polvos y pastas para descontaminar la piel y el equipo ante agentes químicos."
    },
    "en": {
     "n": "Skin decontamination after chemical agents",
