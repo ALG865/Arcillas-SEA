@@ -1684,11 +1684,11 @@ window.COT_CATALOGO = {
    "l": null,
    "es": {
     "n": "Abonos líquidos en suspensión",
-    "t": "La atapulgita mantiene en suspensión los nutrientes de los abonos líquidos para que no se depositen en el fondo del depósito."
+    "t": "La palygorskita mantiene en suspensión los nutrientes de los abonos líquidos para que no se depositen en el fondo del depósito."
    },
    "en": {
     "n": "Liquid suspension fertilisers",
-    "t": "Attapulgite keeps the nutrients of liquid fertilisers in suspension so they do not settle at the bottom of the tank."
+    "t": "Palygorskite keeps the nutrients of liquid fertilisers in suspension so they do not settle at the bottom of the tank."
    }
   },
   {

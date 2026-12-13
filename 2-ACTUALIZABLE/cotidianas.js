@@ -143,12 +143,12 @@ window.COTIDIANAS={
      ],
      "es": {
       "n": "Cementación de pozos",
-      "a": "Bentonita y atapulgita",
+      "a": "Bentonita y palygorskita",
       "t": "Cuando se termina un tramo de pozo, se baja una tubería de acero y se rellena con cemento el hueco entre la tubería y la roca. La bentonita aligera esa lechada de cemento y evita que pierda agua antes de fraguar. Así el pozo queda sellado y los acuíferos que atraviesa no se mezclan con el gas o el petróleo. La lupa muestra el pozo cortado: la tubería, el anillo de cemento y la roca."
      },
      "en": {
       "n": "Well cementing",
-      "a": "Bentonite and attapulgite",
+      "a": "Bentonite and palygorskite",
       "t": "When a section of a well is finished, steel casing is lowered and the gap between casing and rock is filled with cement. Bentonite lightens that cement slurry and stops it losing water before it sets. The well is thus sealed and the aquifers it crosses do not mix with the gas or oil. The magnifier shows the well in cross-section: casing, cement ring and rock."
      },
      "dib": "<g filter=\"url(#ren7sh)\"><path d=\"M89.4 324.2L111.0 320.0\" stroke=\"rgba(60,50,40,.55)\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"/><circle cx=\"111\" cy=\"320\" r=\"4\" fill=\"none\" stroke=\"rgba(60,50,40,.55)\" stroke-dasharray=\"2 2\"/><clipPath id=\"ren7cce\"><circle cx=\"60\" cy=\"330\" r=\"30\"/></clipPath><circle cx=\"60\" cy=\"330\" r=\"31.5\" fill=\"rgba(40,30,20,.25)\" filter=\"url(#ren7bl)\"/><circle cx=\"60\" cy=\"330\" r=\"30\" fill=\"#fbf8f2\"/><g clip-path=\"url(#ren7cce)\"><rect x=\"20\" y=\"290\" width=\"80\" height=\"80\" fill=\"#b49a7a\"/><rect x=\"20\" y=\"290\" width=\"80\" height=\"80\" fill=\"url(#pdot)\"/><rect x=\"38\" y=\"290\" width=\"44\" height=\"80\" fill=\"url(#ren7cemento)\"/><rect x=\"38\" y=\"290\" width=\"44\" height=\"80\" fill=\"url(#pdot)\" opacity=\".5\"/><rect x=\"47\" y=\"290\" width=\"26\" height=\"80\" fill=\"url(#ren7ace)\"/><rect x=\"51\" y=\"290\" width=\"18\" height=\"80\" fill=\"url(#ren7bent)\"/><path d=\"M38 290V370M82 290V370\" stroke=\"#7a6a58\" stroke-width=\".8\"/></g><circle cx=\"60\" cy=\"330\" r=\"30\" fill=\"none\" stroke=\"#b8ad9c\" stroke-width=\"2.4\"/><circle cx=\"60\" cy=\"330\" r=\"28.4\" fill=\"none\" stroke=\"#fff\" stroke-width=\".8\" opacity=\".7\"/><path d=\"M41.4 316.5A23.4 23.4 0 0 1 57.0 307.2\" stroke=\"#fff\" stroke-width=\"2\" opacity=\".55\" fill=\"none\"/></g>"
@@ -188,12 +188,12 @@ window.COTIDIANAS={
      ],
      "es": {
       "n": "Regeneración de aceites usados",
-      "a": "Arcillas activadas (bentonita, atapulgita)",
+      "a": "Arcillas activadas (bentonita, palygorskita)",
       "t": "El aceite de motor usado se puede volver a refinar en lugar de quemarlo. En la última etapa se trata con arcillas activadas, que retienen los compuestos que lo oscurecen y lo degradan, y se obtiene de nuevo aceite base para lubricantes. El aceite usado se recoge en bidones como los del dibujo."
      },
      "en": {
       "n": "Re-refining used oils",
-      "a": "Activated clays (bentonite, attapulgite)",
+      "a": "Activated clays (bentonite, palygorskite)",
       "t": "Used engine oil can be re-refined instead of burned. In the final stage it is treated with activated clays, which retain the compounds that darken and degrade it, giving base oil for lubricants once again. Used oil is collected in drums like those in the drawing."
      },
      "dib": "<g filter=\"url(#ren7sh)\"><g filter=\"url(#ren7sh)\"><ellipse cx=\"476\" cy=\"199\" rx=\"24\" ry=\"2.5\" fill=\"rgba(40,30,20,.3)\" filter=\"url(#ren7bl)\"/><rect x=\"456\" y=\"181\" width=\"12\" height=\"18\" rx=\"1.5\" fill=\"url(#ren7osc)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M456 186h12M456 194h12\" stroke=\"rgba(45,35,25,.38)\" stroke-width=\".6\"/><ellipse cx=\"462\" cy=\"181\" rx=\"6\" ry=\"1.6\" fill=\"url(#ren7osc)\" stroke=\"rgba(45,35,25,.38)\" stroke-width=\".6\"/><rect x=\"470\" y=\"181\" width=\"12\" height=\"18\" rx=\"1.5\" fill=\"url(#ren7amar)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M470 186h12M470 194h12\" stroke=\"rgba(45,35,25,.38)\" stroke-width=\".6\"/><ellipse cx=\"476\" cy=\"181\" rx=\"6\" ry=\"1.6\" fill=\"url(#ren7amar)\" stroke=\"rgba(45,35,25,.38)\" stroke-width=\".6\"/><rect x=\"484\" y=\"181\" width=\"12\" height=\"18\" rx=\"1.5\" fill=\"url(#ren7osc)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M484 186h12M484 194h12\" stroke=\"rgba(45,35,25,.38)\" stroke-width=\".6\"/><ellipse cx=\"490\" cy=\"181\" rx=\"6\" ry=\"1.6\" fill=\"url(#ren7osc)\" stroke=\"rgba(45,35,25,.38)\" stroke-width=\".6\"/><path d=\"M474 172q2-6 6-8\" stroke=\"#3b3733\" stroke-width=\"1.2\" fill=\"none\"/><rect x=\"471\" y=\"166\" width=\"9\" height=\"13\" rx=\"1.5\" fill=\"url(#ren7amar)\" stroke=\"rgba(45,35,25,.5)\" stroke-width=\".9\" stroke-linejoin=\"round\"/><path d=\"M473 170h5\" stroke=\"#fff\" stroke-width=\"1\"/></g></g>"

@@ -1766,7 +1766,7 @@ window.DATOS_INTERES={
 "es": [
 [
 "Origen del nombre",
-"De Palygorsk (Urales, Rusia), donde se describió en 1862. «Atapulgita» viene de Attapulgus (Georgia, Estados Unidos)."
+"De Palygorsk (Urales, Rusia), donde se describió en 1862. «Attapulgita» viene de Attapulgus (Georgia, Estados Unidos)."
 ],
 [
 "Datos del cristal",
