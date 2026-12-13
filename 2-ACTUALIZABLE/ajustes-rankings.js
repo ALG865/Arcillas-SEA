@@ -9,9 +9,9 @@
 window.AJUSTES_RANKINGS={
  "libros": [{"sec":["catalisis","farmacia"],"a":"V. Rives (ed.)","y":2001,"t":"Layered Double Hydroxides: Present and Future","r":"Nova Science Publishers","c":1206,"url":"https://search.worldcat.org/isbn/1590330609"}],
  "anadir": {
-  "10.1016/j.clay.2013.12.002": "farmacia",
-  "10.1016/j.jconrel.2013.03.034": "farmacia",
-  "10.1039/c0jm01211d": "farmacia",
+  "10.1016/j.clay.2013.12.002": "biomedicina",
+  "10.1016/j.jconrel.2013.03.034": "biomedicina",
+  "10.1039/c0jm01211d": "biomedicina",
   "10.1016/s0010-8545(98)00216-1": "catalisis",
   "10.1016/j.clay.2009.09.008": "cemento",
   "10.1016/j.conbuildmat.2008.07.001": "estructural",
@@ -46,7 +46,7 @@ window.AJUSTES_RANKINGS={
   "10.1002/adfm.200305514": "nanocompuestos",
   "10.1002/adfm.201603103": "nanocompuestos",
   "10.1002/ejic.201200582": "nanocompuestos",
-  "10.1016/j.tca.2011.06.016": "farmacia",
+  "10.1016/j.tca.2011.06.016": "peloides",
   "10.3390/min9090514": "absorbentes",
   "10.1021/am900556b": "catalisis",
   "10.1016/j.clay.2015.12.013": "catalisis",
@@ -62,14 +62,14 @@ window.AJUSTES_RANKINGS={
   "10.1016/j.jobe.2021.102761": "cemento",
   "10.1016/j.ceramint.2022.11.077": "estructural",
   "10.1016/j.conbuildmat.2019.117583": "estructural",
-  "10.1016/j.clay.2006.05.010": "farmacia",
+  "10.1016/j.clay.2006.05.010": "peloides",
   "10.1007/s42860-021-00154-5": "farmacia",
-  "10.1016/j.colsurfb.2012.12.041": "farmacia",
-  "10.1016/j.clay.2014.06.022": "farmacia",
-  "10.1016/j.colsurfb.2017.09.036": "farmacia",
-  "10.1039/c9dt03804c": "farmacia",
-  "10.1016/j.clay.2009.07.016": "farmacia",
-  "10.1016/j.clay.2012.12.009": "farmacia",
+  "10.1016/j.colsurfb.2012.12.041": "biomedicina",
+  "10.1016/j.clay.2014.06.022": "peloides",
+  "10.1016/j.colsurfb.2017.09.036": "biomedicina",
+  "10.1039/c9dt03804c": "biomedicina",
+  "10.1016/j.clay.2009.07.016": "peloides",
+  "10.1016/j.clay.2012.12.009": "peloides",
   "10.1016/j.clay.2021.106335": "nanocompuestos",
   "10.1002/polb.10704": "nanocompuestos",
   "10.1016/j.tsf.2005.08.284": "nanocompuestos",
@@ -114,7 +114,11 @@ window.AJUSTES_RANKINGS={
   "10.1016/s0040-6031(03)00065-0",
   "10.1016/j.clay.2013.02.003"
  ],
- "mover": {},
+ "mover": {
+  "10.1016/j.clay.2013.02.008": "peloides",
+  "10.1016/j.clay.2006.06.015": "biomedicina",
+  "10.1016/j.clay.2010.01.007": "biomedicina"
+ },
  "ocultar": [
   "10.1186/s40798-026-00992-4"]
 };

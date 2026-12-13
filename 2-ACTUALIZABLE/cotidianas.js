@@ -132,6 +132,7 @@ window.COTIDIANAS={
     },
     {
      "id": "cementacion",
+     "apl": "perforacion",
      "x": 60,
      "y": 270,
      "lx": 60,
@@ -142,7 +143,7 @@ window.COTIDIANAS={
      ],
      "es": {
       "n": "Cementación de pozos",
-      "a": "Bentonita y attapulgita",
+      "a": "Bentonita y atapulgita",
       "t": "Cuando se termina un tramo de pozo, se baja una tubería de acero y se rellena con cemento el hueco entre la tubería y la roca. La bentonita aligera esa lechada de cemento y evita que pierda agua antes de fraguar. Así el pozo queda sellado y los acuíferos que atraviesa no se mezclan con el gas o el petróleo. La lupa muestra el pozo cortado: la tubería, el anillo de cemento y la roca."
      },
      "en": {
@@ -154,6 +155,7 @@ window.COTIDIANAS={
     },
     {
      "id": "sellado",
+     "apl": "perforacion",
      "x": 632,
      "y": 252,
      "lx": 603,
@@ -175,6 +177,7 @@ window.COTIDIANAS={
     },
     {
      "id": "aceites",
+     "apl": "absorbentes",
      "x": 524,
      "y": 150,
      "lx": 478,
@@ -185,7 +188,7 @@ window.COTIDIANAS={
      ],
      "es": {
       "n": "Regeneración de aceites usados",
-      "a": "Arcillas activadas (bentonita, attapulgita)",
+      "a": "Arcillas activadas (bentonita, atapulgita)",
       "t": "El aceite de motor usado se puede volver a refinar en lugar de quemarlo. En la última etapa se trata con arcillas activadas, que retienen los compuestos que lo oscurecen y lo degradan, y se obtiene de nuevo aceite base para lubricantes. El aceite usado se recoge en bidones como los del dibujo."
      },
      "en": {
@@ -218,6 +221,7 @@ window.COTIDIANAS={
     },
     {
      "id": "cables",
+     "apl": "cargas",
      "x": 618,
      "y": 50,
      "lx": 628,
@@ -433,6 +437,7 @@ window.COTIDIANAS={
     },
     {
      "id": "crisoles",
+     "apl": "refractarios",
      "x": 424,
      "y": 179,
      "lx": 451,
@@ -454,6 +459,7 @@ window.COTIDIANAS={
     },
     {
      "id": "papel",
+     "apl": "papel",
      "x": 621.5,
      "y": 179,
      "lx": 662.5,
@@ -476,6 +482,7 @@ window.COTIDIANAS={
     },
     {
      "id": "adhesivos",
+     "apl": "cargas",
      "x": 29,
      "y": 329,
      "lx": 70,
@@ -543,6 +550,7 @@ window.COTIDIANAS={
     },
     {
      "id": "zeolitas",
+     "apl": "catalisis",
      "x": 621.5,
      "y": 329,
      "lx": 690.5,
@@ -752,6 +760,7 @@ window.COTIDIANAS={
     },
     {
      "id": "aerogeles",
+     "apl": "aislamiento",
      "x": 424,
      "y": 179,
      "lx": 475,
@@ -774,6 +783,7 @@ window.COTIDIANAS={
     },
     {
      "id": "envases",
+     "apl": "nanocompuestos",
      "x": 621.5,
      "y": 179,
      "lx": 722.5,
@@ -796,6 +806,7 @@ window.COTIDIANAS={
     },
     {
      "id": "bionano",
+     "apl": "nanocompuestos",
      "x": 29,
      "y": 329,
      "lx": 84,
@@ -818,6 +829,7 @@ window.COTIDIANAS={
     },
     {
      "id": "esteatita",
+     "apl": "ceramica",
      "x": 226.5,
      "y": 329,
      "lx": 301.5,
@@ -980,7 +992,7 @@ window.COTIDIANAS={
      "y": 29,
      "lx": 458,
      "ly": 68.6,
-     "apl": "farmacia",
+     "apl": "biomedicina",
      "m": [
       "halloysita"
      ],
@@ -1077,6 +1089,7 @@ window.COTIDIANAS={
     },
     {
      "id": "intoxicaciones",
+     "apl": "farmacia",
      "x": 424,
      "y": 179,
      "lx": 503,
@@ -1098,6 +1111,7 @@ window.COTIDIANAS={
     },
     {
      "id": "dermatologicos",
+     "apl": "farmacia",
      "x": 621.5,
      "y": 179,
      "lx": 682.5,
@@ -1120,6 +1134,7 @@ window.COTIDIANAS={
     },
     {
      "id": "antibacterianas",
+     "apl": "biomedicina",
      "x": 29,
      "y": 329,
      "lx": 106,
@@ -1142,6 +1157,7 @@ window.COTIDIANAS={
     },
     {
      "id": "coagulacion",
+     "apl": "biomedicina",
      "x": 226.5,
      "y": 329,
      "lx": 267.5,
@@ -1163,6 +1179,7 @@ window.COTIDIANAS={
     },
     {
      "id": "rhassoul",
+     "apl": "farmacia",
      "x": 424,
      "y": 329,
      "lx": 475,
@@ -1184,6 +1201,7 @@ window.COTIDIANAS={
     },
     {
      "id": "champus",
+     "apl": "farmacia",
      "x": 621.5,
      "y": 329,
      "lx": 672.5,
@@ -1403,6 +1421,7 @@ window.COTIDIANAS={
     },
     {
      "id": "escombrera",
+     "apl": "barreras",
      "x": 86,
      "y": 30,
      "lx": 70,
@@ -1425,6 +1444,7 @@ window.COTIDIANAS={
     },
     {
      "id": "arenosos",
+     "apl": "agricultura",
      "x": 186,
      "y": 30,
      "lx": 170,
@@ -1446,6 +1466,7 @@ window.COTIDIANAS={
     },
     {
      "id": "frutales",
+     "apl": "agricultura",
      "x": 286,
      "y": 30,
      "lx": 268,
@@ -1467,6 +1488,7 @@ window.COTIDIANAS={
     },
     {
      "id": "abonos",
+     "apl": "agricultura",
      "x": 386,
      "y": 30,
      "lx": 370,
@@ -1489,6 +1511,7 @@ window.COTIDIANAS={
     },
     {
      "id": "cesio",
+     "apl": "barreras",
      "x": 114,
      "y": 352,
      "lx": 98,
@@ -1511,6 +1534,7 @@ window.COTIDIANAS={
     },
     {
      "id": "contaminados",
+     "apl": "barreras",
      "x": 244,
      "y": 352,
      "lx": 228,
@@ -1756,6 +1780,7 @@ window.COTIDIANAS={
     },
     {
      "id": "arqueometria",
+     "apl": "azulmaya",
      "x": 621.5,
      "y": 179,
      "lx": 656.5,
@@ -1778,6 +1803,7 @@ window.COTIDIANAS={
     },
     {
      "id": "patrimonio",
+     "apl": "azulmaya",
      "x": 29,
      "y": 329,
      "lx": 145,
@@ -2037,6 +2063,7 @@ window.COTIDIANAS={
     },
     {
      "id": "fachada",
+     "apl": "azulejos",
      "x": 700,
      "y": 160,
      "lx": 731,
@@ -2059,6 +2086,7 @@ window.COTIDIANAS={
     },
     {
      "id": "adoquines",
+     "apl": "estructural",
      "x": 386,
      "y": 334,
      "lx": 386,
@@ -2080,6 +2108,7 @@ window.COTIDIANAS={
     },
     {
      "id": "gres",
+     "apl": "estructural",
      "x": 560,
      "y": 344,
      "lx": 560,
@@ -2101,6 +2130,7 @@ window.COTIDIANAS={
     },
     {
      "id": "presa",
+     "apl": "ingenieria",
      "x": 98,
      "y": 356,
      "lx": 58,
@@ -2124,6 +2154,7 @@ window.COTIDIANAS={
     },
     {
      "id": "hdd",
+     "apl": "perforacion",
      "x": 200,
      "y": 356,
      "lx": 160,
@@ -2145,6 +2176,7 @@ window.COTIDIANAS={
     },
     {
      "id": "balsas",
+     "apl": "barreras",
      "x": 302,
      "y": 356,
      "lx": 262,
@@ -2166,6 +2198,7 @@ window.COTIDIANAS={
     },
     {
      "id": "adobe",
+     "apl": "tierra",
      "x": 700,
      "y": 100,
      "lx": 724,
@@ -2456,6 +2489,7 @@ window.COTIDIANAS={
     },
     {
      "id": "maceta",
+     "apl": "estructural",
      "x": 452,
      "y": 64,
      "lx": 418,
@@ -2479,6 +2513,7 @@ window.COTIDIANAS={
     },
     {
      "id": "ceramica",
+     "apl": "ceramica",
      "x": 470,
      "y": 22,
      "lx": 492,
@@ -2503,6 +2538,7 @@ window.COTIDIANAS={
     },
     {
      "id": "vasija",
+     "apl": "ceramica",
      "x": 536,
      "y": 84,
      "lx": 574,
@@ -2549,6 +2585,7 @@ window.COTIDIANAS={
     },
     {
      "id": "ceras",
+     "apl": "cargas",
      "x": 556,
      "y": 236,
      "lx": 557,

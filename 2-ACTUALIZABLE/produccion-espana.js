@@ -31,7 +31,7 @@ window.PRODUCCION_ES = {
      en: ["BENESA (Bentonitas Especiales): Cuevas de Almanzora and Níjar (Almería); Illescas-Yuncos and Yunclillos-Cabañas de la Sagra (Toledo); Marisa VI at Torrejón de Velasco (Madrid).", "Süd-Chemie España: Níjar (Almería) and Yuncos (Toledo).", "MYTA: bentonite from the Zamora area, about 6–8 kt a year; no output in the 2024 statistics."] },
     reservas: { es: "Unos 15 Mt seguras y 3 Mt probables, sobre todo en Almería.", en: "About 15 Mt proven and 3 Mt probable, mostly in Almería." } },
   { id: "attapulgita", m: "palygorskita", anio: 2024, total: 45597,
-    es: { n: "Attapulgita (palygorskita)", nota: "Toda la producción se destina a productos absorbentes y filtrantes." },
+    es: { n: "Atapulgita (palygorskita)", nota: "Toda la producción se destina a productos absorbentes y filtrantes." },
     en: { n: "Attapulgite (palygorskite)", nota: "All output goes into absorbent and filtering products." },
     serie: { desde: 2012, kt: [24, 27, 27, 26, 29, 59, 28, 30, 31, 33, 38, 43, 46] },
     prov: [["Segovia", 45597]],

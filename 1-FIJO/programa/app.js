@@ -2,12 +2,12 @@
 (function(){ var J=window.AJUSTES_RANKINGS||{}, M=J.mover||{}, O=(J.ocultar||[]).map(function(d){return String(d).toLowerCase();}), F=[window.APORTES||{},window.GEO_REFS||{}];
   function dict(sec){ for(var i=0;i<F.length;i++) if(F[i].hasOwnProperty(sec)) return F[i]; return null; }
   var C=window.CANDIDATOS||{}, A=J.anadir||{};
-  Object.keys(A).forEach(function(d){ var z=C[String(d).toLowerCase()], T=dict(A[d]); if(!z||!T) return;
+  Object.keys(A).forEach(function(d){ var z=C[String(d).toLowerCase()], T=dict(A[d])||F[0]; if(!z) return;
     (T[A[d]]=T[A[d]]||[]).push({a:z.a,y:z.y,t:z.t,r:z.r,c:z.c,doi:z.doi}); });
   (J.libros||[]).forEach(function(z){ (z.sec||[]).forEach(function(sec){ var T=dict(sec); if(T){ var Ls=(T[sec]=T[sec]||[]), i=0; while(i<Ls.length&&(Ls[i].p||(Ls[i].c||0)>=z.c)) i++; Ls.splice(i,0,{a:z.a,y:z.y,t:z.t,r:z.r,c:z.c,url:z.url}); } }); });
   F.forEach(function(R){ Object.keys(R).forEach(function(sec){ R[sec]=(R[sec]||[]).filter(function(z){ var d=String(z.doi||"").toLowerCase();
     if(O.indexOf(d)>=0) return false;
-    if(M[d]&&M[d]!==sec){ var T=dict(M[d]); if(T){ (T[M[d]]=T[M[d]]||[]).push(z); return false; } }
+    if(M[d]&&M[d]!==sec){ var T=dict(M[d])||F[0]; if(T){ (T[M[d]]=T[M[d]]||[]).push(z); return false; } }
     return true; }); }); });
   /* ocultar también en las publicaciones recientes de socios (homónimos, etc.) */
   var PS=window.PUBLICACIONES_SOCIOS; if(PS&&PS.obras) PS.obras=PS.obras.filter(function(z){ return O.indexOf(String(z.doi||"").toLowerCase().replace(/^https?:\/\/(dx\.)?doi\.org\//,""))<0; });

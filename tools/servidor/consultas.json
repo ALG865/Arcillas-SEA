@@ -14,6 +14,12 @@
    "clay brick waste",
    "earthen construction adobe"
   ],
+  "tierra": [
+   "earthen construction",
+   "rammed earth",
+   "adobe clay",
+   "earth plaster"
+  ],
   "azulejos": [
    "ceramic tile clay",
    "porcelain tile",
@@ -97,15 +103,24 @@
    "clay feed additive"
   ],
   "farmacia": [
-   "clay drug delivery",
    "clay pharmaceutical",
    "clay cosmetic",
+   "clay excipient",
+   "clay health"
+  ],
+  "biomedicina": [
+   "clay drug delivery",
    "halloysite drug",
    "montmorillonite drug",
-   "clay excipient",
+   "clay hemostatic",
+   "clay wound dressing",
+   "clay bioink"
+  ],
+  "peloides": [
    "peloid",
    "pelotherapy",
-   "clay health"
+   "thermal mud",
+   "clay balneotherapy"
   ],
   "alimentos": [
    "bentonite wine",
@@ -136,6 +151,12 @@
    "polymer montmorillonite",
    "clay hybrid material",
    "halloysite nanocomposite"
+  ],
+  "fuego": [
+   "clay flame retardant",
+   "sepiolite flame retardant",
+   "organoclay flame retardant",
+   "halloysite flame retardant"
   ],
   "aislamiento": [
    "vermiculite",

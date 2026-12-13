@@ -36,7 +36,7 @@ window.DATOS_INTERES={
 ],
 [
 "Nomenclatura",
-"Caolinita, dickita y nacrita tienen la misma lámina 1:1 y difieren en el apilamiento. La AIPEA (Guggenheim et al., 1997) mantiene los tres nombres; «kandita» no es un nombre aceptado. La haloisita es su pariente hidratada y enrollada en tubos."
+"Caolinita, dickita y nacrita tienen la misma lámina 1:1 y difieren en el apilamiento. La AIPEA (Guggenheim et al., 1997) mantiene los tres nombres; «kandita» no es un nombre aceptado. La halloysita es su pariente hidratada y enrollada en tubos."
 ]
 ],
 "en": [
