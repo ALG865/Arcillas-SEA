@@ -109,7 +109,8 @@ const P=[
  ["nangarhar", "talco", 70.7, 34.2, "Talco: Nangarhar (Afganistán)", "Talc: Nangarhar (Afghanistan)"],
  ["clayton", "otros", -117.55, 37.75, "Arcillas con litio: Clayton Valley, Nevada (EE. UU.)", "Lithium clays: Clayton Valley, Nevada (USA)"],
  ["yunnan", "otros", 102.9, 24.9, "Arcillas con litio: centro de Yunnan (China)", "Lithium clays: central Yunnan (China)"],
- ["kirka", "otros", 30.53, 39.29, "Arcillas con litio: Kırka, Eskişehir (Turquía)", "Lithium clays: Kırka, Eskişehir (Turkey)"]
+ ["kirka", "otros", 30.53, 39.29, "Arcillas con litio: Kırka, Eskişehir (Turquía)", "Lithium clays: Kırka, Eskişehir (Turkey)"],
+ ["asbestos", "otros", -71.95, 45.77, "Crisotilo (serpentina): Asbestos (Val-des-Sources), Quebec (Canadá), cerrada", "Chrysotile (serpentine): Asbestos (Val-des-Sources), Quebec (Canada), closed"]
 ];
 // Recuadro de Europa (en el Pacífico sur, abajo a la izquierda)
 const EU=[[-11,34],[36,58]];
