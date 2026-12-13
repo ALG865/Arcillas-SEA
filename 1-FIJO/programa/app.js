@@ -465,11 +465,11 @@ P.propiedades=function(){
 function navS(id){ return U("nav.sociedad").filter(function(x){ return x[0]===id; })[0][1]; }
 function navI(id){ return U("nav.arcillas").filter(function(x){ return x[0]===id; })[0]; }
 var GRUPOS_APL=[
- {id:"ceram",es:"Cerámica, construcción y patrimonio",en:"Ceramics, construction and heritage",ids:["ceramica","estructural","azulejos","refractarios","cemento","aislamiento","azulmaya"]},
+ {id:"ceram",es:"Cerámica, construcción y patrimonio",en:"Ceramics, construction and heritage",ids:["ceramica","estructural","tierra","azulejos","refractarios","cemento","aislamiento","azulmaya"]},
  {id:"indus",es:"Industria",en:"Industry",ids:["papel","cargas","perforacion","fundicion","pelets"]},
  {id:"ambiente",es:"Medio ambiente e ingeniería",en:"Environment and engineering",ids:["agua","absorbentes","ingenieria","barreras"]},
- {id:"salud",es:"Salud, alimentación y agricultura",en:"Health, food and agriculture",ids:["farmacia","alimentos","pienso","agricultura"]},
- {id:"nuevos",es:"Nuevos materiales y energía",en:"New materials and energy",ids:["catalisis","nanocompuestos","litio"]}];
+ {id:"salud",es:"Salud, alimentación y agricultura",en:"Health, food and agriculture",ids:["farmacia","biomedicina","peloides","alimentos","pienso","agricultura"]},
+ {id:"nuevos",es:"Nuevos materiales y energía",en:"New materials and energy",ids:["catalisis","nanocompuestos","fuego","litio"]}];
 var tarjetaApl=function(a){
     var im=null; for(var i=0;i<a.m.length&&!im;i++) im=primeraImg(a.m[i]);
     return '<div class="apl">'+(im?'<img loading="lazy" src="'+im.mini+'" alt="">':'<span></span>')+'<div><h2 class="h3">'+esc(L(a).n)+'</h2><p>'+esc(L(a).t)+'</p><p class="apl-min">'+a.m.map(function(id){ return '<a href="#mineral/'+id+'">'+esc(L(minById(id)).n)+'</a>'; }).join(", ")+'</p>'+aportes(a.id)+'</div></div>'; };

@@ -658,7 +658,7 @@ window.COTIDIANAS={
      "y": 29,
      "lx": 450.1,
      "ly": 56.9,
-     "apl": "nanocompuestos",
+     "apl": "fuego",
      "m": [
       "montmorillonita"
      ],
@@ -931,7 +931,7 @@ window.COTIDIANAS={
      "y": 29,
      "lx": 47.3,
      "ly": 69.9,
-     "apl": "farmacia",
+     "apl": "biomedicina",
      "m": [
       "caolinita"
      ],
@@ -955,7 +955,7 @@ window.COTIDIANAS={
      "y": 29,
      "lx": 291.7,
      "ly": 36,
-     "apl": "farmacia",
+     "apl": "biomedicina",
      "m": [
       "hectorita",
       "halloysita"
@@ -1056,7 +1056,7 @@ window.COTIDIANAS={
      "y": 179,
      "lx": 257.8,
      "ly": 240.7,
-     "apl": "farmacia",
+     "apl": "peloides",
      "m": [
       "montmorillonita",
       "illita"
