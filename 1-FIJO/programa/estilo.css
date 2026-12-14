@@ -754,3 +754,14 @@ details.aport .destacados{margin:.6rem 0 .4rem;font-size:var(--f-s)}
 .saltar{position:absolute;left:.5rem;top:-3rem;z-index:100;background:var(--grafito);color:#fff;padding:.5rem .9rem;border-radius:var(--r);text-decoration:none}
 .saltar:focus{top:.5rem}
 h1[tabindex="-1"]:focus{outline:none}
+
+/* Láminas con foto: zonas pulsables invisibles; el objeto elegido se rodea en terracota */
+.cot-foto .zona{fill:transparent;stroke:none}
+.cot-foto .cot-obj.activo .zona{stroke:var(--terracota2);stroke-width:3;vector-effect:non-scaling-stroke}
+.cot-foto .cot-obj:focus-visible .zona{stroke:#1c1d1f;stroke-width:3;vector-effect:non-scaling-stroke}
+.cot-foto .cot-obj:hover .zona{stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke}
+.cot-foto .cot-num line{vector-effect:non-scaling-stroke;stroke-width:1.4}
+.cot-foto .cot-num line.h{stroke:#fff;stroke-width:3.4}
+.cot-foto .cot-num .bo{vector-effect:non-scaling-stroke;stroke-width:1.6}
+.cot-foto .cot-num.activo line.h{stroke:#fff}
+.cot-lienzo.sel .cot-foto .cot-obj{filter:none}
