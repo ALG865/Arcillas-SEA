@@ -66,13 +66,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Lodos de perforación",
       "a": "Bentonita",
-      "t": "En los sondeos de petróleo, gas, agua o geotermia se bombea un lodo de bentonita por el interior de la tubería. Enfría la broca, sube los detritos a la superficie, equilibra la presión del terreno y forma en la pared del pozo una película fina que evita pérdidas de fluido. El dibujo muestra la torre de perforación y el pozo.",
+      "t": "En los sondeos de petróleo, gas, agua o geotermia se bombea un lodo de bentonita por el interior de la tubería. Enfría la broca, sube los detritos a la superficie, equilibra la presión del terreno y forma en la pared del pozo una película fina que evita pérdidas de fluido. En la imagen, la torre de perforación y el pozo.",
       "s": "El lodo es tixotrópico: si se detiene el bombeo, se convierte en gel y mantiene los detritos en suspensión en lugar de dejarlos caer al fondo."
      },
      "en": {
       "n": "Drilling muds",
       "a": "Bentonite",
-      "t": "In oil, gas, water and geothermal wells a bentonite mud is pumped down the drill pipe. It cools the bit, carries the cuttings to the surface, balances the formation pressure and forms a thin cake on the borehole wall that prevents fluid loss. The drawing shows the drilling rig and the well.",
+      "t": "In oil, gas, water and geothermal wells a bentonite mud is pumped down the drill pipe. It cools the bit, carries the cuttings to the surface, balances the formation pressure and forms a thin cake on the borehole wall that prevents fluid loss. The image shows the drilling rig and the well.",
       "s": "The mud is thixotropic: if pumping stops it turns into a gel and keeps the cuttings suspended instead of letting them fall to the bottom."
      }
     },
@@ -92,12 +92,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Cementación de pozos",
       "a": "Bentonita y palygorskita",
-      "t": "Cuando se termina un tramo de pozo, se baja una tubería de acero y se rellena con cemento el hueco entre la tubería y la roca. La bentonita aligera esa lechada de cemento y evita que pierda agua antes de fraguar. Así el pozo queda sellado y los acuíferos que atraviesa no se mezclan con el gas o el petróleo. La lupa muestra el pozo cortado: la tubería, el anillo de cemento y la roca."
+      "t": "Cuando se termina un tramo de pozo, se baja una tubería de acero y se rellena con cemento el hueco entre la tubería y la roca. La bentonita aligera esa lechada de cemento y evita que pierda agua antes de fraguar. Así el pozo queda sellado y los acuíferos que atraviesa no se mezclan con el gas o el petróleo. En la imagen, el pozo de la izquierda."
      },
      "en": {
       "n": "Well cementing",
       "a": "Bentonite and palygorskite",
-      "t": "When a section of a well is finished, steel casing is lowered and the gap between casing and rock is filled with cement. Bentonite lightens that cement slurry and stops it losing water before it sets. The well is thus sealed and the aquifers it crosses do not mix with the gas or oil. The magnifier shows the well in cross-section: casing, cement ring and rock."
+      "t": "When a section of a well is finished, steel casing is lowered and the gap between casing and rock is filled with cement. Bentonite lightens that cement slurry and stops it losing water before it sets. The well is thus sealed and the aquifers it crosses do not mix with the gas or oil. The image shows it in the well on the left."
      }
     },
     {
@@ -116,12 +116,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Regeneración de aceites usados",
       "a": "Arcillas activadas (bentonita, palygorskita)",
-      "t": "El aceite de motor usado se puede volver a refinar en lugar de quemarlo. En la última etapa se trata con arcillas activadas, que retienen los compuestos que lo oscurecen y lo degradan, y se obtiene de nuevo aceite base para lubricantes. El aceite usado se recoge en bidones como los del dibujo."
+      "t": "El aceite de motor usado se puede volver a refinar en lugar de quemarlo. En la última etapa se trata con arcillas activadas, que retienen los compuestos que lo oscurecen y lo degradan, y se obtiene de nuevo aceite base para lubricantes."
      },
      "en": {
       "n": "Re-refining used oils",
       "a": "Activated clays (bentonite, palygorskite)",
-      "t": "Used engine oil can be re-refined instead of burned. In the final stage it is treated with activated clays, which retain the compounds that darken and degrade it, giving base oil for lubricants once again. Used oil is collected in drums like those in the drawing."
+      "t": "Used engine oil can be re-refined instead of burned. In the final stage it is treated with activated clays, which retain the compounds that darken and degrade it, giving base oil for lubricants once again."
      }
     },
     {
@@ -139,13 +139,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Catalizadores de refinería",
       "a": "Caolín calcinado (metacaolín) transformado en zeolita",
-      "t": "El craqueo catalítico rompe las moléculas pesadas del petróleo para obtener gasolina y otros combustibles. Una parte importante de sus catalizadores se fabrica con microesferas de caolín calcinado, dentro de las cuales se hace crecer zeolita Y, el componente activo. En la lupa se ven las microesferas de catalizador.",
+      "t": "El craqueo catalítico rompe las moléculas pesadas del petróleo para obtener gasolina y otros combustibles. Una parte importante de sus catalizadores se fabrica con microesferas de caolín calcinado, dentro de las cuales se hace crecer zeolita Y, el componente activo. En la imagen, las columnas de la refinería.",
       "s": "Estas microesferas, de unas decenas de micras, circulan como un fluido entre el reactor y el regenerador miles de veces."
      },
      "en": {
       "n": "Refinery catalysts",
       "a": "Calcined kaolin (metakaolin) converted into zeolite",
-      "t": "Catalytic cracking breaks heavy petroleum molecules to obtain petrol and other fuels. A large share of its catalysts is made from calcined kaolin microspheres inside which zeolite Y, the active component, is grown. The magnifier shows the catalyst microspheres.",
+      "t": "Catalytic cracking breaks heavy petroleum molecules to obtain petrol and other fuels. A large share of its catalysts is made from calcined kaolin microspheres inside which zeolite Y, the active component, is grown. The image shows the refinery columns.",
       "s": "These microspheres, a few tens of microns across, circulate like a fluid between the reactor and the regenerator thousands of times."
      }
     },
@@ -163,12 +163,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Fracturación: agentes de sostén",
       "a": "Caolín (esferas cerámicas)",
-      "t": "En los pozos horizontales de gas y petróleo se abren fisuras en la roca inyectando agua a presión. Para que no se cierren, se rellenan con esferas cerámicas muy duras, del tamaño de un grano de arena, fabricadas con caolín o bauxita calcinados. Por los huecos entre las esferas fluye el gas o el petróleo. Las bolitas de la lupa son esas esferas cerámicas."
+      "t": "En los pozos horizontales de gas y petróleo se abren fisuras en la roca inyectando agua a presión. Para que no se cierren, se rellenan con esferas cerámicas muy duras, del tamaño de un grano de arena, fabricadas con caolín o bauxita calcinados. Por los huecos entre las esferas fluye el gas o el petróleo. En la imagen, el pozo horizontal con sus fisuras."
      },
      "en": {
       "n": "Fracking: proppants",
       "a": "Kaolin (ceramic beads)",
-      "t": "In horizontal gas and oil wells, fissures are opened in the rock by injecting water under pressure. To stop them closing, they are filled with very hard ceramic beads, the size of a sand grain, made from calcined kaolin or bauxite. Gas or oil flows through the gaps between the beads. The beads in the magnifier are those ceramic spheres."
+      "t": "In horizontal gas and oil wells, fissures are opened in the rock by injecting water under pressure. To stop them closing, they are filled with very hard ceramic beads, the size of a sand grain, made from calcined kaolin or bauxite. Gas or oil flows through the gaps between the beads. The image shows the horizontal well with its fractures."
      }
     },
     {
@@ -186,12 +186,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Aislamiento de cables eléctricos",
       "a": "Caolín calcinado",
-      "t": "Las cubiertas de PVC de los cables eléctricos llevan caolín calcinado como carga. Mejora la resistencia eléctrica del aislante, lo hace más duradero y abarata el material. La lupa muestra un cable cortado."
+      "t": "Las cubiertas de PVC de los cables eléctricos llevan caolín calcinado como carga. Mejora la resistencia eléctrica del aislante, lo hace más duradero y abarata el material. En la imagen, la línea eléctrica y el transformador."
      },
      "en": {
       "n": "Electrical cable insulation",
       "a": "Calcined kaolin",
-      "t": "The PVC sheaths of electrical cables contain calcined kaolin as a filler. It improves the electrical resistance of the insulation, makes it more durable and lowers the cost of the material. The magnifier shows a cable in cross-section."
+      "t": "The PVC sheaths of electrical cables contain calcined kaolin as a filler. It improves the electrical resistance of the insulation, makes it more durable and lowers the cost of the material. The image shows the power line and the transformer."
      }
     },
     {
@@ -235,12 +235,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Sellado de pozos abandonados",
       "a": "Bentonita",
-      "t": "Cuando un pozo deja de usarse, se rellena con tapones de cemento y de bentonita. La bentonita, en forma de pastillas o granulado, se hincha al mojarse y cierra el pozo de forma hermética, de modo que no comunique acuíferos ni deje escapar gas a la superficie. En el dibujo se ven los tapones alternos de cemento y bentonita."
+      "t": "Cuando un pozo deja de usarse, se rellena con tapones de cemento y de bentonita. La bentonita, en forma de pastillas o granulado, se hincha al mojarse y cierra el pozo de forma hermética, de modo que no comunique acuíferos ni deje escapar gas a la superficie. En la imagen, el pozo corto de la derecha, ya sellado."
      },
      "en": {
       "n": "Plugging abandoned wells",
       "a": "Bentonite",
-      "t": "When a well is no longer used, it is filled with plugs of cement and bentonite. The bentonite, as pellets or granules, swells when wet and seals the well tightly, so that it does not connect aquifers or let gas escape to the surface. The drawing shows the alternating cement and bentonite plugs."
+      "t": "When a well is no longer used, it is filled with plugs of cement and bentonite. The bentonite, as pellets or granules, swells when wet and seals the well tightly, so that it does not connect aquifers or let gas escape to the surface. The image shows the short, sealed well on the right."
      }
     },
     {
@@ -259,13 +259,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Baterías de litio",
       "a": "Arcillas con litio (esmectitas e illitas)",
-      "t": "Algunos depósitos de arcilla de origen volcánico concentran litio. Se investigan y desarrollan como nueva fuente de este metal, imprescindible para las baterías de móviles y coches eléctricos. Estas arcillas se extraen en minas a cielo abierto, como la del dibujo.",
+      "t": "Algunos depósitos de arcilla de origen volcánico concentran litio. Se investigan y desarrollan como nueva fuente de este metal, imprescindible para las baterías de móviles y coches eléctricos. Estas arcillas se extraen en minas a cielo abierto, como la de la imagen.",
       "s": "Uno de los mayores recursos de litio de Estados Unidos, en Nevada, está en arcillas depositadas dentro de una antigua caldera volcánica."
      },
      "en": {
       "n": "Lithium batteries",
       "a": "Lithium-bearing clays (smectites and illites)",
-      "t": "Some clay deposits of volcanic origin concentrate lithium. They are being investigated and developed as a new source of this metal, which is essential for phone and electric-car batteries. These clays are dug from open-pit mines, like the one in the drawing.",
+      "t": "Some clay deposits of volcanic origin concentrate lithium. They are being investigated and developed as a new source of this metal, which is essential for phone and electric-car batteries. These clays are dug from open-pit mines, like the one in the image.",
       "s": "One of the largest lithium resources in the United States, in Nevada, lies in clays deposited inside an ancient volcanic caldera."
      }
     },
@@ -359,13 +359,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Moldes de fundición",
       "a": "Bentonita",
-      "t": "La mayoría de las piezas de hierro y acero, como los bloques de motor, se cuelan en moldes de arena aglomerada con bentonita (arena verde). La arcilla recubre los granos y los une; el molde aguanta el metal fundido y después se deshace para sacar la pieza. La arena se recicla. En la lupa se ven los granos de arena recubiertos de arcilla.",
+      "t": "La mayoría de las piezas de hierro y acero, como los bloques de motor, se cuelan en moldes de arena aglomerada con bentonita (arena verde). La arcilla recubre los granos y los une; el molde aguanta el metal fundido y después se deshace para sacar la pieza. La arena se recicla. En el círculo se ven los granos de arena recubiertos de arcilla.",
       "s": "Una arena de moldeo lleva en torno al 8–10 % de bentonita."
      },
      "en": {
       "n": "Foundry moulds",
       "a": "Bentonite",
-      "t": "Most iron and steel castings, such as engine blocks, are poured into moulds of sand bonded with bentonite (green sand). The clay coats the grains and binds them; the mould withstands the molten metal and then breaks up to release the casting. The sand is recycled. The magnifier shows the sand grains coated with clay.",
+      "t": "Most iron and steel castings, such as engine blocks, are poured into moulds of sand bonded with bentonite (green sand). The clay coats the grains and binds them; the mould withstands the molten metal and then breaks up to release the casting. The sand is recycled. The circle shows the sand grains coated with clay.",
       "s": "A moulding sand contains about 8–10 % bentonite."
      }
     },
@@ -390,13 +390,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Peletización del mineral de hierro",
       "a": "Bentonita",
-      "t": "El mineral de hierro molido se convierte en bolitas (pélets) para alimentar los altos hornos. Un poco de bentonita, en torno al 0,5–1 %, hace de aglomerante: da resistencia a los pélets húmedos para que no se rompan antes de cocerse. Los pélets se forman haciéndolos rodar en un plato giratorio como el del dibujo.",
+      "t": "El mineral de hierro molido se convierte en bolitas (pélets) para alimentar los altos hornos. Un poco de bentonita, en torno al 0,5–1 %, hace de aglomerante: da resistencia a los pélets húmedos para que no se rompan antes de cocerse. Los pélets se forman haciéndolos rodar en un plato giratorio como el de la imagen.",
       "s": "Es uno de los usos industriales de la bentonita que más toneladas consume en el mundo."
      },
      "en": {
       "n": "Iron ore pelletising",
       "a": "Bentonite",
-      "t": "Ground iron ore is made into small balls (pellets) to feed blast furnaces. A little bentonite, about 0.5–1 %, acts as a binder: it gives the wet pellets strength so they do not break before firing. The pellets are formed by rolling them in a rotating dish like the one in the drawing.",
+      "t": "Ground iron ore is made into small balls (pellets) to feed blast furnaces. A little bentonite, about 0.5–1 %, acts as a binder: it gives the wet pellets strength so they do not break before firing. The pellets are formed by rolling them in a rotating dish like the one in the image.",
       "s": "It is one of the industrial uses of bentonite that consumes the most tonnes worldwide."
      }
     },
@@ -421,13 +421,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Refractarios para hornos",
       "a": "Caolín y arcillas refractarias (chamota)",
-      "t": "Los hornos de la siderurgia, el vidrio y el cemento se revisten de ladrillos refractarios que aguantan temperaturas de más de 1400 °C sin fundirse ni deformarse. Muchos se fabrican con caolín y arcillas refractarias ricas en alúmina, cocidas previamente (chamota). El dibujo muestra un horno revestido de ladrillos refractarios.",
+      "t": "Los hornos de la siderurgia, el vidrio y el cemento se revisten de ladrillos refractarios que aguantan temperaturas de más de 1400 °C sin fundirse ni deformarse. Muchos se fabrican con caolín y arcillas refractarias ricas en alúmina, cocidas previamente (chamota). En la imagen, un horno revestido de ladrillos refractarios.",
       "s": "Al cocerse, la caolinita forma mullita, un mineral muy resistente al calor y a los cambios bruscos de temperatura."
      },
      "en": {
       "n": "Furnace refractories",
       "a": "Kaolin and fireclays (chamotte)",
-      "t": "Furnaces for steel, glass and cement are lined with refractory bricks that withstand temperatures above 1400 °C without melting or deforming. Many are made from kaolin and alumina-rich fireclays, pre-fired (chamotte). The drawing shows a kiln lined with refractory bricks.",
+      "t": "Furnaces for steel, glass and cement are lined with refractory bricks that withstand temperatures above 1400 °C without melting or deforming. Many are made from kaolin and alumina-rich fireclays, pre-fired (chamotte). The image shows a furnace lined with refractory bricks.",
       "s": "On firing, kaolinite forms mullite, a mineral highly resistant to heat and thermal shock."
      }
     },
@@ -455,13 +455,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Pinturas",
       "a": "Caolín, palygorskita, sepiolita y bentonita",
-      "t": "Las pinturas al agua llevan una proporción importante de caolín: aporta blancura y opacidad y permite usar menos pigmento de titanio, que es más caro. Las arcillas fibrosas y las bentonitas modificadas forman una red que espesa la pintura para que no gotee y evitan que los pigmentos se depositen en el fondo del bote. La lupa muestra la red de partículas que espesa la pintura.",
+      "t": "Las pinturas al agua llevan una proporción importante de caolín: aporta blancura y opacidad y permite usar menos pigmento de titanio, que es más caro. Las arcillas fibrosas y las bentonitas modificadas forman una red que espesa la pintura para que no gotee y evitan que los pigmentos se depositen en el fondo del bote. En el círculo, la red de partículas que espesa la pintura.",
       "s": "El caolín calcinado actúa como «extensor»: las burbujas de aire entre sus partículas dispersan la luz y aumentan el poder cubriente."
      },
      "en": {
       "n": "Paints",
       "a": "Kaolin, palygorskite, sepiolite and bentonite",
-      "t": "Water-based paints contain a large share of kaolin: it adds whiteness and opacity and allows less of the more expensive titanium pigment to be used. Fibrous clays and modified bentonites form a network that thickens the paint so it does not drip and stops pigments settling at the bottom of the tin. The magnifier shows the network of particles that thickens the paint.",
+      "t": "Water-based paints contain a large share of kaolin: it adds whiteness and opacity and allows less of the more expensive titanium pigment to be used. Fibrous clays and modified bentonites form a network that thickens the paint so it does not drip and stops pigments settling at the bottom of the tin. The circle shows the network of particles that thickens the paint.",
       "s": "Calcined kaolin acts as an \"extender\": the air voids between its particles scatter light and increase hiding power."
      }
     },
@@ -487,13 +487,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Cargas para caucho y plásticos",
       "a": "Caolín y talco",
-      "t": "El caolín refuerza el caucho de suelas, juntas, mangueras y cubiertas de cables, y el caolín calcinado mejora el aislamiento eléctrico de los cables de PVC. El talco se añade al polipropileno de los parachoques y salpicaderos de los coches para hacerlos más rígidos y estables. En el dibujo, una manguera y un parachoques; la lupa muestra las láminas dentro del plástico.",
+      "t": "El caolín refuerza el caucho de suelas, juntas, mangueras y cubiertas de cables, y el caolín calcinado mejora el aislamiento eléctrico de los cables de PVC. El talco se añade al polipropileno de los parachoques y salpicaderos de los coches para hacerlos más rígidos y estables. En la imagen, una manguera y una pieza de caucho; en el círculo, las láminas dentro del material.",
       "s": "Las partículas laminares se orientan durante el moldeo y refuerzan la pieza en la dirección del flujo."
      },
      "en": {
       "n": "Fillers for rubber and plastics",
       "a": "Kaolin and talc",
-      "t": "Kaolin reinforces the rubber in soles, seals, hoses and cable sheaths, and calcined kaolin improves the electrical insulation of PVC cables. Talc is added to the polypropylene of car bumpers and dashboards to make them stiffer and more stable. The drawing shows a hose and a bumper; the magnifier shows the platelets inside the plastic.",
+      "t": "Kaolin reinforces the rubber in soles, seals, hoses and cable sheaths, and calcined kaolin improves the electrical insulation of PVC cables. Talc is added to the polypropylene of car bumpers and dashboards to make them stiffer and more stable. The image shows a hose and a rubber part; the circle shows the platelets inside the material.",
       "s": "The platy particles align during moulding and reinforce the part in the flow direction."
      }
     },
@@ -519,12 +519,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Papel",
       "a": "Caolín y talco",
-      "t": "El caolín y el talco rellenan los huecos entre las fibras de celulosa: el papel resulta más blanco, opaco y liso, y se imprime mejor. Además, en el estucado de revistas y cartones de envases, una capa de caolín da el acabado brillante. Una tonelada de papel de revista puede llevar más de 300 kg de caolín. La lupa muestra las fibras del papel con las partículas de caolín entre ellas."
+      "t": "El caolín y el talco rellenan los huecos entre las fibras de celulosa: el papel resulta más blanco, opaco y liso, y se imprime mejor. Además, en el estucado de revistas y cartones de envases, una capa de caolín da el acabado brillante. Una tonelada de papel de revista puede llevar más de 300 kg de caolín. En el círculo, las fibras del papel con las partículas de caolín entre ellas."
      },
      "en": {
       "n": "Paper",
       "a": "Kaolin and talc",
-      "t": "Kaolin and talc fill the gaps between the cellulose fibres: the paper is whiter, more opaque and smoother, and prints better. In the coating of magazines and packaging board, a layer of kaolin gives the glossy finish. A tonne of magazine paper can contain more than 300 kg of kaolin. The magnifier shows the paper fibres with kaolin particles between them."
+      "t": "Kaolin and talc fill the gaps between the cellulose fibres: the paper is whiter, more opaque and smoother, and prints better. In the coating of magazines and packaging board, a layer of kaolin gives the glossy finish. A tonne of magazine paper can contain more than 300 kg of kaolin. The circle shows the paper fibres with kaolin particles between them."
      }
     },
     {
@@ -577,13 +577,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Recubrimientos anticorrosión inteligentes",
       "a": "Halloysita",
-      "t": "Se desarrollan pinturas para acero con nanotubos de halloysita cargados de inhibidor de corrosión. Si el recubrimiento se raya, el inhibidor sale de los tubos justo en la grieta y frena la oxidación del metal: es un recubrimiento que se «autorrepara». El dibujo muestra una chapa pintada con una raya.",
+      "t": "Se desarrollan pinturas para acero con nanotubos de halloysita cargados de inhibidor de corrosión. Si el recubrimiento se raya, el inhibidor sale de los tubos justo en la grieta y frena la oxidación del metal: es un recubrimiento que se «autorrepara». En la imagen, una chapa pintada con una raya; en el círculo, los nanotubos liberando el inhibidor.",
       "s": "El hueco interior de estos nanotubos mide unos 15 nanómetros."
      },
      "en": {
       "n": "Smart anti-corrosion coatings",
       "a": "Halloysite",
-      "t": "Paints for steel are being developed with halloysite nanotubes loaded with corrosion inhibitor. If the coating is scratched, the inhibitor leaves the tubes right at the crack and slows the rusting of the metal: a \"self-healing\" coating. The drawing shows a painted steel plate with a scratch.",
+      "t": "Paints for steel are being developed with halloysite nanotubes loaded with corrosion inhibitor. If the coating is scratched, the inhibitor leaves the tubes right at the crack and slows the rusting of the metal: a \"self-healing\" coating. The image shows a painted steel plate with a scratch; the circle shows the nanotubes releasing the inhibitor.",
       "s": "The inner cavity of these nanotubes is about 15 nanometres across."
      }
     },
@@ -610,12 +610,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Adhesivos y selladores",
       "a": "Caolín y organoarcillas",
-      "t": "En siliconas, masillas y colas, el caolín actúa como carga que da cuerpo y abarata el producto. Las arcillas modificadas con compuestos orgánicos (organoarcillas) lo hacen tixotrópico: fluye al apretar el cartucho pero, una vez aplicado, no se descuelga. En el dibujo, una pistola de silicona sellando unas baldosas."
+      "t": "En siliconas, masillas y colas, el caolín actúa como carga que da cuerpo y abarata el producto. Las arcillas modificadas con compuestos orgánicos (organoarcillas) lo hacen tixotrópico: fluye al apretar el cartucho pero, una vez aplicado, no se descuelga. En la imagen, una pistola de silicona sellando unas baldosas."
      },
      "en": {
       "n": "Adhesives and sealants",
       "a": "Kaolin and organoclays",
-      "t": "In silicones, mastics and glues, kaolin acts as a filler that gives body and lowers cost. Clays modified with organic compounds (organoclays) make the product thixotropic: it flows when the cartridge is squeezed but, once applied, it does not sag. The drawing shows a silicone gun sealing some tiles."
+      "t": "In silicones, mastics and glues, kaolin acts as a filler that gives body and lowers cost. Clays modified with organic compounds (organoclays) make the product thixotropic: it flows when the cartridge is squeezed but, once applied, it does not sag. The image shows a silicone gun sealing some tiles."
      }
     },
     {
@@ -639,12 +639,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Electrodos de soldadura",
       "a": "Caolín y bentonita",
-      "t": "Las varillas que se usan para soldar con arco eléctrico llevan un revestimiento que se funde con el metal. El caolín y la bentonita aglomeran ese revestimiento y forman la escoria que protege la soldadura del aire mientras se enfría. El dibujo muestra un electrodo soldando dos chapas."
+      "t": "Las varillas que se usan para soldar con arco eléctrico llevan un revestimiento que se funde con el metal. El caolín y la bentonita aglomeran ese revestimiento y forman la escoria que protege la soldadura del aire mientras se enfría. En la imagen, un electrodo soldando unas piezas de acero."
      },
      "en": {
       "n": "Welding electrodes",
       "a": "Kaolin and bentonite",
-      "t": "The rods used for electric-arc welding have a coating that melts with the metal. Kaolin and bentonite bind that coating and form the slag that protects the weld from the air while it cools. The drawing shows an electrode welding two plates."
+      "t": "The rods used for electric-arc welding have a coating that melts with the metal. Kaolin and bentonite bind that coating and form the slag that protects the weld from the air while it cools. The image shows an electrode welding steel parts."
      }
     },
     {
@@ -668,12 +668,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Esmalte vitrificado",
       "a": "Arcillas plásticas",
-      "t": "Bañeras de hierro, hornos, cocinas, ollas y señales de tráfico se recubren con un esmalte de vidrio que se funde sobre el metal a unos 800 °C. Antes de cocerlo, una pequeña cantidad de arcilla mantiene en suspensión el polvo de vidrio para que se aplique en una capa uniforme. Una bañera como la del dibujo es un ejemplo de esmalte vitrificado."
+      "t": "Bañeras de hierro, hornos, cocinas, ollas y señales de tráfico se recubren con un esmalte de vidrio que se funde sobre el metal a unos 800 °C. Antes de cocerlo, una pequeña cantidad de arcilla mantiene en suspensión el polvo de vidrio para que se aplique en una capa uniforme. Una bañera como la de la imagen es un ejemplo de esmalte vitrificado."
      },
      "en": {
       "n": "Vitreous enamel",
       "a": "Plastic clays",
-      "t": "Cast-iron bathtubs, ovens, cookers, pans and road signs are coated with a glass enamel that is fused onto the metal at about 800 °C. Before firing, a small amount of clay keeps the glass powder in suspension so that it goes on in an even layer. A bathtub like the one in the drawing is an example of vitreous enamel."
+      "t": "Cast-iron bathtubs, ovens, cookers, pans and road signs are coated with a glass enamel that is fused onto the metal at about 800 °C. Before firing, a small amount of clay keeps the glass powder in suspension so that it goes on in an even layer. A bathtub like the one in the image is an example of vitreous enamel."
      }
     },
     {
@@ -697,12 +697,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Zeolitas sintéticas",
       "a": "Caolín (metacaolín)",
-      "t": "El caolín calcinado (metacaolín) se transforma, con sosa y calor, en zeolitas: cristales llenos de cavidades del tamaño de una molécula. Se usan para ablandar el agua en los detergentes, como desecantes y como tamices moleculares que separan gases. Las celdas del dibujo representan esas cavidades."
+      "t": "El caolín calcinado (metacaolín) se transforma, con sosa y calor, en zeolitas: cristales llenos de cavidades del tamaño de una molécula. Se usan para ablandar el agua en los detergentes, como desecantes y como tamices moleculares que separan gases. En la imagen, el armazón de la zeolita con sus cavidades y unos gránulos de zeolita."
      },
      "en": {
       "n": "Synthetic zeolites",
       "a": "Kaolin (metakaolin)",
-      "t": "Calcined kaolin (metakaolin) is converted, with caustic soda and heat, into zeolites: crystals full of molecule-sized cavities. They are used to soften water in detergents, as desiccants and as molecular sieves that separate gases. The cells in the drawing represent those cavities."
+      "t": "Calcined kaolin (metakaolin) is converted, with caustic soda and heat, into zeolites: crystals full of molecule-sized cavities. They are used to soften water in detergents, as desiccants and as molecular sieves that separate gases. The image shows the zeolite framework with its cavities and some zeolite pellets."
      }
     }
    ]
@@ -775,13 +775,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Nanocompuestos polímero-arcilla",
       "a": "Montmorillonita modificada (organoarcilla)",
-      "t": "Si las láminas de arcilla, de solo un nanómetro de espesor, se separan y se reparten dentro de un plástico, unos pocos gramos por cada cien bastan para hacerlo más rígido, más resistente al calor y menos permeable a los gases. Se usan, por ejemplo, en piezas de plástico de los coches, como la de la lupa.",
+      "t": "Si las láminas de arcilla, de solo un nanómetro de espesor, se separan y se reparten dentro de un plástico, unos pocos gramos por cada cien bastan para hacerlo más rígido, más resistente al calor y menos permeable a los gases. Se usan, por ejemplo, en piezas de plástico de los coches; el círculo muestra las láminas de arcilla dentro del plástico.",
       "s": "Una de las primeras piezas de nanocompuesto de arcilla, una cubierta de nailon del motor, se instaló en un coche japonés a comienzos de los años noventa."
      },
      "en": {
       "n": "Polymer-clay nanocomposites",
       "a": "Modified montmorillonite (organoclay)",
-      "t": "If clay layers, just one nanometre thick, are separated and spread through a plastic, a few per cent is enough to make it stiffer, more heat-resistant and less permeable to gases. They are used, for example, in plastic car parts, like the one in the magnifier.",
+      "t": "If clay layers, just one nanometre thick, are separated and spread through a plastic, a few per cent is enough to make it stiffer, more heat-resistant and less permeable to gases. They are used, for example, in plastic car parts; the circle shows the clay platelets inside the plastic.",
       "s": "One of the first clay nanocomposite parts, a nylon engine cover, was fitted to a Japanese car in the early 1990s."
      }
     },
@@ -806,13 +806,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Fibra de vidrio: palas eólicas y placas de circuito",
       "a": "Caolín",
-      "t": "El caolín es uno de los ingredientes principales del vidrio tipo E, porque aporta sílice y alúmina. Con sus fibras se refuerzan las palas de los aerogeneradores, las placas de circuito impreso de los aparatos electrónicos, piezas de coche y materiales de construcción. El dibujo muestra un aerogenerador y una placa de circuito.",
+      "t": "El caolín es uno de los ingredientes principales del vidrio tipo E, porque aporta sílice y alúmina. Con sus fibras se refuerzan las palas de los aerogeneradores, las placas de circuito impreso de los aparatos electrónicos, los cascos de los barcos, piezas de coche y materiales de construcción. En la imagen, una bobina de fibra de vidrio y el casco de un barco.",
       "s": "Una placa de circuito impreso es, en esencia, tejido de fibra de vidrio impregnado de resina."
      },
      "en": {
       "n": "Glass fibre: wind blades and circuit boards",
       "a": "Kaolin",
-      "t": "Kaolin is one of the main ingredients of E-glass, because it provides silica and alumina. Its fibres reinforce wind-turbine blades, printed circuit boards in electronic devices, car parts and building materials. The drawing shows a wind turbine and a circuit board.",
+      "t": "Kaolin is one of the main ingredients of E-glass, because it provides silica and alumina. Its fibres reinforce wind-turbine blades, printed circuit boards in electronic devices, boat hulls, car parts and building materials. The image shows a roll of glass fibre and a boat hull.",
       "s": "A printed circuit board is, essentially, glass-fibre fabric impregnated with resin."
      }
     },
@@ -838,12 +838,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Aerogeles de arcilla",
       "a": "Bentonita y hectorita",
-      "t": "Si se congela una suspensión de arcilla y polímero y se seca al vacío, queda una espuma con más de un 95 % de aire: un aerogel. Es ultraligero, aísla muy bien del calor y del fuego y absorbe aceites derramados. Se investiga para aislar edificios y para envases. Aísla tanto que una flor puesta encima, como en el dibujo, no se quema aunque debajo haya una llama."
+      "t": "Si se congela una suspensión de arcilla y polímero y se seca al vacío, queda una espuma con más de un 95 % de aire: un aerogel. Es ultraligero, aísla muy bien del calor y del fuego y absorbe aceites derramados. Se investiga para aislar edificios y para envases. Aísla tanto que una flor puesta encima, como en la imagen, no se quema aunque debajo haya una llama."
      },
      "en": {
       "n": "Clay aerogels",
       "a": "Bentonite and hectorite",
-      "t": "If a suspension of clay and polymer is frozen and dried under vacuum, a foam that is over 95 % air remains: an aerogel. It is ultralight, insulates very well against heat and fire, and absorbs spilt oils. It is being studied for insulating buildings and for packaging. It insulates so well that a flower placed on top, as in the drawing, does not burn even with a flame underneath."
+      "t": "If a suspension of clay and polymer is frozen and dried under vacuum, a foam that is over 95 % air remains: an aerogel. It is ultralight, insulates very well against heat and fire, and absorbs spilt oils. It is being studied for insulating buildings and for packaging. It insulates so well that a flower placed on top, as in the image, does not burn even with a flame underneath."
      }
     },
     {
@@ -868,12 +868,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Bioplásticos reforzados",
       "a": "Sepiolita y montmorillonita",
-      "t": "Los plásticos hechos con almidón, quitosano, gelatina u otros polímeros naturales son biodegradables, pero blandos y sensibles a la humedad. Unas pocas láminas o fibras de arcilla los hacen más resistentes y menos permeables. Se llaman bionanocompuestos y se investiga en España desde hace décadas. Con ellos pueden fabricarse botellas y bolsas como las del dibujo."
+      "t": "Los plásticos hechos con almidón, quitosano, gelatina u otros polímeros naturales son biodegradables, pero blandos y sensibles a la humedad. Unas pocas láminas o fibras de arcilla los hacen más resistentes y menos permeables. Se llaman bionanocompuestos y se investiga en España desde hace décadas. Con ellos pueden fabricarse cubiertos y películas como los de la imagen."
      },
      "en": {
       "n": "Reinforced bioplastics",
       "a": "Sepiolite and montmorillonite",
-      "t": "Plastics made from starch, chitosan, gelatin or other natural polymers are biodegradable but soft and sensitive to moisture. A few clay platelets or fibres make them stronger and less permeable. They are called bionanocomposites and have been studied in Spain for decades. They can be used to make bottles and bags like those in the drawing."
+      "t": "Plastics made from starch, chitosan, gelatin or other natural polymers are biodegradable but soft and sensitive to moisture. A few clay platelets or fibres make them stronger and less permeable. They are called bionanocomposites and have been studied in Spain for decades. They can be used to make cutlery and films like those in the image."
      }
     },
     {
@@ -898,13 +898,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Catalizador del coche",
       "a": "Caolín y talco (cordierita)",
-      "t": "El interior del catalizador es un panal cerámico de cordierita, que se fabrica cociendo caolín, talco y alúmina. Resiste los cambios bruscos de temperatura del tubo de escape y sirve de soporte a los metales que eliminan los gases contaminantes. El cilindro del dibujo es ese panal cerámico.",
+      "t": "El interior del catalizador es un panal cerámico de cordierita, que se fabrica cociendo caolín, talco y alúmina. Resiste los cambios bruscos de temperatura del tubo de escape y sirve de soporte a los metales que eliminan los gases contaminantes. El cilindro de la imagen es ese panal cerámico.",
       "s": "Cada catalizador tiene miles de canales finísimos para que los gases toquen la mayor superficie posible."
      },
      "en": {
       "n": "Car catalytic converter",
       "a": "Kaolin and talc (cordierite)",
-      "t": "Inside the converter is a ceramic honeycomb of cordierite, made by firing kaolin, talc and alumina. It withstands the sudden temperature changes of the exhaust and carries the metals that remove polluting gases. The cylinder in the drawing is that ceramic honeycomb.",
+      "t": "Inside the converter is a ceramic honeycomb of cordierite, made by firing kaolin, talc and alumina. It withstands the sudden temperature changes of the exhaust and carries the metals that remove polluting gases. The cylinder in the image is that ceramic honeycomb.",
       "s": "Each converter has thousands of very fine channels so that the gases touch as much surface as possible."
      }
     },
@@ -961,13 +961,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Cables y plásticos ignífugos",
       "a": "Organoarcillas",
-      "t": "Al arder un plástico con arcilla, las láminas forman en la superficie una costra carbonizada que frena la salida de gases combustibles y la entrada de calor. Se usan en cubiertas de cables eléctricos y otros plásticos técnicos para retrasar la propagación del fuego. El dibujo muestra un cable cortado y un bloque de plástico con la costra formada al arder.",
+      "t": "Al arder un plástico con arcilla, las láminas forman en la superficie una costra carbonizada que frena la salida de gases combustibles y la entrada de calor. Se usan en cubiertas de cables eléctricos y otros plásticos técnicos para retrasar la propagación del fuego. En la imagen, una placa sobre la llama de un mechero.",
       "s": "Combinadas con otros retardantes, permiten reducir la cantidad de aditivos halogenados."
      },
      "en": {
       "n": "Fire-retardant cables and plastics",
       "a": "Organoclays",
-      "t": "When a plastic containing clay burns, the layers form a charred crust on the surface that slows the escape of flammable gases and the entry of heat. They are used in electrical cable sheaths and other engineering plastics to delay the spread of fire. The drawing shows a cut cable and a block of plastic with the crust formed as it burns.",
+      "t": "When a plastic containing clay burns, the layers form a charred crust on the surface that slows the escape of flammable gases and the entry of heat. They are used in electrical cable sheaths and other engineering plastics to delay the spread of fire. The image shows a plate over a burner flame.",
       "s": "Combined with other retardants, they help reduce the amount of halogenated additives."
      }
     },
@@ -993,12 +993,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Envases activos",
       "a": "Esmectitas y sepiolita",
-      "t": "Algunas láminas de envase llevan arcillas que absorben el etileno, el gas que madura las frutas, o que liberan poco a poco aceites esenciales antimicrobianos. Así frutas, verduras y otros alimentos se conservan más tiempo. En el dibujo, una lámina con arcilla cubre la fruta."
+      "t": "Algunas láminas de envase llevan arcillas que absorben el etileno, el gas que madura las frutas, o que liberan poco a poco aceites esenciales antimicrobianos. Así frutas, verduras y otros alimentos se conservan más tiempo. En la imagen, una lámina de plástico cubre las fresas."
      },
      "en": {
       "n": "Active packaging",
       "a": "Smectites and sepiolite",
-      "t": "Some packaging films contain clays that absorb ethylene, the gas that ripens fruit, or that slowly release antimicrobial essential oils. Fruit, vegetables and other foods thus keep for longer. In the drawing, a clay-containing film covers the fruit."
+      "t": "Some packaging films contain clays that absorb ethylene, the gas that ripens fruit, or that slowly release antimicrobial essential oils. Fruit, vegetables and other foods thus keep for longer. In the image, a plastic film covers the strawberries."
      }
     },
     {
@@ -1020,13 +1020,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Barreras contra los gases",
       "a": "Nanoláminas de arcilla en un recubrimiento",
-      "t": "Las láminas de arcilla, alineadas en una película, obligan a las moléculas de gas a dar un largo rodeo (camino tortuoso). Así se fabrican envases que conservan mejor los alimentos y recubrimientos que retienen el aire. En el dibujo, el camino rojo es el rodeo del gas, y a la izquierda una pelota de tenis cortada.",
+      "t": "Las láminas de arcilla, alineadas en una película, obligan a las moléculas de gas a dar un largo rodeo (camino tortuoso). Así se fabrican envases que conservan mejor los alimentos y recubrimientos que retienen el aire. En la imagen, una botella y una bolsa; en el círculo, el rodeo que da el gas entre las láminas.",
       "s": "Una pelota de tenis con el núcleo recubierto de nanoarcilla mantiene su presión y su bote durante más tiempo que una pelota normal."
      },
      "en": {
       "n": "Gas barriers",
       "a": "Clay nanoplatelets in a coating",
-      "t": "Clay platelets aligned in a film force gas molecules to take a long detour (tortuous path). This is how packaging that keeps food fresher and coatings that hold air are made. In the drawing, the red path is the gas's detour, and on the left is a cut-open tennis ball.",
+      "t": "Clay platelets aligned in a film force gas molecules to take a long detour (tortuous path). This is how packaging that keeps food fresher and coatings that hold air are made. The image shows a bottle and a bag; the circle shows the gas's detour between the layers.",
       "s": "A tennis ball whose core is coated with nanoclay keeps its pressure and bounce for longer than a standard ball."
      }
     },
@@ -1051,12 +1051,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Cerámica de esteatita",
       "a": "Talco",
-      "t": "La esteatita es una cerámica fabricada sobre todo con talco. Aísla muy bien la electricidad y aguanta el calor, por eso se usa en portalámparas, fusibles, soportes de resistencias de hornos y estufas y en componentes electrónicos. En el dibujo, un portalámparas con su bombilla y un fusible."
+      "t": "La esteatita es una cerámica fabricada sobre todo con talco. Aísla muy bien la electricidad y aguanta el calor, por eso se usa en portalámparas, fusibles, soportes de resistencias de hornos y estufas y en componentes electrónicos. En la imagen, un portalámparas con su bombilla."
      },
      "en": {
       "n": "Steatite ceramics",
       "a": "Talc",
-      "t": "Steatite is a ceramic made mainly from talc. It is an excellent electrical insulator and withstands heat, so it is used in lamp holders, fuses, supports for oven and heater elements, and electronic components. The drawing shows a lamp holder with its bulb and a fuse."
+      "t": "Steatite is a ceramic made mainly from talc. It is an excellent electrical insulator and withstands heat, so it is used in lamp holders, fuses, supports for oven and heater elements, and electronic components. The image shows a lamp holder with its bulb."
      }
     },
     {
@@ -1079,12 +1079,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Diamante sintético",
       "a": "Pirofilita",
-      "t": "El diamante para discos de corte, brocas y abrasivos se fabrica con grafito a más de 50 000 atmósferas y 1500 °C. La muestra va dentro de un cubo de pirofilita, una arcilla blanda que transmite la presión de los yunques de la prensa, sella la cámara y aísla del calor. El dibujo muestra el cubo de pirofilita entre los cuatro yunques."
+      "t": "El diamante para discos de corte, brocas y abrasivos se fabrica con grafito a más de 50 000 atmósferas y 1500 °C. La muestra va dentro de un cubo de pirofilita, una arcilla blanda que transmite la presión de los yunques de la prensa, sella la cámara y aísla del calor. En la imagen, la muestra entre los yunques de la prensa."
      },
      "en": {
       "n": "Synthetic diamond",
       "a": "Pyrophyllite",
-      "t": "Diamond for cutting discs, drill bits and abrasives is made from graphite at over 50,000 atmospheres and 1,500 °C. The sample sits inside a cube of pyrophyllite, a soft clay that transmits the pressure of the press anvils, seals the chamber and insulates against heat. The drawing shows the pyrophyllite cube between the four anvils."
+      "t": "Diamond for cutting discs, drill bits and abrasives is made from graphite at over 50,000 atmospheres and 1,500 °C. The sample sits inside a cube of pyrophyllite, a soft clay that transmits the pressure of the press anvils, seals the chamber and insulates against heat. The image shows the sample between the anvils of the press."
      }
     },
     {
@@ -1107,12 +1107,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Sensores con arcilla",
       "a": "Montmorillonita y otras arcillas",
-      "t": "Electrodos recubiertos de una fina capa de arcilla retienen selectivamente contaminantes, metales o biomoléculas, y permiten detectarlos en muy poca cantidad. Es un campo de investigación activo, también en España. En el dibujo, una gota de muestra sobre la tira y el aparato que mide."
+      "t": "Electrodos recubiertos de una fina capa de arcilla retienen selectivamente contaminantes, metales o biomoléculas, y permiten detectarlos en muy poca cantidad. Es un campo de investigación activo, también en España. En la imagen, el sensor conectado al aparato que mide."
      },
      "en": {
       "n": "Clay-based sensors",
       "a": "Montmorillonite and other clays",
-      "t": "Electrodes coated with a thin clay layer selectively retain pollutants, metals or biomolecules, allowing them to be detected in very small amounts. It is an active research field, including in Spain. The drawing shows a drop of sample on the strip and the meter."
+      "t": "Electrodes coated with a thin clay layer selectively retain pollutants, metals or biomolecules, allowing them to be detected in very small amounts. It is an active research field, including in Spain. The image shows the sensor connected to the meter."
      }
     }
    ]
@@ -1186,13 +1186,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Apósitos hemostáticos",
       "a": "Caolín",
-      "t": "Algunas gasas para hemorragias graves están impregnadas de caolín. Al contacto con la sangre, la arcilla activa el factor XII, la proteína que pone en marcha la coagulación, y el coágulo se forma mucho antes. En la lupa se ven los glóbulos rojos atrapados.",
+      "t": "Algunas gasas para hemorragias graves están impregnadas de caolín. Al contacto con la sangre, la arcilla activa el factor XII, la proteína que pone en marcha la coagulación, y el coágulo se forma mucho antes. En el círculo se ven los glóbulos rojos atrapados.",
       "s": "Son el apósito de referencia en la atención a heridos de las fuerzas armadas de Estados Unidos."
      },
      "en": {
       "n": "Haemostatic dressings",
       "a": "Kaolin",
-      "t": "Some gauzes for severe bleeding are impregnated with kaolin. On contact with blood the clay activates factor XII, the protein that starts coagulation, and a clot forms much sooner. The magnifier shows trapped red blood cells.",
+      "t": "Some gauzes for severe bleeding are impregnated with kaolin. On contact with blood the clay activates factor XII, the protein that starts coagulation, and a clot forms much sooner. The circle shows trapped red blood cells.",
       "s": "They are the reference dressing for treating casualties in the US armed forces."
      }
     },
@@ -1218,13 +1218,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Biotintas para impresión 3D de tejidos",
       "a": "Laponita (hectorita sintética), montmorillonita y halloysita",
-      "t": "En la bioimpresión 3D se depositan capa a capa hidrogeles con células para fabricar andamios de tejido. Las nanoarcillas hacen que la tinta fluya al salir de la boquilla y conserve después su forma, la refuerzan y, en el caso del hueso, favorecen su formación. El dibujo muestra la boquilla de la impresora depositando la tinta.",
+      "t": "En la bioimpresión 3D se depositan capa a capa hidrogeles con células para fabricar andamios de tejido. Las nanoarcillas hacen que la tinta fluya al salir de la boquilla y conserve después su forma, la refuerzan y, en el caso del hueso, favorecen su formación. En la imagen, la boquilla de la impresora depositando la tinta.",
       "s": "La laponita forma en agua una estructura en «castillo de naipes» que le da su comportamiento de gel."
      },
      "en": {
       "n": "Bioinks for 3D tissue printing",
       "a": "Laponite (synthetic hectorite), montmorillonite and halloysite",
-      "t": "In 3D bioprinting, cell-laden hydrogels are deposited layer by layer to build tissue scaffolds. Nanoclays make the ink flow out of the nozzle and then keep its shape, reinforce it and, for bone, help it to form. The drawing shows the printer nozzle laying down the ink.",
+      "t": "In 3D bioprinting, cell-laden hydrogels are deposited layer by layer to build tissue scaffolds. Nanoclays make the ink flow out of the nozzle and then keep its shape, reinforce it and, for bone, help it to form. The image shows the printer nozzle laying down the ink.",
       "s": "In water, Laponite forms a \"house of cards\" structure that gives it its gel behaviour."
      }
     },
@@ -1249,13 +1249,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Nanotubos para liberar fármacos",
       "a": "Halloysita",
-      "t": "La halloysita es una arcilla que se enrolla formando nanotubos huecos. Su interior puede cargarse con fármacos, antisépticos o anticorrosivos que salen poco a poco por los extremos, lo que permite dosis más prolongadas y localizadas. En el dibujo, los puntos rojos son el fármaco dentro de los tubos.",
+      "t": "La halloysita es una arcilla que se enrolla formando nanotubos huecos. Su interior puede cargarse con fármacos, antisépticos o anticorrosivos que salen poco a poco por los extremos, lo que permite dosis más prolongadas y localizadas. En la imagen, los puntos son el fármaco que sale de los tubos.",
       "s": "Su cavidad interior mide unos 15 nanómetros, unas cinco mil veces menos que el grosor de un cabello."
      },
      "en": {
       "n": "Nanotubes for drug release",
       "a": "Halloysite",
-      "t": "Halloysite is a clay that rolls up into hollow nanotubes. Its interior can be loaded with drugs, antiseptics or anticorrosives that leave slowly through the ends, allowing longer and more localised doses. In the drawing, the red dots are the drug inside the tubes.",
+      "t": "Halloysite is a clay that rolls up into hollow nanotubes. Its interior can be loaded with drugs, antiseptics or anticorrosives that leave slowly through the ends, allowing longer and more localised doses. In the image, the dots are the drug coming out of the tubes.",
       "s": "Its inner cavity is about 15 nanometres across, some five thousand times less than the thickness of a hair."
      }
     },
@@ -1312,13 +1312,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Excipientes, cremas y geles",
       "a": "Talco, caolín, bentonita y hectorita",
-      "t": "Muchos comprimidos llevan minerales que ayudan a fabricarlos: el talco hace que el polvo fluya y no se pegue a las máquinas, y algunas arcillas sirven de relleno o ayudan a que la pastilla se deshaga. En agua, las esmectitas forman redes que espesan cremas, geles y suspensiones. La lupa muestra el interior de un comprimido.",
+      "t": "Muchos comprimidos llevan minerales que ayudan a fabricarlos: el talco hace que el polvo fluya y no se pegue a las máquinas, y algunas arcillas sirven de relleno o ayudan a que la pastilla se deshaga. En agua, las esmectitas forman redes que espesan cremas, geles y suspensiones. En el círculo, el interior de un comprimido.",
       "s": "Las arcillas también se estudian para liberar fármacos poco a poco, guardándolos entre sus láminas."
      },
      "en": {
       "n": "Excipients, creams and gels",
       "a": "Talc, kaolin, bentonite and hectorite",
-      "t": "Many tablets contain minerals that help to make them: talc makes the powder flow and stops it sticking to the machines, and some clays act as fillers or help the tablet break up. In water, smectites form networks that thicken creams, gels and suspensions. The magnifier shows the inside of a tablet.",
+      "t": "Many tablets contain minerals that help to make them: talc makes the powder flow and stops it sticking to the machines, and some clays act as fillers or help the tablet break up. In water, smectites form networks that thicken creams, gels and suspensions. The circle shows the inside of a tablet.",
       "s": "Clays are also studied for releasing drugs slowly by storing them between their layers."
      }
     },
@@ -1344,13 +1344,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Barros terapéuticos (peloides)",
       "a": "Arcillas mezcladas con agua mineromedicinal y maduradas",
-      "t": "En los balnearios se aplican barros calientes sobre la piel. Las arcillas retienen bien el calor y lo ceden poco a poco, lo que ayuda a relajar músculos y articulaciones. Su preparación y control son objeto de investigación científica. El dibujo muestra un baño de barro caliente.",
+      "t": "En los balnearios se aplican barros calientes sobre la piel. Las arcillas retienen bien el calor y lo ceden poco a poco, lo que ayuda a relajar músculos y articulaciones. Su preparación y control son objeto de investigación científica. En la imagen, un baño de barro caliente.",
       "s": "Los barros pueden «madurar» durante meses en contacto con el agua del manantial antes de usarse."
      },
      "en": {
       "n": "Therapeutic muds (peloids)",
       "a": "Clays mixed with mineral spring water and matured",
-      "t": "In spas, warm muds are applied to the skin. Clays hold heat well and release it slowly, which helps to relax muscles and joints. Their preparation and quality control are the subject of scientific research. The drawing shows a hot mud bath.",
+      "t": "In spas, warm muds are applied to the skin. Clays hold heat well and release it slowly, which helps to relax muscles and joints. Their preparation and quality control are the subject of scientific research. The image shows a hot mud bath.",
       "s": "Muds may \"mature\" for months in contact with the spring water before use."
      }
     },
@@ -1377,13 +1377,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Antidiarreicos",
       "a": "Esmectita (diosmectita), palygorskita y caolín",
-      "t": "Estas arcillas recubren la mucosa intestinal y retienen en su superficie agua, toxinas y algunos microorganismos. Por eso forman parte de medicamentos contra la diarrea que se toman en polvo disuelto en agua. El dibujo muestra la pared del intestino recubierta de arcilla, con los microorganismos (puntos verdes).",
+      "t": "Estas arcillas recubren la mucosa intestinal y retienen en su superficie agua, toxinas y algunos microorganismos. Por eso forman parte de medicamentos contra la diarrea que se toman en polvo disuelto en agua. En la imagen, la pared del intestino recubierta de arcilla, que retiene los microorganismos.",
       "s": "El uso medicinal de las arcillas es muy antiguo: ya lo recogen textos de Mesopotamia, Egipto y la Grecia clásica."
      },
      "en": {
       "n": "Antidiarrhoeals",
       "a": "Smectite (diosmectite), palygorskite and kaolin",
-      "t": "These clays coat the intestinal lining and hold water, toxins and some microorganisms on their surface. That is why they are found in antidiarrhoeal medicines taken as a powder dissolved in water. The drawing shows the intestinal wall coated with clay, with microorganisms (green dots).",
+      "t": "These clays coat the intestinal lining and hold water, toxins and some microorganisms on their surface. That is why they are found in antidiarrhoeal medicines taken as a powder dissolved in water. The image shows the intestinal wall coated with clay, which holds the microorganisms.",
       "s": "The medicinal use of clays is very old: it already appears in texts from Mesopotamia, Egypt and classical Greece."
      }
     },
@@ -1408,12 +1408,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Tratamiento de intoxicaciones",
       "a": "Bentonita y tierra de batán (fuller's earth)",
-      "t": "Tomadas por boca, la bentonita y la tierra de batán (fuller's earth) adsorben en el estómago e intestino algunos tóxicos y evitan que pasen a la sangre. Se han usado, por ejemplo, frente a la intoxicación por el herbicida paraquat. En los animales se usan para retener micotoxinas del pienso. En el dibujo, la arcilla retiene los tóxicos (puntos rojos) en el estómago."
+      "t": "Tomadas por boca, la bentonita y la tierra de batán (fuller's earth) adsorben en el estómago e intestino algunos tóxicos y evitan que pasen a la sangre. Se han usado, por ejemplo, frente a la intoxicación por el herbicida paraquat. En los animales se usan para retener micotoxinas del pienso. En la imagen, un sobre de arcilla vertido en un vaso de agua."
      },
      "en": {
       "n": "Treating poisoning",
       "a": "Bentonite and fuller's earth",
-      "t": "Taken by mouth, bentonite and fuller's earth adsorb certain poisons in the stomach and intestine and stop them reaching the blood. They have been used, for example, against poisoning by the herbicide paraquat. In animals they are used to retain mycotoxins from feed. In the drawing, the clay holds the poisons (red dots) in the stomach."
+      "t": "Taken by mouth, bentonite and fuller's earth adsorb certain poisons in the stomach and intestine and stop them reaching the blood. They have been used, for example, against poisoning by the herbicide paraquat. In animals they are used to retain mycotoxins from feed. The image shows a sachet of clay poured into a glass of water."
      }
     },
     {
@@ -1438,12 +1438,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Apósitos antibacterianos",
       "a": "Montmorillonita y caolinita",
-      "t": "Las arcillas pueden cargarse con plata, cobre, zinc o antisépticos que se liberan poco a poco. Se investiga su uso en apósitos, recubrimientos de material sanitario y envases para frenar el crecimiento de bacterias. En el dibujo, una tirita con partículas de plata."
+      "t": "Las arcillas pueden cargarse con plata, cobre, zinc o antisépticos que se liberan poco a poco. Se investiga su uso en apósitos, recubrimientos de material sanitario y envases para frenar el crecimiento de bacterias. En la imagen, una tirita sobre una herida."
      },
      "en": {
       "n": "Antibacterial dressings",
       "a": "Montmorillonite and kaolinite",
-      "t": "Clays can be loaded with silver, copper, zinc or antiseptics that are released slowly. Their use in dressings, coatings for medical equipment and packaging to curb bacterial growth is being researched. The drawing shows a plaster with silver particles."
+      "t": "Clays can be loaded with silver, copper, zinc or antiseptics that are released slowly. Their use in dressings, coatings for medical equipment and packaging to curb bacterial growth is being researched. The image shows a plaster over a wound."
      }
     },
     {
@@ -1467,12 +1467,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Análisis de coagulación",
       "a": "Caolín",
-      "t": "En los hospitales se mide cuánto tarda en coagular la sangre para vigilar tratamientos anticoagulantes o antes de una operación. En una de las pruebas más comunes, el tiempo de tromboplastina parcial activada (TTPa), se añade caolín como activador: su superficie pone en marcha la coagulación. El dibujo muestra tubos de sangre y el aparato que mide el tiempo de coagulación."
+      "t": "En los hospitales se mide cuánto tarda en coagular la sangre para vigilar tratamientos anticoagulantes o antes de una operación. En una de las pruebas más comunes, el tiempo de tromboplastina parcial activada (TTPa), se añade caolín como activador: su superficie pone en marcha la coagulación. En la imagen, tubos de sangre y el aparato que mide el tiempo de coagulación."
      },
      "en": {
       "n": "Clotting tests",
       "a": "Kaolin",
-      "t": "Hospitals measure how long blood takes to clot to monitor anticoagulant treatment or before surgery. In one of the most common tests, the activated partial thromboplastin time (aPTT), kaolin is added as an activator: its surface sets off clotting. The drawing shows blood tubes and the instrument that measures clotting time."
+      "t": "Hospitals measure how long blood takes to clot to monitor anticoagulant treatment or before surgery. In one of the most common tests, the activated partial thromboplastin time (aPTT), kaolin is added as an activator: its surface sets off clotting. The image shows blood tubes and the instrument that measures clotting time."
      }
     },
     {
@@ -1496,12 +1496,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Rhassoul",
       "a": "Estevensita (arcilla magnésica)",
-      "t": "El rhassoul o ghassoul es una arcilla del Atlas medio de Marruecos, rica en estevensita, que se usa desde hace siglos en los baños tradicionales para lavar el cabello y la piel sin jabón. Hoy se vende en todo el mundo como cosmético natural. Se prepara con agua en cuencos como el del dibujo."
+      "t": "El rhassoul o ghassoul es una arcilla del Atlas medio de Marruecos, rica en estevensita, que se usa desde hace siglos en los baños tradicionales para lavar el cabello y la piel sin jabón. Hoy se vende en todo el mundo como cosmético natural. Se prepara con agua en cuencos como el de la imagen."
      },
      "en": {
       "n": "Rhassoul",
       "a": "Stevensite (magnesium clay)",
-      "t": "Rhassoul or ghassoul is a clay from Morocco's Middle Atlas, rich in stevensite, used for centuries in traditional baths to wash hair and skin without soap. It is now sold worldwide as a natural cosmetic. It is prepared with water in bowls like the one in the drawing."
+      "t": "Rhassoul or ghassoul is a clay from Morocco's Middle Atlas, rich in stevensite, used for centuries in traditional baths to wash hair and skin without soap. It is now sold worldwide as a natural cosmetic. It is prepared with water in bowls like the one in the image."
      }
     },
     {
@@ -1603,13 +1603,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Piensos para ganadería",
       "a": "Bentonita y sepiolita",
-      "t": "Se añaden en pequeñas cantidades a los piensos para que los gránulos no se deshagan y porque retienen micotoxinas, sustancias tóxicas producidas por hongos en los cereales, lo que mejora la salud de los animales. Los piensos se guardan en silos como el del dibujo.",
+      "t": "Se añaden en pequeñas cantidades a los piensos para que los gránulos no se deshagan y porque retienen micotoxinas, sustancias tóxicas producidas por hongos en los cereales, lo que mejora la salud de los animales.",
       "s": "La bentonita y la sepiolita están autorizadas como aditivos para piensos en la Unión Europea."
      },
      "en": {
       "n": "Animal feed",
       "a": "Bentonite and sepiolite",
-      "t": "They are added in small amounts to feed so that the pellets do not crumble and because they bind mycotoxins, toxic substances produced by moulds in cereals, which improves animal health. Feed is stored in silos like the one in the drawing.",
+      "t": "They are added in small amounts to feed so that the pellets do not crumble and because they bind mycotoxins, toxic substances produced by moulds in cereals, which improves animal health.",
       "s": "Bentonite and sepiolite are authorised as feed additives in the European Union."
      }
     },
@@ -1654,12 +1654,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Cubiertas de escombreras mineras",
       "a": "Arcillas compactadas (illita, esmectita)",
-      "t": "Los residuos de algunas minas contienen sulfuros que, con el aire y la lluvia, generan aguas ácidas cargadas de metales. Una capa de arcilla compactada sobre la escombrera limita la entrada de oxígeno y de agua y evita ese drenaje ácido. Encima se pone tierra vegetal para que crezcan plantas. En la lupa, la franja marrón es la capa de arcilla."
+      "t": "Los residuos de algunas minas contienen sulfuros que, con el aire y la lluvia, generan aguas ácidas cargadas de metales. Una capa de arcilla compactada sobre la escombrera limita la entrada de oxígeno y de agua y evita ese drenaje ácido. Encima se pone tierra vegetal para que crezcan plantas. En la imagen, la escombrera cubierta por su capa de arcilla."
      },
      "en": {
       "n": "Covers for mine waste dumps",
       "a": "Compacted clays (illite, smectite)",
-      "t": "The waste from some mines contains sulphides that, with air and rain, generate acidic water laden with metals. A layer of compacted clay over the dump limits the entry of oxygen and water and prevents that acid drainage. Topsoil is placed on top so that plants can grow. In the magnifier, the brown band is the clay layer."
+      "t": "The waste from some mines contains sulphides that, with air and rain, generate acidic water laden with metals. A layer of compacted clay over the dump limits the entry of oxygen and water and prevents that acid drainage. Topsoil is placed on top so that plants can grow. The image shows the waste heap covered by its clay layer."
      }
     },
     {
@@ -1678,13 +1678,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Derrames de aceite y gasóleo",
       "a": "Sepiolita y palygorskita",
-      "t": "Los granulados de estas arcillas fibrosas absorben aceites, combustibles y otros líquidos derramados en talleres, carreteras e industrias, y facilitan su recogida. En el dibujo, granulado de arcilla alrededor de un bidón volcado.",
+      "t": "Los granulados de estas arcillas fibrosas absorben aceites, combustibles y otros líquidos derramados en talleres, carreteras e industrias, y facilitan su recogida. En la imagen, un operario echa granulado sobre una mancha de aceite delante del taller.",
       "s": "Sus partículas en forma de fibra tienen canales internos que actúan como diminutas esponjas."
      },
      "en": {
       "n": "Oil and diesel spills",
       "a": "Sepiolite and palygorskite",
-      "t": "Granules of these fibrous clays absorb oils, fuels and other liquids spilled in workshops, on roads and in industry, and make them easy to collect. In the drawing, clay granules around an overturned drum.",
+      "t": "Granules of these fibrous clays absorb oils, fuels and other liquids spilled in workshops, on roads and in industry, and make them easy to collect. In the image, a worker spreads granules on an oil spill in front of the workshop.",
       "s": "Their fibre-shaped particles have internal channels that act as tiny sponges."
      }
     },
@@ -1726,13 +1726,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Residuos radiactivos",
       "a": "Bentonita",
-      "t": "En los almacenamientos geológicos profundos, los contenedores de residuos de alta actividad se rodean de bentonita compactada. Al hidratarse, sella los huecos, frena el paso del agua y retiene los elementos radiactivos durante miles de años. El dibujo muestra un almacén subterráneo y, en la lupa, un contenedor rodeado de bentonita.",
+      "t": "En los almacenamientos geológicos profundos, los contenedores de residuos de alta actividad se rodean de bentonita compactada. Al hidratarse, sella los huecos, frena el paso del agua y retiene los elementos radiactivos durante miles de años. En la imagen, el almacén subterráneo, con los contenedores rodeados de bloques de bentonita.",
       "s": "Investigadores españoles, entre ellos socios de la SEA, llevan décadas estudiando el comportamiento de estas barreras de bentonita."
      },
      "en": {
       "n": "Radioactive waste",
       "a": "Bentonite",
-      "t": "In deep geological repositories, high-level waste canisters are surrounded by compacted bentonite. As it takes up water it seals the gaps, slows water flow and retains radioactive elements for thousands of years. The drawing shows an underground repository and, in the magnifier, a canister surrounded by bentonite.",
+      "t": "In deep geological repositories, high-level waste canisters are surrounded by compacted bentonite. As it takes up water it seals the gaps, slows water flow and retains radioactive elements for thousands of years. The image shows the underground repository, with the canisters surrounded by bentonite blocks.",
       "s": "Spanish researchers, including SEA members, have studied the behaviour of these bentonite barriers for decades."
      }
     },
@@ -1779,12 +1779,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Estabilización de suelos contaminados",
       "a": "Bentonita y otras arcillas",
-      "t": "En suelos contaminados por minería o industria, añadir arcilla inmoviliza metales pesados como el plomo, el cadmio o el zinc: quedan retenidos en las láminas y no pasan al agua ni a las plantas. Es más barato que retirar y tratar todo el suelo. En la lupa, los puntos oscuros son los metales retenidos en la arcilla."
+      "t": "En suelos contaminados por minería o industria, añadir arcilla inmoviliza metales pesados como el plomo, el cadmio o el zinc: quedan retenidos en las láminas y no pasan al agua ni a las plantas. Es más barato que retirar y tratar todo el suelo. En la imagen, la parcela vallada donde se mezcla arcilla con el suelo."
      },
      "en": {
       "n": "Stabilising contaminated soils",
       "a": "Bentonite and other clays",
-      "t": "In soils contaminated by mining or industry, adding clay immobilises heavy metals such as lead, cadmium and zinc: they are held on the platelets and do not pass into water or plants. It is cheaper than removing and treating all the soil. In the magnifier, the dark dots are metals held on the clay."
+      "t": "In soils contaminated by mining or industry, adding clay immobilises heavy metals such as lead, cadmium and zinc: they are held on the platelets and do not pass into water or plants. It is cheaper than removing and treating all the soil. The image shows the fenced plot where clay is mixed into the soil."
      }
     },
     {
@@ -1803,12 +1803,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Retención del cesio radiactivo",
       "a": "Illita y vermiculita",
-      "t": "El cesio radiactivo que se dispersó tras los accidentes de Chernóbil y Fukushima quedó atrapado sobre todo en las capas superiores del suelo. La illita y la vermiculita lo fijan con mucha fuerza en los bordes de sus láminas, de modo que apenas pasa a las plantas ni a las aguas subterráneas. Esto ayuda a planificar la descontaminación. En la lupa, los puntos amarillos son el cesio retenido entre las láminas."
+      "t": "El cesio radiactivo que se dispersó tras los accidentes de Chernóbil y Fukushima quedó atrapado sobre todo en las capas superiores del suelo. La illita y la vermiculita lo fijan con mucha fuerza en los bordes de sus láminas, de modo que apenas pasa a las plantas ni a las aguas subterráneas. Esto ayuda a planificar la descontaminación."
      },
      "en": {
       "n": "Retaining radioactive caesium",
       "a": "Illite and vermiculite",
-      "t": "The radioactive caesium dispersed after the Chernobyl and Fukushima accidents was trapped mainly in the upper layers of the soil. Illite and vermiculite bind it very strongly at the edges of their layers, so it hardly passes into plants or groundwater. This helps in planning decontamination. In the magnifier, the yellow dots are caesium held between the layers."
+      "t": "The radioactive caesium dispersed after the Chernobyl and Fukushima accidents was trapped mainly in the upper layers of the soil. Illite and vermiculite bind it very strongly at the edges of their layers, so it hardly passes into plants or groundwater. This helps in planning decontamination."
      }
     },
     {
@@ -1874,13 +1874,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Fitosanitarios de liberación controlada",
       "a": "Organoarcillas y arcillas fibrosas",
-      "t": "Si un herbicida o un plaguicida se fija en una arcilla modificada, se libera en el suelo poco a poco. Así actúa durante más tiempo, hace falta menos producto y se reduce su arrastre hacia los ríos y las aguas subterráneas. En el dibujo, los gránulos enterrados junto a los cultivos.",
+      "t": "Si un herbicida o un plaguicida se fija en una arcilla modificada, se libera en el suelo poco a poco. Así actúa durante más tiempo, hace falta menos producto y se reduce su arrastre hacia los ríos y las aguas subterráneas.",
       "s": "Grupos de investigación españoles, con socios de la SEA, han sido pioneros en estas formulaciones."
      },
      "en": {
       "n": "Controlled-release agrochemicals",
       "a": "Organoclays and fibrous clays",
-      "t": "If a herbicide or pesticide is bound to a modified clay, it is released into the soil gradually. It works for longer, less product is needed and less of it is washed into rivers and groundwater. In the drawing, the granules buried next to the crops.",
+      "t": "If a herbicide or pesticide is bound to a modified clay, it is released into the soil gradually. It works for longer, less product is needed and less of it is washed into rivers and groundwater.",
       "s": "Spanish research groups, including SEA members, have pioneered these formulations."
      }
     }
@@ -1957,13 +1957,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Arcillas en Marte",
       "a": "Esmectitas (saponita, nontronita, montmorillonita)",
-      "t": "Los vehículos que exploran Marte han encontrado arcillas en antiguos lagos y deltas. Como las arcillas se forman en presencia de agua, demuestran que el planeta fue húmedo y quizá habitable. El laboratorio a bordo del Curiosity identifica los minerales por difracción de rayos X, la misma técnica que puedes probar en esta web. El dibujo muestra un vehículo en Marte y, en el recuadro, una gráfica de difracción.",
+      "t": "Los vehículos que exploran Marte han encontrado arcillas en antiguos lagos y deltas. Como las arcillas se forman en presencia de agua, demuestran que el planeta fue húmedo y quizá habitable. El laboratorio a bordo del Curiosity identifica los minerales por difracción de rayos X, la misma técnica que puedes probar en esta web. En la imagen, un vehículo en Marte y, en el recuadro, una gráfica de difracción.",
       "s": "Las arcillas conservan bien la materia orgánica, por eso son un objetivo prioritario en la búsqueda de rastros de vida."
      },
      "en": {
       "n": "Clays on Mars",
       "a": "Smectites (saponite, nontronite, montmorillonite)",
-      "t": "The rovers exploring Mars have found clays in ancient lakes and deltas. Because clays form in the presence of water, they show that the planet was wet and perhaps habitable. The laboratory on board Curiosity identifies minerals by X-ray diffraction, the same technique you can try on this website. The drawing shows a rover on Mars and, in the box, a diffraction graph.",
+      "t": "The rovers exploring Mars have found clays in ancient lakes and deltas. Because clays form in the presence of water, they show that the planet was wet and perhaps habitable. The laboratory on board Curiosity identifies minerals by X-ray diffraction, the same technique you can try on this website. The image shows a rover on Mars and, in the box, a diffraction graph.",
       "s": "Clays preserve organic matter well, which makes them a priority target in the search for traces of life."
      }
     },
@@ -1989,13 +1989,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Arcillas en asteroides",
       "a": "Saponita y serpentina",
-      "t": "Las muestras que la sonda japonesa Hayabusa2 trajo del asteroide Ryugu en 2020 están formadas sobre todo por arcillas: una matriz de serpentina y saponita. Se formaron cuando el agua líquida alteró las rocas del asteroide del que procede Ryugu, en los primeros millones de años del sistema solar. Las muestras llegaron a la Tierra en una cápsula como la del dibujo.",
+      "t": "Las muestras que la sonda japonesa Hayabusa2 trajo del asteroide Ryugu en 2020 están formadas sobre todo por arcillas: una matriz de serpentina y saponita. Se formaron cuando el agua líquida alteró las rocas del asteroide del que procede Ryugu, en los primeros millones de años del sistema solar.",
       "s": "Las muestras del asteroide Bennu, traídas por la misión OSIRIS-REx, también son ricas en minerales de la arcilla."
      },
      "en": {
       "n": "Clays in asteroids",
       "a": "Saponite and serpentine",
-      "t": "The samples that the Japanese Hayabusa2 probe brought back from asteroid Ryugu in 2020 consist mainly of clays: a matrix of serpentine and saponite. They formed when liquid water altered the rocks of Ryugu's parent asteroid, in the first few million years of the Solar System. The samples reached Earth in a capsule like the one in the drawing.",
+      "t": "The samples that the Japanese Hayabusa2 probe brought back from asteroid Ryugu in 2020 consist mainly of clays: a matrix of serpentine and saponite. They formed when liquid water altered the rocks of Ryugu's parent asteroid, in the first few million years of the Solar System.",
       "s": "Samples from asteroid Bennu, brought back by the OSIRIS-REx mission, are also rich in clay minerals."
      }
     },
@@ -2020,13 +2020,13 @@ window.COTIDIANAS={
      "es": {
       "n": "El origen de la vida",
       "a": "Montmorillonita",
-      "t": "En el laboratorio, la montmorillonita cataliza la unión de nucleótidos y forma cadenas de ARN de hasta unos 50 eslabones, algo que en agua sola no ocurre. Por eso las arcillas son candidatas a haber participado en la química que precedió a la vida. Las bolitas de colores del dibujo representan esa cadena sobre las láminas.",
+      "t": "En el laboratorio, la montmorillonita cataliza la unión de nucleótidos y forma cadenas de ARN de hasta unos 50 eslabones, algo que en agua sola no ocurre. Por eso las arcillas son candidatas a haber participado en la química que precedió a la vida. En la imagen, la cadena de ARN sobre las láminas de arcilla.",
       "s": "La montmorillonita también acelera la formación de vesículas, precursoras de las membranas celulares."
      },
      "en": {
       "n": "The origin of life",
       "a": "Montmorillonite",
-      "t": "In the laboratory, montmorillonite catalyses the joining of nucleotides and forms RNA chains of up to about 50 units, something that does not happen in water alone. That is why clays are candidates for a role in the chemistry that preceded life. The coloured beads in the drawing represent that chain on the layers.",
+      "t": "In the laboratory, montmorillonite catalyses the joining of nucleotides and forms RNA chains of up to about 50 units, something that does not happen in water alone. That is why clays are candidates for a role in the chemistry that preceded life. The image shows the RNA chain on the clay layers.",
       "s": "Montmorillonite also speeds up the formation of vesicles, precursors of cell membranes."
      }
     },
@@ -2051,13 +2051,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Azul maya",
       "a": "Palygorskita con añil",
-      "t": "Los mayas calentaban palygorskita con añil y obtenían un azul intenso: las moléculas del colorante quedan protegidas dentro de los canales de la arcilla. Por eso ha resistido siglos de clima tropical en murales y esculturas. En la lupa se ven los canales de la arcilla.",
+      "t": "Los mayas calentaban palygorskita con añil y obtenían un azul intenso: las moléculas del colorante quedan protegidas dentro de los canales de la arcilla. Por eso ha resistido siglos de clima tropical en murales y esculturas. En el círculo se ven las fibras de la arcilla con el colorante.",
       "s": "Se considera uno de los primeros nanocompuestos de la historia."
      },
      "en": {
       "n": "Maya blue",
       "a": "Palygorskite with indigo",
-      "t": "The Maya heated palygorskite with indigo to obtain an intense blue: the dye molecules are protected inside the clay's channels. That is why it has survived centuries of tropical climate on murals and sculptures. The magnifier shows the clay's channels.",
+      "t": "The Maya heated palygorskite with indigo to obtain an intense blue: the dye molecules are protected inside the clay's channels. That is why it has survived centuries of tropical climate on murals and sculptures. The circle shows the clay fibres with the dye.",
       "s": "It is considered one of the first nanocomposites in history."
      }
     },
@@ -2085,13 +2085,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Archivos del clima del pasado",
       "a": "Caolinita, illita, clorita y esmectitas",
-      "t": "Qué arcillas se forman depende del clima: la caolinita abunda en climas cálidos y húmedos; la illita y la clorita, en climas fríos o secos. Analizando las arcillas de los sondeos de sedimentos marinos o lacustres capa a capa, se reconstruyen los cambios del clima de millones de años. El dibujo muestra un sondeo de sedimentos y la curva de los cambios del clima.",
+      "t": "Qué arcillas se forman depende del clima: la caolinita abunda en climas cálidos y húmedos; la illita y la clorita, en climas fríos o secos. Analizando las arcillas de los sondeos de sedimentos marinos o lacustres capa a capa, se reconstruyen los cambios del clima de millones de años. En la imagen, un testigo de sedimentos y la curva de los cambios del clima.",
       "s": "Por eso la difracción de rayos X de arcillas es una herramienta habitual en paleoclimatología."
      },
      "en": {
       "n": "Archives of past climate",
       "a": "Kaolinite, illite, chlorite and smectites",
-      "t": "Which clays form depends on climate: kaolinite is abundant in warm, humid climates; illite and chlorite in cold or dry ones. By analysing the clays in marine or lake sediment cores layer by layer, climate changes over millions of years can be reconstructed. The drawing shows a sediment core and the curve of climate change.",
+      "t": "Which clays form depends on climate: kaolinite is abundant in warm, humid climates; illite and chlorite in cold or dry ones. By analysing the clays in marine or lake sediment cores layer by layer, climate changes over millions of years can be reconstructed. The image shows a sediment core and the curve of climate change.",
       "s": "This is why X-ray diffraction of clays is a routine tool in palaeoclimatology."
      }
     },
@@ -2116,13 +2116,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Datar terremotos antiguos",
       "a": "Illita",
-      "t": "Cuando una falla se mueve, en la roca triturada crecen cristales nuevos de illita. Como la illita contiene potasio, su edad puede medirse con los métodos potasio-argón, lo que permite saber cuándo estuvo activa la falla, incluso hace cientos de millones de años. En el dibujo, la franja es la roca triturada de la falla y la lupa muestra la illita.",
+      "t": "Cuando una falla se mueve, en la roca triturada crecen cristales nuevos de illita. Como la illita contiene potasio, su edad puede medirse con los métodos potasio-argón, lo que permite saber cuándo estuvo activa la falla, incluso hace cientos de millones de años. En la imagen, la franja es la roca triturada de la falla y el círculo muestra la illita.",
       "s": "La difracción de rayos X distingue la illita formada en la falla de la que ya había en la roca."
      },
      "en": {
       "n": "Dating ancient earthquakes",
       "a": "Illite",
-      "t": "When a fault moves, new illite crystals grow in the crushed rock. Because illite contains potassium, its age can be measured with potassium-argon methods, revealing when the fault was active, even hundreds of millions of years ago. In the drawing, the band is the crushed fault rock and the magnifier shows the illite.",
+      "t": "When a fault moves, new illite crystals grow in the crushed rock. Because illite contains potassium, its age can be measured with potassium-argon methods, revealing when the fault was active, even hundreds of millions of years ago. In the image, the band is the crushed fault rock and the circle shows the illite.",
       "s": "X-ray diffraction distinguishes the illite formed in the fault from the illite already present in the rock."
      }
     },
@@ -2148,12 +2148,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Exploración de petróleo y gas",
       "a": "Esmectita, illita y clorita",
-      "t": "Al enterrarse y calentarse, la esmectita de los sedimentos se transforma poco a poco en illita. Midiendo esa transformación y la cristalinidad de la illita en las muestras de sondeo, los geólogos saben qué temperatura máxima alcanzaron las rocas y si pudieron generar petróleo o gas. El dibujo muestra muestras de sondeo, la transformación de esmectita en illita y un termómetro."
+      "t": "Al enterrarse y calentarse, la esmectita de los sedimentos se transforma poco a poco en illita. Midiendo esa transformación y la cristalinidad de la illita en las muestras de sondeo, los geólogos saben qué temperatura máxima alcanzaron las rocas y si pudieron generar petróleo o gas. En la imagen, testigos de sondeo y, al fondo, una torre de perforación."
      },
      "en": {
       "n": "Oil and gas exploration",
       "a": "Smectite, illite and chlorite",
-      "t": "When buried and heated, the smectite in sediments gradually turns into illite. By measuring that transformation and the crystallinity of the illite in borehole samples, geologists know the maximum temperature the rocks reached and whether they could have generated oil or gas. The drawing shows borehole samples, the smectite-to-illite change and a thermometer."
+      "t": "When buried and heated, the smectite in sediments gradually turns into illite. By measuring that transformation and the crystallinity of the illite in borehole samples, geologists know the maximum temperature the rocks reached and whether they could have generated oil or gas. The image shows borehole cores and, in the background, a drilling rig."
      }
     },
     {
@@ -2178,12 +2178,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Arqueometría de la cerámica",
       "a": "Illita, caolinita y otras arcillas",
-      "t": "Analizando los minerales de una vasija antigua se sabe de qué arcilla se hizo, y por tanto dónde se fabricó, y a qué temperatura se coció, porque cada mineral se transforma a una temperatura distinta. Así se reconstruyen las rutas comerciales del pasado, como el comercio de ánforas de aceite de la Bética con Roma. El dibujo muestra un ánfora y su gráfica de difracción de rayos X."
+      "t": "Analizando los minerales de una vasija antigua se sabe de qué arcilla se hizo, y por tanto dónde se fabricó, y a qué temperatura se coció, porque cada mineral se transforma a una temperatura distinta. Así se reconstruyen las rutas comerciales del pasado, como el comercio de ánforas de aceite de la Bética con Roma. En la imagen, un ánfora y su gráfica de difracción de rayos X."
      },
      "en": {
       "n": "Ceramic archaeometry",
       "a": "Illite, kaolinite and other clays",
-      "t": "Analysing the minerals in an ancient vessel reveals which clay it was made from, and therefore where it was produced, and at what temperature it was fired, because each mineral transforms at a different temperature. This is how past trade routes are reconstructed, such as the trade in olive-oil amphorae from Baetica to Rome. The drawing shows an amphora and its X-ray diffraction graph."
+      "t": "Analysing the minerals in an ancient vessel reveals which clay it was made from, and therefore where it was produced, and at what temperature it was fired, because each mineral transforms at a different temperature. This is how past trade routes are reconstructed, such as the trade in olive-oil amphorae from Baetica to Rome. The image shows an amphora and its X-ray diffraction graph."
      }
     },
     {
@@ -2208,12 +2208,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Restauración de monumentos",
       "a": "Sepiolita y bentonita",
-      "t": "Las sales que cristalizan dentro de la piedra la van deshaciendo. Los restauradores aplican sobre el muro un apósito de sepiolita o bentonita con agua: al secarse, la arcilla absorbe la humedad y arrastra las sales fuera de la piedra. Se ha usado en catedrales y monumentos españoles. En el dibujo, el recuadro blanco es el apósito y los puntos blancos, las sales."
+      "t": "Las sales que cristalizan dentro de la piedra la van deshaciendo. Los restauradores aplican sobre el muro un apósito de sepiolita o bentonita con agua: al secarse, la arcilla absorbe la humedad y arrastra las sales fuera de la piedra. Se ha usado en catedrales y monumentos españoles. En la imagen, el apósito sobre el muro y, al lado, las sales blancas."
      },
      "en": {
       "n": "Monument conservation",
       "a": "Sepiolite and bentonite",
-      "t": "Salts crystallising inside stone gradually break it apart. Conservators apply a poultice of sepiolite or bentonite with water to the wall: as it dries, the clay absorbs the moisture and draws the salts out of the stone. It has been used on Spanish cathedrals and monuments. In the drawing, the white patch is the poultice and the white dots are salts."
+      "t": "Salts crystallising inside stone gradually break it apart. Conservators apply a poultice of sepiolite or bentonite with water to the wall: as it dries, the clay absorbs the moisture and draws the salts out of the stone. It has been used on Spanish cathedrals and monuments. The image shows the poultice on the wall and, next to it, the white salts."
      }
     },
     {
@@ -2392,13 +2392,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Aislantes ligeros",
       "a": "Arcilla expandida y vermiculita",
-      "t": "Algunas arcillas, cocidas muy deprisa, se hinchan por los gases que se liberan dentro y forman bolitas huecas, ligeras y aislantes. Se usan en rellenos, hormigones ligeros, cubiertas y jardineras. La lupa muestra esas bolitas, que se usan en la cubierta del edificio.",
+      "t": "Algunas arcillas, cocidas muy deprisa, se hinchan por los gases que se liberan dentro y forman bolitas huecas, ligeras y aislantes. Se usan en rellenos, hormigones ligeros, cubiertas y jardineras. En la imagen, esas bolitas bajo el suelo de la casa.",
       "s": "Una bolita de arcilla expandida flota en el agua."
      },
      "en": {
       "n": "Lightweight insulation",
       "a": "Expanded clay and vermiculite",
-      "t": "Some clays, fired very quickly, swell with the gases released inside and form hollow, light, insulating pellets. They are used for fills, lightweight concrete, roofs and planters. The magnifier shows those beads, used on the building's roof.",
+      "t": "Some clays, fired very quickly, swell with the gases released inside and form hollow, light, insulating pellets. They are used for fills, lightweight concrete, roofs and planters. The image shows those beads under the floor of the house.",
       "s": "A pellet of expanded clay floats on water."
      }
     },
@@ -2417,12 +2417,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Adoquines de klinker",
       "a": "Arcillas comunes cocidas a alta temperatura",
-      "t": "El klinker es arcilla cocida por encima de 1100 °C hasta que casi se vitrifica. Resulta muy duro, apenas absorbe agua y resiste el tráfico, las heladas y la sal de deshielo, por eso se usa en aceras, plazas y calles peatonales. En el dibujo, la plaza delante del edificio."
+      "t": "El klinker es arcilla cocida por encima de 1100 °C hasta que casi se vitrifica. Resulta muy duro, apenas absorbe agua y resiste el tráfico, las heladas y la sal de deshielo, por eso se usa en aceras, plazas y calles peatonales. En la imagen, la acera delante de los edificios."
      },
      "en": {
       "n": "Clinker pavers",
       "a": "Common clays fired at high temperature",
-      "t": "Clinker is clay fired above 1,100 °C until it is almost vitrified. It is very hard, hardly absorbs water and withstands traffic, frost and de-icing salt, so it is used for pavements, squares and pedestrian streets. In the drawing, the square in front of the building."
+      "t": "Clinker is clay fired above 1,100 °C until it is almost vitrified. It is very hard, hardly absorbs water and withstands traffic, frost and de-icing salt, so it is used for pavements, squares and pedestrian streets. In the image, the pavement in front of the buildings."
      }
     },
     {
@@ -2441,13 +2441,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Cemento y hormigón",
       "a": "Arcillas (con caliza); arcillas calcinadas",
-      "t": "El cemento se fabrica cociendo caliza con arcilla, que aporta el silicio y el aluminio. Hoy se desarrollan cementos que sustituyen parte del clínker por arcilla caolinítica calcinada, con hasta un 40 % menos de emisiones de CO₂. Con cemento y hormigón se levantan edificios como el del dibujo.",
+      "t": "El cemento se fabrica cociendo caliza con arcilla, que aporta el silicio y el aluminio. Hoy se desarrollan cementos que sustituyen parte del clínker por arcilla caolinítica calcinada, con hasta un 40 % menos de emisiones de CO₂. Con cemento y hormigón se levantan edificios como el de la imagen.",
       "s": "La arcilla calcinada se comporta como las cenizas volcánicas que usaban los romanos para su hormigón."
      },
      "en": {
       "n": "Cement and concrete",
       "a": "Clays (with limestone); calcined clays",
-      "t": "Cement is made by firing limestone with clay, which provides silicon and aluminium. New cements replace part of the clinker with calcined kaolinitic clay, cutting CO₂ emissions by up to 40 %. Cement and concrete are used to build blocks like the one in the drawing.",
+      "t": "Cement is made by firing limestone with clay, which provides silicon and aluminium. New cements replace part of the clinker with calcined kaolinitic clay, cutting CO₂ emissions by up to 40 %. Cement and concrete are used to build blocks like the one in the image.",
       "s": "Calcined clay behaves like the volcanic ash the Romans used in their concrete."
      }
     },
@@ -2467,12 +2467,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Fachadas de gres porcelánico",
       "a": "Caolín, arcillas plásticas y feldespato",
-      "t": "El gres porcelánico se cuece a unos 1200 °C y queda casi sin poros: no absorbe agua, aguanta las heladas y no se mancha. Se usa en suelos, encimeras y en fachadas ventiladas, donde las placas se cuelgan de una estructura metálica separada del muro, y la cámara de aire aísla el edificio. En el dibujo, el edificio del fondo tiene una fachada así."
+      "t": "El gres porcelánico se cuece a unos 1200 °C y queda casi sin poros: no absorbe agua, aguanta las heladas y no se mancha. Se usa en suelos, encimeras y en fachadas ventiladas, donde las placas se cuelgan de una estructura metálica separada del muro, y la cámara de aire aísla el edificio. En la imagen, el edificio central tiene una fachada así."
      },
      "en": {
       "n": "Porcelain stoneware façades",
       "a": "Kaolin, plastic clays and feldspar",
-      "t": "Porcelain stoneware is fired at about 1,200 °C and ends up almost pore-free: it does not absorb water, withstands frost and does not stain. It is used for floors, worktops and ventilated façades, where the slabs hang from a metal frame set apart from the wall, and the air gap insulates the building. In the drawing, the building in the background has such a façade."
+      "t": "Porcelain stoneware is fired at about 1,200 °C and ends up almost pore-free: it does not absorb water, withstands frost and does not stain. It is used for floors, worktops and ventilated façades, where the slabs hang from a metal frame set apart from the wall, and the air gap insulates the building. In the image, the central building has such a façade."
      }
     },
     {
@@ -2490,13 +2490,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Pantallas de cimentación",
       "a": "Bentonita",
-      "t": "Para construir sótanos y aparcamientos junto a otros edificios se excavan zanjas profundas llenas de lodo de bentonita, que sostiene las paredes mientras se excava. Después el lodo se sustituye por hormigón, de abajo arriba, y queda un muro enterrado. El dibujo muestra la zanja y la máquina que la excava.",
+      "t": "Para construir sótanos y aparcamientos junto a otros edificios se excavan zanjas profundas llenas de lodo de bentonita, que sostiene las paredes mientras se excava. Después el lodo se sustituye por hormigón, de abajo arriba, y queda un muro enterrado. En la imagen, la pantalla junto al sótano y la máquina que excava la zanja.",
       "s": "El lodo se recicla: se desarena y se vuelve a usar en el siguiente panel."
      },
      "en": {
       "n": "Diaphragm walls",
       "a": "Bentonite",
-      "t": "To build basements and car parks next to other buildings, deep trenches are dug and filled with bentonite slurry, which supports the walls during excavation. The slurry is then replaced by concrete from the bottom up, leaving a buried wall. The drawing shows the trench and the machine digging it.",
+      "t": "To build basements and car parks next to other buildings, deep trenches are dug and filled with bentonite slurry, which supports the walls during excavation. The slurry is then replaced by concrete from the bottom up, leaving a buried wall. The image shows the wall next to the basement and the machine digging the trench.",
       "s": "The slurry is recycled: it is desanded and reused in the next panel."
      }
     },
@@ -2517,12 +2517,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Presas con núcleo de arcilla",
       "a": "Arcillas compactadas",
-      "t": "Muchas presas de tierra y de escollera tienen en el centro un núcleo de arcilla compactada, casi impermeable, protegido por capas de grava y roca. El núcleo impide que el agua del embalse atraviese la presa. En España hay decenas de presas de este tipo. En la lupa, el núcleo de arcilla aparece en marrón."
+      "t": "Muchas presas de tierra y de escollera tienen en el centro un núcleo de arcilla compactada, casi impermeable, protegido por capas de grava y roca. El núcleo impide que el agua del embalse atraviese la presa. En España hay decenas de presas de este tipo. En la imagen, la presa del fondo, con su núcleo de arcilla."
      },
      "en": {
       "n": "Dams with a clay core",
       "a": "Compacted clays",
-      "t": "Many earth and rockfill dams have at their centre a core of compacted, almost impermeable clay, protected by layers of gravel and rock. The core stops the reservoir water passing through the dam. Spain has dozens of dams of this kind. In the magnifier, the clay core is shown in brown."
+      "t": "Many earth and rockfill dams have at their centre a core of compacted, almost impermeable clay, protected by layers of gravel and rock. The core stops the reservoir water passing through the dam. Spain has dozens of dams of this kind. The image shows the dam in the background, with its clay core."
      }
     },
     {
@@ -2540,12 +2540,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Balsas, canales y estanques",
       "a": "Bentonita",
-      "t": "Una capa de bentonita compactada o de láminas que la contienen (geocompuestos de bentonita) impermeabiliza el fondo de balsas de riego, canales, depósitos y lagos artificiales: al mojarse se hincha y cierra los poros del terreno. La lupa muestra una balsa impermeabilizada."
+      "t": "Una capa de bentonita compactada o de láminas que la contienen (geocompuestos de bentonita) impermeabiliza el fondo de balsas de riego, canales, depósitos y lagos artificiales: al mojarse se hincha y cierra los poros del terreno. En la imagen, la balsa del fondo."
      },
      "en": {
       "n": "Ponds, canals and reservoirs",
       "a": "Bentonite",
-      "t": "A layer of compacted bentonite, or of sheets containing it (geosynthetic clay liners), waterproofs the bottom of irrigation ponds, canals, tanks and artificial lakes: when wet it swells and closes the pores in the ground. The magnifier shows a lined pond."
+      "t": "A layer of compacted bentonite, or of sheets containing it (geosynthetic clay liners), waterproofs the bottom of irrigation ponds, canals, tanks and artificial lakes: when wet it swells and closes the pores in the ground. The image shows the pond in the background."
      }
     },
     {
@@ -2563,12 +2563,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Tuberías de gres para saneamiento",
       "a": "Arcillas cerámicas vitrificadas",
-      "t": "Los tubos de gres se fabrican con arcilla cocida a alta temperatura y vidriada por dentro. Resisten como pocos materiales los ácidos y la abrasión de las aguas residuales, y duran más de cien años. Muchas ciudades europeas aún usan redes de alcantarillado de gres del siglo XIX. En el dibujo, la tubería pasa bajo la calle."
+      "t": "Los tubos de gres se fabrican con arcilla cocida a alta temperatura y vidriada por dentro. Resisten como pocos materiales los ácidos y la abrasión de las aguas residuales, y duran más de cien años. Muchas ciudades europeas aún usan redes de alcantarillado de gres del siglo XIX. En la imagen, la tubería pasa bajo la calle."
      },
      "en": {
       "n": "Vitrified clay sewer pipes",
       "a": "Vitrified ceramic clays",
-      "t": "Vitrified clay pipes are made from clay fired at high temperature and glazed on the inside. Few materials resist acids and sewage abrasion as well, and they last more than a hundred years. Many European cities still use 19th-century vitrified clay sewers. In the drawing, the pipe runs under the street."
+      "t": "Vitrified clay pipes are made from clay fired at high temperature and glazed on the inside. Few materials resist acids and sewage abrasion as well, and they last more than a hundred years. Many European cities still use 19th-century vitrified clay sewers. In the image, the pipe runs under the street."
      }
     },
     {
@@ -2586,13 +2586,13 @@ window.COTIDIANAS={
      "es": {
       "n": "Tuneladoras de lodo",
       "a": "Bentonita",
-      "t": "Las tuneladoras de escudo de lodo mantienen frente a la rueda de corte una cámara llena de bentonita a presión. El lodo sostiene el frente de excavación en suelos blandos o bajo el nivel freático y transporta el terreno excavado por tubería hasta la superficie. El dibujo muestra una tuneladora excavando bajo la calle.",
+      "t": "Las tuneladoras de escudo de lodo mantienen frente a la rueda de corte una cámara llena de bentonita a presión. El lodo sostiene el frente de excavación en suelos blandos o bajo el nivel freático y transporta el terreno excavado por tubería hasta la superficie. En la imagen, la rueda de corte de la tuneladora bajo la calle.",
       "s": "Así se excavan túneles de metro y ferrocarril bajo ciudades y ríos sin provocar hundimientos."
      },
      "en": {
       "n": "Slurry tunnel boring machines",
       "a": "Bentonite",
-      "t": "Slurry-shield tunnel boring machines keep a chamber of pressurised bentonite in front of the cutting wheel. The slurry supports the excavation face in soft ground or below the water table and carries the excavated soil by pipe to the surface. The drawing shows a tunnel boring machine digging under the street.",
+      "t": "Slurry-shield tunnel boring machines keep a chamber of pressurised bentonite in front of the cutting wheel. The slurry supports the excavation face in soft ground or below the water table and carries the excavated soil by pipe to the surface. The image shows the cutting wheel of the tunnel boring machine under the street.",
       "s": "This is how metro and railway tunnels are dug under cities and rivers without causing subsidence."
      }
     },
@@ -2612,12 +2612,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Construcción con tierra",
       "a": "Arcilla mezclada con arena y paja",
-      "t": "El adobe, el tapial y los revocos de barro son arcilla mezclada con arena, grava o paja. La arcilla actúa como aglomerante. Buena parte de la humanidad vive en casas de tierra, que regulan la humedad y la temperatura interior, y hoy vuelven a usarse en arquitectura sostenible. La lupa muestra una casa de adobe."
+      "t": "El adobe, el tapial y los revocos de barro son arcilla mezclada con arena, grava o paja. La arcilla actúa como aglomerante. Buena parte de la humanidad vive en casas de tierra, que regulan la humedad y la temperatura interior, y hoy vuelven a usarse en arquitectura sostenible. En la imagen, la casa de adobe del fondo."
      },
      "en": {
       "n": "Earth building",
       "a": "Clay mixed with sand and straw",
-      "t": "Adobe, rammed earth and earth plasters are clay mixed with sand, gravel or straw. The clay acts as the binder. Much of humanity lives in earth houses, which regulate indoor humidity and temperature, and they are now used again in sustainable architecture. The magnifier shows an adobe house."
+      "t": "Adobe, rammed earth and earth plasters are clay mixed with sand, gravel or straw. The clay acts as the binder. Much of humanity lives in earth houses, which regulate indoor humidity and temperature, and they are now used again in sustainable architecture. The image shows the adobe house in the background."
      }
     },
     {
@@ -2635,12 +2635,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Perforación horizontal dirigida",
       "a": "Bentonita",
-      "t": "Para pasar tuberías y cables bajo carreteras, vías de tren o ríos sin abrir zanjas, se perfora un túnel curvo guiado desde la superficie. Un lodo de bentonita lubrica la perforación, sostiene las paredes y saca los detritos; después se tira de la tubería a través del túnel. La lupa muestra el túnel curvo bajo la superficie."
+      "t": "Para pasar tuberías y cables bajo carreteras, vías de tren o ríos sin abrir zanjas, se perfora un túnel curvo guiado desde la superficie. Un lodo de bentonita lubrica la perforación, sostiene las paredes y saca los detritos; después se tira de la tubería a través del túnel. En la imagen, el túnel curvo bajo la calzada y la máquina que lo perfora."
      },
      "en": {
       "n": "Horizontal directional drilling",
       "a": "Bentonite",
-      "t": "To run pipes and cables under roads, railways or rivers without digging trenches, a curved tunnel is drilled and steered from the surface. A bentonite mud lubricates the bore, supports the walls and carries out the cuttings; the pipe is then pulled back through the tunnel. The magnifier shows the curved tunnel beneath the surface."
+      "t": "To run pipes and cables under roads, railways or rivers without digging trenches, a curved tunnel is drilled and steered from the surface. A bentonite mud lubricates the bore, supports the walls and carries out the cuttings; the pipe is then pulled back through the tunnel. The image shows the curved tunnel under the road and the machine drilling it."
      }
     }
    ]
