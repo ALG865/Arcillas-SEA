@@ -92,12 +92,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Cementación de pozos",
       "a": "Bentonita y palygorskita",
-      "t": "Cuando se termina un tramo de pozo, se baja una tubería de acero y se rellena con cemento el hueco entre la tubería y la roca. La bentonita aligera esa lechada de cemento y evita que pierda agua antes de fraguar. Así el pozo queda sellado y los acuíferos que atraviesa no se mezclan con el gas o el petróleo. En la imagen, el pozo de la izquierda."
+      "t": "Cuando se termina un tramo de pozo, se baja una tubería de acero y se rellena con cemento el hueco entre la tubería y la roca. La bentonita aligera esa lechada de cemento y evita que pierda agua antes de fraguar. Así el pozo queda sellado y los acuíferos que atraviesa no se mezclan con el gas o el petróleo. En la imagen, el pozo de la izquierda, con la tubería y su anillo de cemento."
      },
      "en": {
       "n": "Well cementing",
       "a": "Bentonite and palygorskite",
-      "t": "When a section of a well is finished, steel casing is lowered and the gap between casing and rock is filled with cement. Bentonite lightens that cement slurry and stops it losing water before it sets. The well is thus sealed and the aquifers it crosses do not mix with the gas or oil. The image shows it in the well on the left."
+      "t": "When a section of a well is finished, steel casing is lowered and the gap between casing and rock is filled with cement. Bentonite lightens that cement slurry and stops it losing water before it sets. The well is thus sealed and the aquifers it crosses do not mix with the gas or oil. The image shows the well on the left, with its casing and cement ring."
      }
     },
     {
@@ -235,12 +235,12 @@ window.COTIDIANAS={
      "es": {
       "n": "Sellado de pozos abandonados",
       "a": "Bentonita",
-      "t": "Cuando un pozo deja de usarse, se rellena con tapones de cemento y de bentonita. La bentonita, en forma de pastillas o granulado, se hincha al mojarse y cierra el pozo de forma hermética, de modo que no comunique acuíferos ni deje escapar gas a la superficie. En la imagen, el pozo corto de la derecha, ya sellado."
+      "t": "Cuando un pozo deja de usarse, se rellena con tapones de cemento y de bentonita. La bentonita, en forma de pastillas o granulado, se hincha al mojarse y cierra el pozo de forma hermética, de modo que no comunique acuíferos ni deje escapar gas a la superficie. En la imagen, el pozo corto de la derecha, con tapones alternos de cemento (gris) y bentonita (marrón)."
      },
      "en": {
       "n": "Plugging abandoned wells",
       "a": "Bentonite",
-      "t": "When a well is no longer used, it is filled with plugs of cement and bentonite. The bentonite, as pellets or granules, swells when wet and seals the well tightly, so that it does not connect aquifers or let gas escape to the surface. The image shows the short, sealed well on the right."
+      "t": "When a well is no longer used, it is filled with plugs of cement and bentonite. The bentonite, as pellets or granules, swells when wet and seals the well tightly, so that it does not connect aquifers or let gas escape to the surface. The image shows the short well on the right, with alternating cement (grey) and bentonite (brown) plugs."
      }
     },
     {
