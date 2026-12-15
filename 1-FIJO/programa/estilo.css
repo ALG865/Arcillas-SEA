@@ -765,3 +765,5 @@ h1[tabindex="-1"]:focus{outline:none}
 .cot-foto .cot-num .bo{vector-effect:non-scaling-stroke;stroke-width:1.6}
 .cot-foto .cot-num.activo line.h{stroke:#fff}
 .cot-lienzo.sel .cot-foto .cot-obj{filter:none}
+
+.prod-sin{color:var(--tinta2);font-style:italic;margin:.3rem 0 .8rem}
