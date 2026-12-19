@@ -169,3 +169,6 @@ Cada mes, el servidor revisa todos los enlaces de la web. Si alguno falla **dos 
 - En `SUBIR-AL-SERVIDOR.zip`, todo dentro de la carpeta `2-ACTUALIZABLE/`; nada fuera de ella.
 - Fechas siempre en formato AAAA-MM-DD.
 - Revisa que `SUBIR-AL-SERVIDOR.zip` lleva todos los archivos nuevos y modificados, cada uno en su carpeta, y que `web-SEA-para-Claude.zip` lleva los textos actualizados.
+
+## GitHub Pages (desde el 19/12/2026)
+La web oficial está en https://sea-arcillas.es (SiteGround, Beppe). La rama gh-pages solo contiene una redirección a sea-arcillas.es: NO volver a publicar en gh-pages. El repositorio sigue siendo la copia de trabajo y de seguridad; los cambios se entregan en zips a Beppe.

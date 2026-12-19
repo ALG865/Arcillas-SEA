@@ -48,4 +48,3 @@ jobs:
             git commit -m "Imágenes de microscopio de «Images of Clay»"
             git pull --rebase origin main && git push origin HEAD:main
           fi
-          git fetch -q origin main && git push --force origin origin/main:gh-pages
