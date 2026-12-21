@@ -172,3 +172,8 @@ Cada mes, el servidor revisa todos los enlaces de la web. Si alguno falla **dos 
 
 ## GitHub Pages (desde el 19/12/2026)
 La web oficial está en https://sea-arcillas.es (SiteGround, Beppe). La rama gh-pages solo contiene una redirección a sea-arcillas.es: NO volver a publicar en gh-pages. El repositorio sigue siendo la copia de trabajo y de seguridad; los cambios se entregan en zips a Beppe.
+
+## Actualizaciones para el servidor (desde el 21/12/2026)
+- Las direcciones del repositorio ya son https://sea-arcillas.es/ (canónica, sitemap, robots): no hace falta sustituir nada al empaquetar.
+- Las páginas de es/ y en/ NO llevan número de versión: al abrirse leen index.html y cargan sus scripts y su hoja de estilos con la versión vigente. Tras subir la versión y ejecutar tools/paginas.py solo cambian las páginas cuyo texto cambia (y sitemap.xml).
+- Entrega a Beppe: un zip «web-SEA-actualizacion-AAAA-MM-DD.zip» con la carpeta web-SEA/ y SOLO los ficheros nuevos o modificados (sin tools/, .github/, README.md, INSTRUCCIONES), para subir por FTP sobrescribiendo. Siempre incluye index.html y sw.js.

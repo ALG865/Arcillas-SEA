@@ -6,7 +6,9 @@ al abrirla, la web completa se carga en esa sección (window.SEA_RUTA, window.SE
 
 Uso (desde la carpeta de la web, con Playwright instalado):
     python3 tools/paginas.py
-Volver a ejecutarlo después de cambiar textos o de subir la versión (lee los <script> de index.html).
+Volver a ejecutarlo después de cambiar textos. Las páginas no llevan el número de versión: al abrirse leen
+index.html y cargan sus <script> (con la versión vigente). Así, al subir la versión solo cambian las páginas
+cuyo texto ha cambiado.
 """
 import functools, html, http.server, json, os, re, shutil, sys, threading, datetime
 from playwright.sync_api import sync_playwright
@@ -15,8 +17,11 @@ RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 os.chdir(RAIZ)
 BASE = re.search(r'<link rel="canonical" href="([^"]+)"', open('index.html', encoding='utf-8').read()).group(1)
 IDX = open('index.html', encoding='utf-8').read()
-SCRIPTS = '\n'.join(re.findall(r'<script[^>]*\bsrc="[^"]+"[^>]*></script>', IDX))
-CSS = re.search(r'<link rel="stylesheet" href="([^"]+)">', IDX).group(1)
+SCRIPTS = ('<script>(function(){var d=document;fetch("index.html",{cache:"no-cache"}).then(function(r){return r.text();}).then(function(t){'
+           'var x=new DOMParser().parseFromString(t,"text/html"),c=x.querySelector(\'link[rel="stylesheet"]\'),l=d.querySelector(\'link[rel="stylesheet"]\');'
+           'if(c&&l)l.setAttribute("href",c.getAttribute("href"));'
+           'x.querySelectorAll("script[src]").forEach(function(s){var e=d.createElement("script");for(var i=0;i<s.attributes.length;i++)e.setAttribute(s.attributes[i].name,s.attributes[i].value);e.async=s.hasAttribute("async");d.body.appendChild(e);});});})();</script>')
+CSS = re.search(r'<link rel="stylesheet" href="([^"]+)">', IDX).group(1).split('?')[0]
 NOMBRE = {'es': 'Sociedad Española de Arcillas', 'en': 'Spanish Clay Society'}
 MAPA = {'es': 'Secciones de la web', 'en': 'Sections of the website'}
 

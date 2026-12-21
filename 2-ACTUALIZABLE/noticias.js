@@ -16,6 +16,25 @@ window.NOTICIAS=[
 "img": ""
 },
 {
+"tipo": "convocatoria",
+"fecha": "2026-12-20",
+"plazo": "2027-02-28",
+"id": "2026-12-20-ayudas-clay-2027",
+"es": {
+"n": "Ayudas de la SEA para asistir a CLAY 2027",
+"t": "La SEA convoca varias ayudas de 500 € para que jóvenes socios presenten una comunicación oral o un póster en CLAY 2027 (Madrid, 20–26 de junio de 2027). Plazo: hasta el 28 de febrero de 2027.",
+"l": "Pueden solicitarlas estudiantes de grado, máster o doctorado, y quienes se hayan doctorado menos de dos años antes del fin del plazo, con al menos un año como socios de la SEA, que sean autores presentadores de una comunicación en CLAY 2027 y no dispongan de otra financiación para asistir.\n\nSe envían los datos personales, un currículum abreviado, el justificante de la condición de investigador joven y una declaración firmada de que no se dispone de otra financiación, por correo electrónico a la tesorera de la SEA, María José Bentabol (bentabol@uma.es), con copia a la secretaría (secretaria@sea-arcillas.es)."
+},
+"en": {
+"n": "SEA grants to attend CLAY 2027",
+"t": "The SEA offers several €500 grants for young members to give an oral or poster presentation at CLAY 2027 (Madrid, 20–26 June 2027). Deadline: 28 February 2027.",
+"l": "Open to bachelor’s, master’s and PhD students, and to researchers who obtained their PhD less than two years before the deadline, who have been SEA members for at least one year, are presenting authors at CLAY 2027 and have no other funding to attend.\n\nApplicants send their personal details, a short CV, proof of early-career status and a signed declaration that they have no other funding, by e-mail to the SEA treasurer, María José Bentabol (bentabol@uma.es), copying the secretary (secretaria@sea-arcillas.es)."
+},
+"url": "#premios",
+"img": "",
+"doc": "2-ACTUALIZABLE/documentos/Ayudas-SEA-CLAY-2027.pdf"
+},
+{
 "tipo": "noticia",
 "fecha": "2026-07-02",
 "plazo": "",

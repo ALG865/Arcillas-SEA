@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alg865.github.io/Arcillas-SEA/sitemap.xml
+Sitemap: https://sea-arcillas.es/sitemap.xml

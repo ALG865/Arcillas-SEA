@@ -1174,12 +1174,14 @@ function ir(){
   var md=document.querySelector('meta[name="description"]'), ent=$(".entrada",main);
   if(md){ var dtxt=(id!=="inicio"&&ent)?ent.textContent:(lang==="es"?"Sociedad Española de Arcillas (SEA): el mundo de las arcillas para todos, y la sociedad científica que las estudia en España.":"Spanish Clay Society (SEA): the world of clays for everyone, and the scientific society that studies them in Spain."); md.setAttribute("content",dtxt.length>160?dtxt.slice(0,157).replace(/\s+\S*$/,"")+"…":dtxt); }
 }
-document.addEventListener("DOMContentLoaded",function(){
+function arrancar(){
   /* Referencias: al final de cada página se añaden las obras de REFERENCIAS citadas en ella */
   Object.keys(P).forEach(function(k){ var f=P[k]; P[k]=function(){ var r=f.apply(this,arguments); try{ ponerRefs(); }catch(e){} return r; }; });
   main=$("main"); cabecera(); pie(); window.addEventListener("hashchange",ir); window.addEventListener("hashchange",function(){ window.seaContar(); }); ir();
   Promise.all([cargaGrupo("3d"),cargaGrupo("cot")]).then(function(){ completarInicio(); return cargaGrupo("mundo"); });
   if("serviceWorker" in navigator&&location.protocol==="https:") navigator.serviceWorker.register("sw.js").catch(function(){});
-});
+}
+/* Las páginas de sección cargan los scripts después del HTML: arrancar también si el documento ya está listo */
+if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",arrancar); else arrancar();
 })();
 
